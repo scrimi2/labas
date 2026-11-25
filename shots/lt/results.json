@@ -1,0 +1,164 @@
+[
+ {
+  "course": "lt",
+  "name": "offline cache complete",
+  "ok": true,
+  "info": "Offline ready ✓ (804/804 files)"
+ },
+ {
+  "course": "lt",
+  "name": "service worker controls the page",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "brand Labas!",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "progress kept (xp 321), other course not mixed in",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "30 units on the path",
+  "ok": true,
+  "info": "30"
+ },
+ {
+  "course": "lt",
+  "name": "sentence units unlocked after Greetings crown",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "vocab 🔊 plays via Web Audio",
+  "ok": true,
+  "info": "{\"src\":1,\"el\":0,\"elSrc\":[],\"speech\":0,\"rec\":0}"
+ },
+ {
+  "course": "lt",
+  "name": "vocab 🐢 slow audio plays",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "first exercise auto-plays audio",
+  "ok": true,
+  "info": "listen {\"src\":3,\"el\":0,\"elSrc\":[],\"speech\":0,\"rec\":0}"
+ },
+ {
+  "course": "lt",
+  "name": "replay button in feedback",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "replay 🔊 plays",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "recording started (⏹ shown)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "take finished -> compare buttons",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "mic button back to idle",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "native audio plays after recording",
+  "ok": true,
+  "info": "{\"src\":7,\"el\":0,\"elSrc\":[],\"speech\":0,\"rec\":1}"
+ },
+ {
+  "course": "lt",
+  "name": "second take works (no hang)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "fresh mic stream per take",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "mic released after take",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "typing without accents/¿¡ is accepted with a hint",
+  "ok": true,
+  "info": "{\"it\":\"ąžuolas\",\"r\":{\"ok\":true,\"almost\":\"ą, ž\"}}"
+ },
+ {
+  "course": "lt",
+  "name": "no page errors",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "offline reload renders the app",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "offline audio plays from cache",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "switcher opens ES",
+  "ok": true,
+  "info": "http://127.0.0.1:4560/labas/es/"
+ },
+ {
+  "course": "lt",
+  "name": "ES shows its own progress (xp 999)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "fallback: <audio> element plays blob when Web Audio is missing",
+  "ok": true,
+  "info": "{\"src\":0,\"el\":1,\"elSrc\":[\"blob:\"],\"speech\":0,\"rec\":0}"
+ },
+ {
+  "course": "lt",
+  "name": "fallback: no page errors",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "fallback: speechSynthesis or replay toast when file fails",
+  "ok": true,
+  "info": "{\"src\":0,\"el\":0,\"elSrc\":[],\"speech\":1,\"rec\":0} toast=false"
+ }
+]

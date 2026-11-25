@@ -1,0 +1,1082 @@
+[
+ {
+  "id": "cafe",
+  "icon": "☕",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Im Café",
+  "title_en": "At the café",
+  "title_es": "En la cafetería",
+  "tip_de": "In Spanien bestellt man oft mit „¿Me pone …?“ (wörtlich: Stellen Sie mir hin?) oder „Me pones …“ unter Duzenden – klingt für Deutsche direkt, ist aber völlig normal. LatAm: „¿Me da …?“ / „Me regala …“ (Kolumbien). Kaffee-Basics: café solo = Espresso, cortado = mit wenig Milch, café con leche = Milchkaffee.",
+  "tip_en": "In Spain you often order with “¿Me pone …?” (literally: will you put … out for me?) or “Me pones …” informally – it sounds blunt to Germans but is completely normal. Latin America: “¿Me da …?” / “Me regala …” (Colombia). Coffee basics: café solo = espresso, cortado = with a dash of milk, café con leche = milky coffee.",
+  "items": [
+   {
+    "es": "Un café con leche, por favor.",
+    "de": "Einen Milchkaffee, bitte.",
+    "en": "A white coffee, please."
+   },
+   {
+    "es": "Un cortado, por favor.",
+    "de": "Einen Cortado, bitte.",
+    "en": "A cortado, please.",
+    "note_de": "Espresso mit etwas Milch",
+    "note_en": "espresso with a little milk"
+   },
+   {
+    "es": "¿Me pone un café solo?",
+    "de": "Bekomme ich einen Espresso?",
+    "en": "Can I get an espresso?",
+    "note_de": "typisch Spanien; LatAm: ¿Me da …?",
+    "note_en": "typical of Spain; Latin America: ¿Me da …?"
+   },
+   {
+    "es": "Con leche de avena, por favor.",
+    "de": "Mit Hafermilch, bitte.",
+    "en": "With oat milk, please."
+   },
+   {
+    "es": "¿Tienen leche vegetal?",
+    "de": "Haben Sie Pflanzenmilch?",
+    "en": "Do you have plant milk?"
+   },
+   {
+    "es": "Sin azúcar, por favor.",
+    "de": "Ohne Zucker, bitte.",
+    "en": "Without sugar, please."
+   },
+   {
+    "es": "¿Para tomar aquí o para llevar?",
+    "de": "Zum Hiertrinken oder zum Mitnehmen?",
+    "en": "For here or to go?"
+   },
+   {
+    "es": "Para llevar, por favor.",
+    "de": "Zum Mitnehmen, bitte.",
+    "en": "To go, please."
+   },
+   {
+    "es": "Para tomar aquí.",
+    "de": "Zum Hiertrinken.",
+    "en": "For here."
+   },
+   {
+    "es": "Otro, por favor.",
+    "de": "Noch einen, bitte.",
+    "en": "Another one, please."
+   },
+   {
+    "es": "¿Está libre esta silla?",
+    "de": "Ist dieser Stuhl frei?",
+    "en": "Is this chair free?"
+   },
+   {
+    "es": "¿Me puedo sentar aquí?",
+    "de": "Darf ich mich hier hinsetzen?",
+    "en": "May I sit here?"
+   },
+   {
+    "es": "¿Cuánto es un capuchino?",
+    "de": "Was kostet ein Cappuccino?",
+    "en": "How much is a cappuccino?"
+   },
+   {
+    "es": "¿Me lo puede calentar?",
+    "de": "Können Sie es mir aufwärmen?",
+    "en": "Can you warm it up for me?"
+   },
+   {
+    "es": "¿Este bollo es vegano?",
+    "de": "Ist dieses Gebäck vegan?",
+    "en": "Is this pastry vegan?"
+   },
+   {
+    "es": "Una tostada con tomate, por favor.",
+    "de": "Ein Toast mit Tomate, bitte.",
+    "en": "Toast with tomato, please.",
+    "note_de": "klassisches spanisches Frühstück, mit Olivenöl",
+    "note_en": "classic Spanish breakfast, with olive oil"
+   },
+   {
+    "es": "¿Puedo pagar con el móvil?",
+    "de": "Kann ich mit dem Handy zahlen?",
+    "en": "Can I pay with my phone?"
+   },
+   {
+    "es": "¿Dónde puedo cargar el móvil?",
+    "de": "Wo kann ich mein Handy laden?",
+    "en": "Where can I charge my phone?"
+   },
+   {
+    "es": "¿Hasta qué hora están abiertos?",
+    "de": "Bis wann haben Sie geöffnet?",
+    "en": "Until what time are you open?"
+   }
+  ]
+ },
+ {
+  "id": "transport",
+  "icon": "🚌",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Bus, Bahn & Taxi",
+  "title_en": "Bus, train & taxi",
+  "title_es": "Transporte",
+  "tip_de": "In Spanien „coge“ man den Bus: „coger el autobús“. Achtung: In Mexiko und Argentinien ist „coger“ vulgär – dort sagt man „tomar“ (das versteht man auch in Spanien). Richtung mit „a“: „ir a la playa“, „al aeropuerto“ (a + el = al).",
+  "tip_en": "In Spain you “coger” (catch) the bus: “coger el autobús”. Careful: in Mexico and Argentina “coger” is vulgar – there people say “tomar” (also understood in Spain). Direction uses “a”: “ir a la playa”, “al aeropuerto” (a + el = al).",
+  "items": [
+   {
+    "es": "¿Dónde está la parada de autobús?",
+    "de": "Wo ist die Bushaltestelle?",
+    "en": "Where is the bus stop?"
+   },
+   {
+    "es": "¿Qué autobús va al centro?",
+    "de": "Welcher Bus fährt ins Zentrum?",
+    "en": "Which bus goes to the centre?"
+   },
+   {
+    "es": "¿Este autobús va a la playa?",
+    "de": "Fährt dieser Bus zum Strand?",
+    "en": "Does this bus go to the beach?"
+   },
+   {
+    "es": "¿Dónde puedo comprar un billete?",
+    "de": "Wo kann ich eine Fahrkarte kaufen?",
+    "en": "Where can I buy a ticket?",
+    "note_de": "LatAm: el boleto / el pasaje",
+    "note_en": "Latin America: el boleto / el pasaje"
+   },
+   {
+    "es": "Un billete sencillo, por favor.",
+    "de": "Eine einfache Fahrt, bitte.",
+    "en": "A single ticket, please."
+   },
+   {
+    "es": "Un billete de ida y vuelta.",
+    "de": "Eine Hin- und Rückfahrkarte.",
+    "en": "A return ticket."
+   },
+   {
+    "es": "¿Cuánto cuesta el billete?",
+    "de": "Was kostet die Fahrkarte?",
+    "en": "How much is the ticket?"
+   },
+   {
+    "es": "¿Dónde está la estación de metro?",
+    "de": "Wo ist die U-Bahn-Station?",
+    "en": "Where is the metro station?"
+   },
+   {
+    "es": "Quiero coger el tren de las diez.",
+    "de": "Ich will den Zug um zehn nehmen.",
+    "en": "I want to catch the ten o’clock train.",
+    "note_de": "LatAm: tomar el tren",
+    "note_en": "Latin America: tomar el tren"
+   },
+   {
+    "es": "¿De qué andén sale el tren?",
+    "de": "Von welchem Gleis fährt der Zug?",
+    "en": "Which platform does the train leave from?"
+   },
+   {
+    "es": "¿Este asiento está ocupado?",
+    "de": "Ist dieser Platz besetzt?",
+    "en": "Is this seat taken?"
+   },
+   {
+    "es": "¿Dónde tengo que bajarme?",
+    "de": "Wo muss ich aussteigen?",
+    "en": "Where do I have to get off?"
+   },
+   {
+    "es": "¿Me avisa cuando lleguemos?",
+    "de": "Sagen Sie mir Bescheid, wenn wir ankommen?",
+    "en": "Will you tell me when we get there?",
+    "note_de": "„lleguemos“ = Subjuntivo nach „cuando“ (Zukunft)",
+    "note_en": "“lleguemos” = subjunctive after “cuando” (future)"
+   },
+   {
+    "es": "La próxima parada, por favor.",
+    "de": "Die nächste Haltestelle, bitte.",
+    "en": "The next stop, please."
+   },
+   {
+    "es": "Lléveme a esta dirección, por favor.",
+    "de": "Bringen Sie mich bitte zu dieser Adresse.",
+    "en": "Take me to this address, please."
+   },
+   {
+    "es": "¿Cuánto se tarda al aeropuerto?",
+    "de": "Wie lange braucht man zum Flughafen?",
+    "en": "How long does it take to get to the airport?"
+   },
+   {
+    "es": "Pare aquí, por favor.",
+    "de": "Halten Sie bitte hier.",
+    "en": "Stop here, please."
+   },
+   {
+    "es": "¿Puedo pagar con tarjeta en el taxi?",
+    "de": "Kann ich im Taxi mit Karte zahlen?",
+    "en": "Can I pay by card in the taxi?"
+   }
+  ]
+ },
+ {
+  "id": "supermarket",
+  "icon": "🛒",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Im Supermarkt",
+  "title_en": "At the supermarket",
+  "title_es": "En el supermercado",
+  "tip_de": "„¿Dónde está …?“ für eine Sache, „¿Dónde están …?“ für mehrere: „¿Dónde están las verduras?“. Mengen ohne Artikel mit „de“: „un kilo de tomates“, „medio kilo de manzanas“. Preis pro Kilo auf dem Markt: „¿A cuánto está el kilo?“.",
+  "tip_en": "“¿Dónde está …?” for one thing, “¿Dónde están …?” for several: “¿Dónde están las verduras?”. Quantities take “de” and no article: “un kilo de tomates”, “medio kilo de manzanas”. Price per kilo at the market: “¿A cuánto está el kilo?”.",
+  "items": [
+   {
+    "es": "¿Dónde está la leche de avena?",
+    "de": "Wo ist die Hafermilch?",
+    "en": "Where is the oat milk?"
+   },
+   {
+    "es": "¿Dónde están las verduras?",
+    "de": "Wo ist das Gemüse?",
+    "en": "Where are the vegetables?"
+   },
+   {
+    "es": "¿Dónde encuentro el pan?",
+    "de": "Wo finde ich das Brot?",
+    "en": "Where do I find the bread?"
+   },
+   {
+    "es": "¿Tienen tofu?",
+    "de": "Haben Sie Tofu?",
+    "en": "Do you have tofu?"
+   },
+   {
+    "es": "Un kilo de tomates, por favor.",
+    "de": "Ein Kilo Tomaten, bitte.",
+    "en": "A kilo of tomatoes, please."
+   },
+   {
+    "es": "Medio kilo de manzanas.",
+    "de": "Ein Pfund Äpfel.",
+    "en": "Half a kilo of apples."
+   },
+   {
+    "es": "¿A cuánto está el kilo?",
+    "de": "Was kostet das Kilo?",
+    "en": "How much per kilo?"
+   },
+   {
+    "es": "¿Está maduro este aguacate?",
+    "de": "Ist diese Avocado reif?",
+    "en": "Is this avocado ripe?",
+    "note_de": "Argentinien/Chile: la palta",
+    "note_en": "Argentina/Chile: la palta"
+   },
+   {
+    "es": "¿Este producto es vegano?",
+    "de": "Ist dieses Produkt vegan?",
+    "en": "Is this product vegan?"
+   },
+   {
+    "es": "Está en oferta.",
+    "de": "Das ist im Angebot.",
+    "en": "It’s on offer."
+   },
+   {
+    "es": "¿Necesita bolsa?",
+    "de": "Brauchen Sie eine Tüte?",
+    "en": "Do you need a bag?"
+   },
+   {
+    "es": "¿Me da una bolsa, por favor?",
+    "de": "Geben Sie mir bitte eine Tüte?",
+    "en": "Could I have a bag, please?"
+   },
+   {
+    "es": "Pago con tarjeta.",
+    "de": "Ich zahle mit Karte.",
+    "en": "I’ll pay by card."
+   },
+   {
+    "es": "¿Puedo pagar en efectivo?",
+    "de": "Kann ich bar zahlen?",
+    "en": "Can I pay in cash?"
+   },
+   {
+    "es": "¿Esta caja está abierta?",
+    "de": "Ist diese Kasse offen?",
+    "en": "Is this checkout open?"
+   },
+   {
+    "es": "Creo que falta el cambio.",
+    "de": "Ich glaube, es fehlt Wechselgeld.",
+    "en": "I think some change is missing."
+   },
+   {
+    "es": "¿Hay algo más barato?",
+    "de": "Gibt es etwas Günstigeres?",
+    "en": "Is there anything cheaper?"
+   }
+  ]
+ },
+ {
+  "id": "pharmacy",
+  "icon": "💊",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Apotheke & Arzt",
+  "title_en": "Pharmacy & doctor",
+  "title_es": "Farmacia y médico",
+  "tip_de": "„Me duele …“ funktioniert wie „gustar“: Das, was weh tut, ist das Subjekt. Eine Sache: „Me duele la cabeza“, mehrere: „Me duelen los pies“. Mit „tener“: „Tengo fiebre / tos / dolor de estómago“. In Spanien ist die Apotheke (grünes Kreuz) oft die erste Anlaufstelle.",
+  "tip_en": "“Me duele …” works like “gustar”: the thing that hurts is the subject. One thing: “Me duele la cabeza”, several: “Me duelen los pies”. With “tener”: “Tengo fiebre / tos / dolor de estómago”. In Spain the pharmacy (green cross) is often the first port of call.",
+  "items": [
+   {
+    "es": "¿Dónde hay una farmacia?",
+    "de": "Wo gibt es eine Apotheke?",
+    "en": "Where is there a pharmacy?"
+   },
+   {
+    "es": "Me duele la cabeza.",
+    "de": "Ich habe Kopfschmerzen.",
+    "en": "I have a headache."
+   },
+   {
+    "es": "Me duele la garganta.",
+    "de": "Ich habe Halsschmerzen.",
+    "en": "I have a sore throat."
+   },
+   {
+    "es": "Me duelen los pies.",
+    "de": "Mir tun die Füße weh.",
+    "en": "My feet hurt."
+   },
+   {
+    "es": "Me duele aquí.",
+    "de": "Es tut hier weh.",
+    "en": "It hurts here."
+   },
+   {
+    "es": "Tengo fiebre.",
+    "de": "Ich habe Fieber.",
+    "en": "I have a fever."
+   },
+   {
+    "es": "Tengo tos.",
+    "de": "Ich habe Husten.",
+    "en": "I have a cough."
+   },
+   {
+    "es": "Estoy resfriado.",
+    "de": "Ich bin erkältet.",
+    "en": "I have a cold.",
+    "note_de": "als Frau: resfriada",
+    "note_en": "said by a woman: resfriada"
+   },
+   {
+    "es": "Llevo dos días con dolor de estómago.",
+    "de": "Ich habe seit zwei Tagen Bauchschmerzen.",
+    "en": "I’ve had a stomach ache for two days."
+   },
+   {
+    "es": "Necesito algo para el dolor de cabeza.",
+    "de": "Ich brauche etwas gegen Kopfschmerzen.",
+    "en": "I need something for a headache."
+   },
+   {
+    "es": "¿Tiene ibuprofeno?",
+    "de": "Haben Sie Ibuprofen?",
+    "en": "Do you have ibuprofen?"
+   },
+   {
+    "es": "¿Tiene algo para la alergia?",
+    "de": "Haben Sie etwas gegen Allergien?",
+    "en": "Do you have something for allergies?"
+   },
+   {
+    "es": "¿Tiene tiritas?",
+    "de": "Haben Sie Pflaster?",
+    "en": "Do you have plasters?",
+    "note_de": "LatAm: curitas",
+    "note_en": "Latin America: curitas"
+   },
+   {
+    "es": "¿Necesito receta?",
+    "de": "Brauche ich ein Rezept?",
+    "en": "Do I need a prescription?"
+   },
+   {
+    "es": "¿Cuántas veces al día?",
+    "de": "Wie oft am Tag?",
+    "en": "How many times a day?"
+   },
+   {
+    "es": "Tres veces al día, después de comer.",
+    "de": "Dreimal täglich, nach dem Essen.",
+    "en": "Three times a day, after meals."
+   },
+   {
+    "es": "Quisiera pedir cita con el médico.",
+    "de": "Ich hätte gern einen Arzttermin.",
+    "en": "I’d like to make a doctor’s appointment."
+   },
+   {
+    "es": "Tengo la tarjeta sanitaria europea.",
+    "de": "Ich habe die Europäische Krankenversicherungskarte.",
+    "en": "I have the European health insurance card."
+   },
+   {
+    "es": "¿Es grave?",
+    "de": "Ist es schlimm?",
+    "en": "Is it serious?"
+   }
+  ]
+ },
+ {
+  "id": "aboutme",
+  "icon": "🙋",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Über mich",
+  "title_en": "About me",
+  "title_es": "Sobre mí",
+  "tip_de": "Zwei Verben für „sein“: „ser“ für Identität, Herkunft, Beruf („Soy alemán“, „Soy de Alemania“), „estar“ für Zustand und Ort („Estoy cansado“, „Estoy en Madrid“). Nationalitäten und Sprachen schreibt man klein. „y“ wird vor dem Laut i (i-/hi-) zu „e“: „alemán e inglés“ – aber „agua y hielo“ (hie- ist ein Diphthong).",
+  "tip_en": "Two verbs for “to be”: “ser” for identity, origin, profession (“Soy alemán”, “Soy de Alemania”), “estar” for state and location (“Estoy cansado”, “Estoy en Madrid”). Nationalities and languages are lowercase. “y” becomes “e” before an i sound (i-/hi-): “alemán e inglés” – but “agua y hielo” (hie- is a diphthong).",
+  "items": [
+   {
+    "es": "Soy Moritz.",
+    "de": "Ich bin Moritz.",
+    "en": "I’m Moritz."
+   },
+   {
+    "es": "Soy de Alemania.",
+    "de": "Ich komme aus Deutschland.",
+    "en": "I’m from Germany."
+   },
+   {
+    "es": "Soy alemán.",
+    "de": "Ich bin Deutscher.",
+    "en": "I’m German.",
+    "note_de": "als Frau: alemana",
+    "note_en": "said by a woman: alemana"
+   },
+   {
+    "es": "Vivo en Colonia.",
+    "de": "Ich wohne in Köln.",
+    "en": "I live in Cologne."
+   },
+   {
+    "es": "Trabajo en una empresa de software.",
+    "de": "Ich arbeite in einer Softwarefirma.",
+    "en": "I work at a software company."
+   },
+   {
+    "es": "Tengo mi propia empresa.",
+    "de": "Ich habe meine eigene Firma.",
+    "en": "I have my own company."
+   },
+   {
+    "es": "Hablo alemán e inglés.",
+    "de": "Ich spreche Deutsch und Englisch.",
+    "en": "I speak German and English."
+   },
+   {
+    "es": "Estoy aprendiendo español.",
+    "de": "Ich lerne gerade Spanisch.",
+    "en": "I’m learning Spanish."
+   },
+   {
+    "es": "Llevo poco tiempo aprendiendo.",
+    "de": "Ich lerne erst seit Kurzem.",
+    "en": "I’ve only been learning for a short time."
+   },
+   {
+    "es": "Me gusta viajar.",
+    "de": "Ich reise gern.",
+    "en": "I like travelling."
+   },
+   {
+    "es": "Me gusta mucho la comida española.",
+    "de": "Ich mag das spanische Essen sehr.",
+    "en": "I really like Spanish food."
+   },
+   {
+    "es": "Me encanta el mar.",
+    "de": "Ich liebe das Meer.",
+    "en": "I love the sea."
+   },
+   {
+    "es": "Me interesa mucho la tecnología.",
+    "de": "Technik interessiert mich sehr.",
+    "en": "I’m very interested in technology."
+   },
+   {
+    "es": "Estoy aquí una semana.",
+    "de": "Ich bin eine Woche hier.",
+    "en": "I’m here for a week."
+   },
+   {
+    "es": "Es mi primera vez en España.",
+    "de": "Ich bin zum ersten Mal in Spanien.",
+    "en": "It’s my first time in Spain."
+   },
+   {
+    "es": "Me gusta mucho cocinar.",
+    "de": "Ich koche sehr gern.",
+    "en": "I really like cooking."
+   },
+   {
+    "es": "Hago deporte los fines de semana.",
+    "de": "Am Wochenende mache ich Sport.",
+    "en": "I do sport at the weekends."
+   },
+   {
+    "es": "Estoy un poco cansado.",
+    "de": "Ich bin ein bisschen müde.",
+    "en": "I’m a bit tired.",
+    "note_de": "als Frau: cansada",
+    "note_en": "said by a woman: cansada"
+   }
+  ]
+ },
+ {
+  "id": "understand",
+  "icon": "❓",
+  "level": "A1+",
+  "gate": "greetings",
+  "title_de": "Nachfragen & verstehen",
+  "title_en": "Asking & clarifying",
+  "title_es": "Preguntar y entender",
+  "tip_de": "Hier in der Du-Form (tú): „¿Puedes …?“ statt „¿Puede …?“. Das Objektpronomen „lo“ (es) steht vor dem konjugierten Verb oder hängt am Infinitiv: „¿Me lo puedes escribir?“ = „¿Puedes escribírmelo?“ – beides richtig.",
+  "tip_en": "These are in the informal tú form: “¿Puedes …?” instead of “¿Puede …?”. The object pronoun “lo” (it) goes before the conjugated verb or attaches to the infinitive: “¿Me lo puedes escribir?” = “¿Puedes escribírmelo?” – both are correct.",
+  "items": [
+   {
+    "es": "¿Cómo?",
+    "de": "Wie bitte?",
+    "en": "Sorry? / Pardon?"
+   },
+   {
+    "es": "¿Perdona?",
+    "de": "Entschuldige, wie bitte?",
+    "en": "Sorry, what was that?"
+   },
+   {
+    "es": "¿Puedes repetirlo, por favor?",
+    "de": "Kannst du das bitte wiederholen?",
+    "en": "Can you repeat that, please?"
+   },
+   {
+    "es": "¿Puedes hablar más despacio?",
+    "de": "Kannst du langsamer sprechen?",
+    "en": "Can you speak more slowly?"
+   },
+   {
+    "es": "No lo he entendido.",
+    "de": "Ich habe es nicht verstanden.",
+    "en": "I didn’t understand it.",
+    "note_de": "LatAm: No lo entendí",
+    "note_en": "Latin America: No lo entendí"
+   },
+   {
+    "es": "¿Qué quiere decir eso?",
+    "de": "Was heißt das?",
+    "en": "What does that mean?"
+   },
+   {
+    "es": "¿Cómo se escribe?",
+    "de": "Wie schreibt man das?",
+    "en": "How do you spell it?"
+   },
+   {
+    "es": "¿Me lo puedes escribir?",
+    "de": "Kannst du es mir aufschreiben?",
+    "en": "Can you write it down for me?"
+   },
+   {
+    "es": "¿Cómo se pronuncia esto?",
+    "de": "Wie spricht man das aus?",
+    "en": "How do you pronounce this?"
+   },
+   {
+    "es": "¿Te he entendido bien?",
+    "de": "Habe ich dich richtig verstanden?",
+    "en": "Did I understand you correctly?"
+   },
+   {
+    "es": "¿Quieres decir mañana por la mañana?",
+    "de": "Meinst du morgen früh?",
+    "en": "Do you mean tomorrow morning?"
+   },
+   {
+    "es": "No conozco esa palabra.",
+    "de": "Ich kenne das Wort nicht.",
+    "en": "I don’t know that word."
+   },
+   {
+    "es": "Un segundo, lo busco.",
+    "de": "Eine Sekunde, ich schau nach.",
+    "en": "One second, I’ll look it up."
+   },
+   {
+    "es": "¿Se dice así?",
+    "de": "Sagt man das so?",
+    "en": "Is that how you say it?"
+   },
+   {
+    "es": "¿Es correcto?",
+    "de": "Ist das richtig?",
+    "en": "Is that correct?"
+   },
+   {
+    "es": "No sé cómo se dice en español.",
+    "de": "Ich weiß nicht, wie man das auf Spanisch sagt.",
+    "en": "I don’t know how to say it in Spanish."
+   },
+   {
+    "es": "¿Me lo explicas otra vez?",
+    "de": "Erklärst du es mir nochmal?",
+    "en": "Can you explain it to me again?"
+   },
+   {
+    "es": "¿Hablas alemán?",
+    "de": "Sprichst du Deutsch?",
+    "en": "Do you speak German?"
+   }
+  ]
+ },
+ {
+  "id": "plans",
+  "icon": "🗓️",
+  "level": "A2",
+  "gate": "greetings",
+  "title_de": "Pläne & Wochenende",
+  "title_en": "Making plans",
+  "title_es": "Hacer planes",
+  "tip_de": "Nahe Zukunft: „ir a“ + Infinitiv: „Voy a ir a la playa“, „Vamos a cenar“. Sich verabreden heißt in Spanien „quedar“: „¿Quedamos mañana?“ (LatAm eher: „¿Nos vemos mañana?“). „¿Te apetece …?“ = Hast du Lust auf …? – sehr spanisch.",
+  "tip_en": "Near future: “ir a” + infinitive: “Voy a ir a la playa”, “Vamos a cenar”. Arranging to meet is “quedar” in Spain: “¿Quedamos mañana?” (Latin America rather: “¿Nos vemos mañana?”). “¿Te apetece …?” = do you fancy …? – very Spanish.",
+  "items": [
+   {
+    "es": "¿Qué haces este fin de semana?",
+    "de": "Was machst du dieses Wochenende?",
+    "en": "What are you doing this weekend?"
+   },
+   {
+    "es": "¿Tienes planes para esta noche?",
+    "de": "Hast du heute Abend was vor?",
+    "en": "Do you have plans for tonight?"
+   },
+   {
+    "es": "¿Quedamos mañana?",
+    "de": "Treffen wir uns morgen?",
+    "en": "Shall we meet tomorrow?",
+    "note_de": "LatAm: ¿Nos vemos mañana?",
+    "note_en": "Latin America: ¿Nos vemos mañana?"
+   },
+   {
+    "es": "¿A qué hora quedamos?",
+    "de": "Um wie viel Uhr treffen wir uns?",
+    "en": "What time shall we meet?"
+   },
+   {
+    "es": "Quedamos a las ocho delante del cine.",
+    "de": "Wir treffen uns um acht vor dem Kino.",
+    "en": "Let’s meet at eight in front of the cinema."
+   },
+   {
+    "es": "¿Te apetece tomar algo?",
+    "de": "Hast du Lust, was trinken zu gehen?",
+    "en": "Do you fancy a drink?",
+    "note_de": "typisch Spanien",
+    "note_en": "typical of Spain"
+   },
+   {
+    "es": "Me apetece mucho.",
+    "de": "Da hätte ich große Lust drauf.",
+    "en": "I’d really like that."
+   },
+   {
+    "es": "Voy a ir a la playa.",
+    "de": "Ich gehe an den Strand.",
+    "en": "I’m going to go to the beach."
+   },
+   {
+    "es": "Vamos a cenar juntos.",
+    "de": "Lass uns zusammen zu Abend essen.",
+    "en": "Let’s have dinner together."
+   },
+   {
+    "es": "Hoy no puedo, ¿y mañana?",
+    "de": "Heute kann ich nicht, und morgen?",
+    "en": "I can’t today, how about tomorrow?"
+   },
+   {
+    "es": "Lo siento, ya tengo planes.",
+    "de": "Tut mir leid, ich habe schon was vor.",
+    "en": "Sorry, I already have plans."
+   },
+   {
+    "es": "¿Te viene bien el sábado?",
+    "de": "Passt dir Samstag?",
+    "en": "Does Saturday suit you?"
+   },
+   {
+    "es": "Me viene perfecto.",
+    "de": "Passt mir perfekt.",
+    "en": "That suits me perfectly."
+   },
+   {
+    "es": "Te escribo luego.",
+    "de": "Ich schreib dir später.",
+    "en": "I’ll text you later."
+   },
+   {
+    "es": "Llego un poco tarde.",
+    "de": "Ich komme ein bisschen später.",
+    "en": "I’ll be a bit late."
+   },
+   {
+    "es": "Voy de camino.",
+    "de": "Ich bin unterwegs.",
+    "en": "I’m on my way."
+   },
+   {
+    "es": "El domingo voy a descansar.",
+    "de": "Am Sonntag ruhe ich mich aus.",
+    "en": "On Sunday I’m going to rest."
+   },
+   {
+    "es": "¡Qué buena idea!",
+    "de": "Was für eine gute Idee!",
+    "en": "What a good idea!"
+   }
+  ]
+ },
+ {
+  "id": "work",
+  "icon": "💻",
+  "level": "A2",
+  "gate": "greetings",
+  "title_de": "Arbeit & Calls",
+  "title_en": "Work & calls",
+  "title_es": "Trabajo y llamadas",
+  "tip_de": "Objektpronomen stehen vor dem konjugierten Verb: „Te llamo“ (ich rufe dich an), „Te mando el documento“ (ich schicke dir …), „Le mando …“ (Ihnen/ihm/ihr). An Infinitiv und Gerundium kann man sie anhängen, an den bejahten Imperativ muss man: „mandarte“, „mándame“. Im spanischen Büroalltag duzt man sich meist – mit Kunden anfangs oft „usted“.",
+  "tip_en": "Object pronouns go before the conjugated verb: “Te llamo” (I’ll call you), “Te mando el documento” (I’ll send you …), “Le mando …” (to you formal / him / her). They can attach to an infinitive or gerund and must attach to a positive command: “mandarte”, “mándame”. In Spanish offices people mostly use tú – with clients often “usted” at first.",
+  "items": [
+   {
+    "es": "Tengo una reunión a las diez.",
+    "de": "Ich habe um zehn ein Meeting.",
+    "en": "I have a meeting at ten."
+   },
+   {
+    "es": "¿Tienes un momento?",
+    "de": "Hast du einen Moment?",
+    "en": "Do you have a moment?"
+   },
+   {
+    "es": "¿Podemos hacer una videollamada?",
+    "de": "Können wir einen Videocall machen?",
+    "en": "Can we do a video call?"
+   },
+   {
+    "es": "Te llamo en cinco minutos.",
+    "de": "Ich rufe dich in fünf Minuten an.",
+    "en": "I’ll call you in five minutes."
+   },
+   {
+    "es": "Te mando el documento por correo.",
+    "de": "Ich schicke dir das Dokument per Mail.",
+    "en": "I’ll send you the document by email."
+   },
+   {
+    "es": "¿Me oyes bien?",
+    "de": "Hörst du mich gut?",
+    "en": "Can you hear me well?"
+   },
+   {
+    "es": "No te oigo bien.",
+    "de": "Ich höre dich nicht gut.",
+    "en": "I can’t hear you well."
+   },
+   {
+    "es": "Se corta la conexión.",
+    "de": "Die Verbindung bricht ab.",
+    "en": "The connection keeps cutting out."
+   },
+   {
+    "es": "¿Puedes compartir la pantalla?",
+    "de": "Kannst du den Bildschirm teilen?",
+    "en": "Can you share your screen?"
+   },
+   {
+    "es": "Perdona, tenía el micro silenciado.",
+    "de": "Sorry, ich war stummgeschaltet.",
+    "en": "Sorry, I was on mute."
+   },
+   {
+    "es": "Vamos a empezar.",
+    "de": "Fangen wir an.",
+    "en": "Let’s get started."
+   },
+   {
+    "es": "¿Cuál es el plazo?",
+    "de": "Was ist die Frist?",
+    "en": "What’s the deadline?"
+   },
+   {
+    "es": "Estoy de acuerdo.",
+    "de": "Einverstanden.",
+    "en": "I agree."
+   },
+   {
+    "es": "Te lo confirmo mañana.",
+    "de": "Ich bestätige es dir morgen.",
+    "en": "I’ll confirm it tomorrow."
+   },
+   {
+    "es": "Lo vemos la semana que viene.",
+    "de": "Wir schauen es uns nächste Woche an.",
+    "en": "Let’s look at it next week."
+   },
+   {
+    "es": "¿Le viene bien el martes?",
+    "de": "Passt es Ihnen am Dienstag?",
+    "en": "Does Tuesday suit you? (formal)"
+   },
+   {
+    "es": "Tengo que irme a otra reunión.",
+    "de": "Ich muss zum nächsten Meeting.",
+    "en": "I have to go to another meeting."
+   },
+   {
+    "es": "Gracias a todos por venir.",
+    "de": "Danke euch allen fürs Kommen.",
+    "en": "Thanks, everyone, for coming."
+   }
+  ]
+ },
+ {
+  "id": "nightout",
+  "icon": "🍷",
+  "level": "A2",
+  "gate": "greetings",
+  "title_de": "Abends unterwegs",
+  "title_en": "Evening out",
+  "title_es": "Salir por la noche",
+  "tip_de": "In den meisten Teilen Spaniens duzt man eine Gruppe mit „vosotros“ (nur Frauen: „vosotras“): „¿Qué tenéis?“, „¿Queréis otra?“. Formell sagt man „ustedes“ – in Lateinamerika und auf den Kanaren immer: „¿Qué tienen?“. Eine „caña“ ist ein kleines Bier vom Fass, Tapas gibt’s in manchen Städten (Granada, León) gratis zum Getränk.",
+  "tip_en": "In most of Spain you address a group informally with “vosotros” (all women: “vosotras”): “¿Qué tenéis?”, “¿Queréis otra?”. Formally it’s “ustedes” – in Latin America and the Canaries always: “¿Qué tienen?”. A “caña” is a small draught beer; in some cities (Granada, León) tapas come free with your drink.",
+  "items": [
+   {
+    "es": "¿Vamos a tomar algo?",
+    "de": "Gehen wir was trinken?",
+    "en": "Shall we go for a drink?"
+   },
+   {
+    "es": "Una caña, por favor.",
+    "de": "Ein kleines Bier vom Fass, bitte.",
+    "en": "A small draught beer, please.",
+    "note_de": "typisch Spanien",
+    "note_en": "typical of Spain"
+   },
+   {
+    "es": "Dos cañas y unas aceitunas.",
+    "de": "Zwei kleine Bier und ein paar Oliven.",
+    "en": "Two small beers and some olives."
+   },
+   {
+    "es": "Para mí, un tinto de verano.",
+    "de": "Für mich einen Tinto de verano.",
+    "en": "A tinto de verano for me.",
+    "note_de": "Rotwein mit Limo",
+    "note_en": "red wine with lemonade"
+   },
+   {
+    "es": "Un zumo de naranja, por favor.",
+    "de": "Einen Orangensaft, bitte.",
+    "en": "An orange juice, please.",
+    "note_de": "LatAm: jugo",
+    "note_en": "Latin America: jugo"
+   },
+   {
+    "es": "¿Qué tapas tenéis?",
+    "de": "Welche Tapas habt ihr?",
+    "en": "What tapas do you have?",
+    "note_de": "vosotros (Spanien); LatAm: ¿Qué tapas tienen?",
+    "note_en": "vosotros (Spain); Latin America: ¿Qué tapas tienen?"
+   },
+   {
+    "es": "¿Hay alguna tapa vegana?",
+    "de": "Gibt es eine vegane Tapa?",
+    "en": "Is there a vegan tapa?"
+   },
+   {
+    "es": "Esta ronda la pago yo.",
+    "de": "Diese Runde zahle ich.",
+    "en": "This round’s on me."
+   },
+   {
+    "es": "¿Otra ronda?",
+    "de": "Noch eine Runde?",
+    "en": "Another round?"
+   },
+   {
+    "es": "¿Conoces algún sitio bueno para cenar?",
+    "de": "Kennst du ein gutes Lokal zum Abendessen?",
+    "en": "Do you know a good place for dinner?"
+   },
+   {
+    "es": "¿A qué hora cierra el bar?",
+    "de": "Wann macht die Bar zu?",
+    "en": "What time does the bar close?"
+   },
+   {
+    "es": "La música está muy alta.",
+    "de": "Die Musik ist sehr laut.",
+    "en": "The music is very loud."
+   },
+   {
+    "es": "Me lo estoy pasando muy bien.",
+    "de": "Ich habe richtig Spaß.",
+    "en": "I’m having a great time."
+   },
+   {
+    "es": "¿Bailamos?",
+    "de": "Tanzen wir?",
+    "en": "Shall we dance?"
+   },
+   {
+    "es": "Pagamos a medias.",
+    "de": "Wir teilen uns die Rechnung.",
+    "en": "Let’s split it.",
+    "note_de": "umgangssprachlich auch: a pachas",
+    "note_en": "colloquially also: a pachas"
+   },
+   {
+    "es": "¿Compartimos un taxi?",
+    "de": "Teilen wir uns ein Taxi?",
+    "en": "Shall we share a taxi?"
+   },
+   {
+    "es": "Me voy a casa.",
+    "de": "Ich gehe nach Hause.",
+    "en": "I’m going home."
+   },
+   {
+    "es": "Ha sido una noche genial.",
+    "de": "Das war ein toller Abend.",
+    "en": "It’s been a great evening."
+   }
+  ]
+ },
+ {
+  "id": "smalltalk2",
+  "icon": "☀️",
+  "level": "A2",
+  "gate": "greetings",
+  "title_de": "Wetter & Smalltalk",
+  "title_en": "Weather & small talk",
+  "title_es": "El tiempo y la charla",
+  "tip_de": "Wetter mit „hace“: „Hace calor / frío / sol / viento“. Was gerade passiert: „estar“ + Gerundium: „Está lloviendo“. Ausrufe mit „¡Qué …!“: „¡Qué calor!“, „¡Qué bonito!“. „¿A qué te dedicas?“ ist die übliche Frage nach dem Beruf.",
+  "tip_en": "Weather uses “hace”: “Hace calor / frío / sol / viento”. Ongoing actions: “estar” + gerund: “Está lloviendo”. Exclamations with “¡Qué …!”: “¡Qué calor!”, “¡Qué bonito!”. “¿A qué te dedicas?” is the usual way to ask what someone does.",
+  "items": [
+   {
+    "es": "¿Qué tiempo hace hoy?",
+    "de": "Wie ist das Wetter heute?",
+    "en": "What’s the weather like today?"
+   },
+   {
+    "es": "Hace mucho calor.",
+    "de": "Es ist sehr heiß.",
+    "en": "It’s very hot."
+   },
+   {
+    "es": "Hace frío.",
+    "de": "Es ist kalt.",
+    "en": "It’s cold."
+   },
+   {
+    "es": "Hace sol.",
+    "de": "Die Sonne scheint.",
+    "en": "It’s sunny."
+   },
+   {
+    "es": "Hace mucho viento.",
+    "de": "Es ist sehr windig.",
+    "en": "It’s very windy."
+   },
+   {
+    "es": "Está lloviendo.",
+    "de": "Es regnet gerade.",
+    "en": "It’s raining."
+   },
+   {
+    "es": "Mañana va a llover.",
+    "de": "Morgen wird es regnen.",
+    "en": "It’s going to rain tomorrow."
+   },
+   {
+    "es": "¡Qué calor hace!",
+    "de": "Ist das heiß!",
+    "en": "It’s so hot!"
+   },
+   {
+    "es": "Hace un día precioso.",
+    "de": "Es ist ein wunderschöner Tag.",
+    "en": "It’s a beautiful day."
+   },
+   {
+    "es": "¿De dónde eres?",
+    "de": "Woher kommst du?",
+    "en": "Where are you from?"
+   },
+   {
+    "es": "¿Vives aquí?",
+    "de": "Wohnst du hier?",
+    "en": "Do you live here?"
+   },
+   {
+    "es": "¿A qué te dedicas?",
+    "de": "Was machst du beruflich?",
+    "en": "What do you do for a living?"
+   },
+   {
+    "es": "¿Cuánto tiempo llevas aquí?",
+    "de": "Wie lange bist du schon hier?",
+    "en": "How long have you been here?"
+   },
+   {
+    "es": "¿Es tu primera vez aquí?",
+    "de": "Bist du zum ersten Mal hier?",
+    "en": "Is it your first time here?"
+   },
+   {
+    "es": "Me encanta esta ciudad.",
+    "de": "Ich liebe diese Stadt.",
+    "en": "I love this city."
+   },
+   {
+    "es": "¡Qué bonito es esto!",
+    "de": "Wie schön es hier ist!",
+    "en": "How beautiful this is!"
+   },
+   {
+    "es": "¿Qué me recomiendas visitar?",
+    "de": "Was sollte ich mir anschauen?",
+    "en": "What do you recommend I visit?"
+   },
+   {
+    "es": "¡Encantado de conocerte!",
+    "de": "Schön, dich kennenzulernen!",
+    "en": "Nice to have met you!",
+    "note_de": "als Frau: Encantada",
+    "note_en": "said by a woman: Encantada"
+   },
+   {
+    "es": "Bueno, me tengo que ir.",
+    "de": "So, ich muss los.",
+    "en": "Well, I have to go."
+   }
+  ]
+ }
+]

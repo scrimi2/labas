@@ -1,0 +1,593 @@
+[
+ {
+  "id": "airport",
+  "icon": "✈️",
+  "level": "A1+",
+  "title_de": "Flughafen",
+  "title_en": "Airport",
+  "title_es": "En el aeropuerto",
+  "tip_de": "In Spanien erzählt man, was heute passiert ist, im Perfekt: „Mi vuelo se ha retrasado“, „He perdido el vuelo“ (haber + Partizip auf -ado/-ido). In Lateinamerika hört man dafür meist das einfache Präteritum: „se retrasó“, „perdí el vuelo“.",
+  "tip_en": "In Spain, things that happened today use the present perfect: “Mi vuelo se ha retrasado”, “He perdido el vuelo” (haber + participle in -ado/-ido). In Latin America you usually hear the simple past instead: “se retrasó”, “perdí el vuelo”.",
+  "items": [
+   {
+    "es": "el pasaporte",
+    "de": "der Reisepass",
+    "en": "the passport"
+   },
+   {
+    "es": "la tarjeta de embarque",
+    "de": "die Bordkarte",
+    "en": "the boarding pass"
+   },
+   {
+    "es": "¿Dónde está la puerta de embarque?",
+    "de": "Wo ist das Gate?",
+    "en": "Where is the gate?"
+   },
+   {
+    "es": "¿A qué hora sale el vuelo?",
+    "de": "Wann geht der Flug?",
+    "en": "What time does the flight leave?"
+   },
+   {
+    "es": "Mi vuelo se ha retrasado.",
+    "de": "Mein Flug hat Verspätung.",
+    "en": "My flight has been delayed.",
+    "note_de": "LatAm: se retrasó",
+    "note_en": "Latin America: se retrasó"
+   },
+   {
+    "es": "El vuelo está cancelado.",
+    "de": "Der Flug ist annulliert.",
+    "en": "The flight is cancelled."
+   },
+   {
+    "es": "He perdido el vuelo.",
+    "de": "Ich habe den Flug verpasst.",
+    "en": "I’ve missed the flight."
+   },
+   {
+    "es": "Solo llevo equipaje de mano.",
+    "de": "Ich habe nur Handgepäck.",
+    "en": "I only have hand luggage."
+   },
+   {
+    "es": "¿Prefiere ventanilla o pasillo?",
+    "de": "Fenster oder Gang?",
+    "en": "Window or aisle?"
+   },
+   {
+    "es": "Pasillo, por favor.",
+    "de": "Gang, bitte.",
+    "en": "Aisle, please."
+   },
+   {
+    "es": "¿Dónde se recoge el equipaje?",
+    "de": "Wo holt man das Gepäck ab?",
+    "en": "Where is baggage claim?"
+   },
+   {
+    "es": "Mi maleta no ha llegado.",
+    "de": "Mein Koffer ist nicht angekommen.",
+    "en": "My suitcase hasn’t arrived."
+   },
+   {
+    "es": "¿Dónde está la salida?",
+    "de": "Wo ist der Ausgang?",
+    "en": "Where is the exit?"
+   },
+   {
+    "es": "Vengo de vacaciones.",
+    "de": "Ich bin im Urlaub hier.",
+    "en": "I’m here on holiday."
+   },
+   {
+    "es": "Estoy aquí por trabajo.",
+    "de": "Ich bin beruflich hier.",
+    "en": "I’m here for work."
+   },
+   {
+    "es": "¿Cómo llego al centro?",
+    "de": "Wie komme ich ins Zentrum?",
+    "en": "How do I get to the city centre?"
+   },
+   {
+    "es": "¿Hay un autobús al centro?",
+    "de": "Gibt es einen Bus ins Zentrum?",
+    "en": "Is there a bus to the centre?",
+    "note_de": "Kanaren & Teile LatAms: la guagua",
+    "note_en": "Canary Islands & parts of Latin America: la guagua"
+   }
+  ]
+ },
+ {
+  "id": "hotel",
+  "icon": "🏨",
+  "level": "A1+",
+  "title_de": "Hotel",
+  "title_en": "Hotel",
+  "title_es": "En el hotel",
+  "tip_de": "„Quisiera …“ (ich hätte gern / ich würde gern) ist die höfliche Form von „quiero“: „Quisiera pagar“. „¿Me puede + Infinitiv?“ ist die Standardbitte: „¿Me puede guardar la maleta?“ – das „me“ (mir) steht vor dem konjugierten Verb.",
+  "tip_en": "“Quisiera …” (I would like) is the polite form of “quiero”: “Quisiera pagar”. “¿Me puede + infinitive?” is the standard request: “¿Me puede guardar la maleta?” – “me” (for me) goes before the conjugated verb.",
+  "items": [
+   {
+    "es": "Tengo una reserva.",
+    "de": "Ich habe eine Reservierung.",
+    "en": "I have a reservation."
+   },
+   {
+    "es": "Tengo una reserva a nombre de Moritz.",
+    "de": "Ich habe eine Reservierung auf den Namen Moritz.",
+    "en": "I have a reservation under the name Moritz."
+   },
+   {
+    "es": "Para tres noches.",
+    "de": "Für drei Nächte.",
+    "en": "For three nights."
+   },
+   {
+    "es": "¿Tiene una habitación libre?",
+    "de": "Haben Sie ein Zimmer frei?",
+    "en": "Do you have a room available?"
+   },
+   {
+    "es": "una habitación individual",
+    "de": "ein Einzelzimmer",
+    "en": "a single room"
+   },
+   {
+    "es": "una habitación doble",
+    "de": "ein Doppelzimmer",
+    "en": "a double room"
+   },
+   {
+    "es": "¿El desayuno está incluido?",
+    "de": "Ist das Frühstück inklusive?",
+    "en": "Is breakfast included?"
+   },
+   {
+    "es": "¿A qué hora es el desayuno?",
+    "de": "Wann gibt es Frühstück?",
+    "en": "What time is breakfast?"
+   },
+   {
+    "es": "¿A qué hora hay que dejar la habitación?",
+    "de": "Bis wann muss man das Zimmer räumen?",
+    "en": "What time is check-out?"
+   },
+   {
+    "es": "¿Puedo dejar la habitación más tarde?",
+    "de": "Kann ich später auschecken?",
+    "en": "Can I check out later?"
+   },
+   {
+    "es": "¿Me puede guardar la maleta?",
+    "de": "Können Sie meinen Koffer aufbewahren?",
+    "en": "Can you keep my suitcase for me?"
+   },
+   {
+    "es": "La llave, por favor.",
+    "de": "Den Schlüssel, bitte.",
+    "en": "The key, please."
+   },
+   {
+    "es": "El aire acondicionado no funciona.",
+    "de": "Die Klimaanlage funktioniert nicht.",
+    "en": "The air conditioning doesn’t work."
+   },
+   {
+    "es": "No hay agua caliente.",
+    "de": "Es gibt kein warmes Wasser.",
+    "en": "There’s no hot water."
+   },
+   {
+    "es": "¿Me puede dar otra toalla?",
+    "de": "Können Sie mir noch ein Handtuch geben?",
+    "en": "Could I have another towel?"
+   },
+   {
+    "es": "La habitación es muy ruidosa.",
+    "de": "Das Zimmer ist sehr laut.",
+    "en": "The room is very noisy."
+   },
+   {
+    "es": "Quisiera pagar.",
+    "de": "Ich würde gern bezahlen.",
+    "en": "I’d like to pay."
+   },
+   {
+    "es": "¿Me puede pedir un taxi?",
+    "de": "Können Sie mir ein Taxi rufen?",
+    "en": "Can you call me a taxi?"
+   }
+  ]
+ },
+ {
+  "id": "restaurant",
+  "icon": "🍽️",
+  "level": "A1+",
+  "title_de": "Restaurant",
+  "title_en": "Restaurant",
+  "title_es": "En el restaurante",
+  "tip_de": "Mittags gibt es in Spanien das „menú del día“: Vorspeise (de primero), Hauptgang (de segundo), Dessert oder Kaffee, Getränk – zum Festpreis. Bestellen mit „Para mí, …“ oder „Quería …“ (höfliches Imperfekt). Gegessen wird spät: Mittag ab 14 Uhr, Abendessen ab 21 Uhr.",
+  "tip_en": "At lunchtime Spain has the “menú del día”: starter (de primero), main (de segundo), dessert or coffee and a drink – at a fixed price. Order with “Para mí, …” or “Quería …” (polite imperfect). People eat late: lunch from 2 pm, dinner from 9 pm.",
+  "items": [
+   {
+    "es": "Una mesa para dos, por favor.",
+    "de": "Einen Tisch für zwei, bitte.",
+    "en": "A table for two, please."
+   },
+   {
+    "es": "Quería reservar una mesa para esta noche.",
+    "de": "Ich wollte einen Tisch für heute Abend reservieren.",
+    "en": "I’d like to book a table for tonight."
+   },
+   {
+    "es": "La carta, por favor.",
+    "de": "Die Speisekarte, bitte.",
+    "en": "The menu, please."
+   },
+   {
+    "es": "¿Tienen menú del día?",
+    "de": "Haben Sie ein Mittagsmenü?",
+    "en": "Do you have a set lunch menu?"
+   },
+   {
+    "es": "¿Qué me recomienda?",
+    "de": "Was empfehlen Sie mir?",
+    "en": "What do you recommend?"
+   },
+   {
+    "es": "De primero, una ensalada.",
+    "de": "Als Vorspeise einen Salat.",
+    "en": "A salad for the starter."
+   },
+   {
+    "es": "De segundo, el arroz con verduras.",
+    "de": "Als Hauptgang den Gemüsereis.",
+    "en": "The vegetable rice for the main."
+   },
+   {
+    "es": "Para mí, la paella de verduras.",
+    "de": "Für mich die Gemüse-Paella.",
+    "en": "For me, the vegetable paella."
+   },
+   {
+    "es": "Una botella de agua sin gas.",
+    "de": "Eine Flasche stilles Wasser.",
+    "en": "A bottle of still water."
+   },
+   {
+    "es": "Agua con gas, por favor.",
+    "de": "Sprudelwasser, bitte.",
+    "en": "Sparkling water, please."
+   },
+   {
+    "es": "Una copa de vino tinto.",
+    "de": "Ein Glas Rotwein.",
+    "en": "A glass of red wine."
+   },
+   {
+    "es": "¿El pan se paga aparte?",
+    "de": "Wird das Brot extra berechnet?",
+    "en": "Is the bread charged separately?"
+   },
+   {
+    "es": "Estaba todo muy rico.",
+    "de": "Es war alles sehr lecker.",
+    "en": "Everything was delicious."
+   },
+   {
+    "es": "¿Nos trae la cuenta, por favor?",
+    "de": "Bringen Sie uns bitte die Rechnung?",
+    "en": "Could you bring us the bill, please?"
+   },
+   {
+    "es": "La cuenta, por favor.",
+    "de": "Die Rechnung, bitte.",
+    "en": "The bill, please."
+   },
+   {
+    "es": "¿Puedo pagar con tarjeta?",
+    "de": "Kann ich mit Karte zahlen?",
+    "en": "Can I pay by card?"
+   },
+   {
+    "es": "¿Pagamos por separado?",
+    "de": "Zahlen wir getrennt?",
+    "en": "Shall we pay separately?"
+   },
+   {
+    "es": "Quédese con el cambio.",
+    "de": "Stimmt so.",
+    "en": "Keep the change."
+   }
+  ]
+ },
+ {
+  "id": "vegan",
+  "icon": "🌱",
+  "level": "A1+",
+  "title_de": "Vegan essen",
+  "title_en": "Eating vegan",
+  "title_es": "Comer vegano",
+  "tip_de": "„Llevar“ heißt hier „enthalten“: „¿Esto lleva leche?“ (Ist da Milch drin?). Verneinung mit „no … ni“: „No como carne ni pescado“. Vorsicht: „vegetariano“ heißt nicht vegan – Ei und Käse sind oft drin, und manchmal landet trotzdem Thunfisch auf dem Teller. Lieber konkret nach tierischen Zutaten fragen. Vegan heißt für einen Mann „vegano“, für eine Frau „vegana“.",
+  "tip_en": "“Llevar” here means “to contain”: “¿Esto lleva leche?” (Does this have milk in it?). Negate with “no … ni”: “No como carne ni pescado”. Careful: “vegetariano” does not mean vegan – egg and cheese are common, and tuna sometimes still turns up. Ask specifically about animal ingredients. Vegan is “vegano” for a man, “vegana” for a woman.",
+  "items": [
+   {
+    "es": "Soy vegano.",
+    "de": "Ich bin Veganer.",
+    "en": "I’m vegan.",
+    "note_de": "als Frau: Soy vegana",
+    "note_en": "said by a woman: Soy vegana"
+   },
+   {
+    "es": "No como carne ni pescado.",
+    "de": "Ich esse weder Fleisch noch Fisch.",
+    "en": "I don’t eat meat or fish."
+   },
+   {
+    "es": "Tampoco como huevos ni lácteos.",
+    "de": "Ich esse auch keine Eier und keine Milchprodukte.",
+    "en": "I don’t eat eggs or dairy either."
+   },
+   {
+    "es": "¿Esto lleva leche?",
+    "de": "Ist da Milch drin?",
+    "en": "Does this have milk in it?"
+   },
+   {
+    "es": "¿Lleva huevo?",
+    "de": "Ist Ei drin?",
+    "en": "Does it have egg in it?"
+   },
+   {
+    "es": "¿Lleva jamón?",
+    "de": "Ist Schinken drin?",
+    "en": "Does it have ham in it?"
+   },
+   {
+    "es": "¿Tienen platos veganos?",
+    "de": "Haben Sie vegane Gerichte?",
+    "en": "Do you have vegan dishes?"
+   },
+   {
+    "es": "¿Qué opciones veganas hay?",
+    "de": "Welche veganen Optionen gibt es?",
+    "en": "What vegan options are there?"
+   },
+   {
+    "es": "¿Se puede hacer sin queso?",
+    "de": "Geht das auch ohne Käse?",
+    "en": "Can it be made without cheese?"
+   },
+   {
+    "es": "Sin mantequilla, por favor.",
+    "de": "Ohne Butter, bitte.",
+    "en": "No butter, please."
+   },
+   {
+    "es": "¿El caldo es de verduras?",
+    "de": "Ist die Brühe eine Gemüsebrühe?",
+    "en": "Is the stock vegetable stock?"
+   },
+   {
+    "es": "¿Las patatas bravas llevan alioli?",
+    "de": "Ist bei den Patatas bravas Aioli dabei?",
+    "en": "Do the patatas bravas come with aioli?",
+    "note_de": "Alioli ist oft mit Ei gemacht; LatAm: papas",
+    "note_en": "alioli is often made with egg; Latin America: papas"
+   },
+   {
+    "es": "con aceite de oliva",
+    "de": "mit Olivenöl",
+    "en": "with olive oil"
+   },
+   {
+    "es": "Una hamburguesa vegetal, por favor.",
+    "de": "Einen pflanzlichen Burger, bitte.",
+    "en": "A plant-based burger, please."
+   },
+   {
+    "es": "Nada de origen animal, por favor.",
+    "de": "Nichts Tierisches, bitte.",
+    "en": "Nothing of animal origin, please."
+   },
+   {
+    "es": "¿Lleva miel?",
+    "de": "Ist Honig drin?",
+    "en": "Does it have honey in it?"
+   }
+  ]
+ },
+ {
+  "id": "shopping",
+  "icon": "🛍️",
+  "level": "A1+",
+  "title_de": "Einkaufen",
+  "title_en": "Shopping",
+  "title_es": "De compras",
+  "tip_de": "Demonstrativa richten sich nach dem Nomen: „este bolso“ (m), „esta camiseta“ (f), „estos zapatos“ (m Pl.). „Esto“ (neutral) zeigt auf etwas Unbekanntes. „Me lo llevo“ = Ich nehme es (mit): „lo“ ist das Ding, „me“ gehört zum Verb „llevarse“ (mitnehmen).",
+  "tip_en": "Demonstratives agree with the noun: “este bolso” (m), “esta camiseta” (f), “estos zapatos” (m pl). “Esto” (neuter) points at something unnamed. “Me lo llevo” = I’ll take it: “lo” is the thing, “me” belongs to the verb “llevarse” (to take away).",
+  "items": [
+   {
+    "es": "Solo estoy mirando.",
+    "de": "Ich schaue nur.",
+    "en": "I’m just looking."
+   },
+   {
+    "es": "Busco un regalo.",
+    "de": "Ich suche ein Geschenk.",
+    "en": "I’m looking for a present."
+   },
+   {
+    "es": "¿Cuánto cuesta esta camiseta?",
+    "de": "Was kostet dieses T-Shirt?",
+    "en": "How much is this T-shirt?"
+   },
+   {
+    "es": "¿Tiene una talla más grande?",
+    "de": "Haben Sie eine Nummer größer?",
+    "en": "Do you have a bigger size?"
+   },
+   {
+    "es": "¿Lo tiene en negro?",
+    "de": "Haben Sie das in Schwarz?",
+    "en": "Do you have it in black?"
+   },
+   {
+    "es": "¿Me lo puedo probar?",
+    "de": "Kann ich das anprobieren?",
+    "en": "Can I try it on?"
+   },
+   {
+    "es": "¿Dónde están los probadores?",
+    "de": "Wo sind die Umkleiden?",
+    "en": "Where are the fitting rooms?"
+   },
+   {
+    "es": "Me queda pequeño.",
+    "de": "Das ist mir zu klein.",
+    "en": "It’s too small for me."
+   },
+   {
+    "es": "Me lo llevo.",
+    "de": "Ich nehme es.",
+    "en": "I’ll take it."
+   },
+   {
+    "es": "Es demasiado caro.",
+    "de": "Das ist zu teuer.",
+    "en": "It’s too expensive."
+   },
+   {
+    "es": "¿Hay descuento?",
+    "de": "Gibt es Rabatt?",
+    "en": "Is there a discount?"
+   },
+   {
+    "es": "No necesito bolsa, gracias.",
+    "de": "Ich brauche keine Tüte, danke.",
+    "en": "I don’t need a bag, thanks."
+   },
+   {
+    "es": "¿Me da el tique, por favor?",
+    "de": "Geben Sie mir bitte den Kassenbon?",
+    "en": "Could I have the receipt, please?",
+    "note_de": "Spanien auch: el ticket; LatAm: el recibo / la boleta",
+    "note_en": "Spain also: el ticket; Latin America: el recibo / la boleta"
+   },
+   {
+    "es": "¿Puedo devolverlo?",
+    "de": "Kann ich es zurückgeben?",
+    "en": "Can I return it?"
+   },
+   {
+    "es": "¿A qué hora cierran?",
+    "de": "Wann schließen Sie?",
+    "en": "What time do you close?"
+   },
+   {
+    "es": "¿Abren los domingos?",
+    "de": "Haben Sie sonntags geöffnet?",
+    "en": "Are you open on Sundays?"
+   }
+  ]
+ },
+ {
+  "id": "emergency",
+  "icon": "🚑",
+  "level": "A1+",
+  "title_de": "Notfall",
+  "title_en": "Emergencies",
+  "title_es": "Emergencias",
+  "tip_de": "Notruf in ganz Spanien (und EU): 112. Bitten an Fremde in der Sie-Form – der Imperativ von usted endet bei -ar-Verben auf -e: „llame“ (rufen Sie), „ayude“; bei -er/-ir auf -a: „venga“ (kommen Sie). „Me han robado …“ = man hat mir … gestohlen.",
+  "tip_en": "The emergency number everywhere in Spain (and the EU) is 112. Ask strangers in the usted form – the usted imperative of -ar verbs ends in -e: “llame” (call), “ayude”; -er/-ir verbs end in -a: “venga” (come). “Me han robado …” = someone has stolen my …",
+  "items": [
+   {
+    "es": "¡Ayuda!",
+    "de": "Hilfe!",
+    "en": "Help!"
+   },
+   {
+    "es": "¡Socorro!",
+    "de": "Hilfe! (Notruf)",
+    "en": "Help! (distress)"
+   },
+   {
+    "es": "¡Cuidado!",
+    "de": "Vorsicht!",
+    "en": "Watch out!"
+   },
+   {
+    "es": "Es una emergencia.",
+    "de": "Es ist ein Notfall.",
+    "en": "It’s an emergency."
+   },
+   {
+    "es": "Llame a una ambulancia.",
+    "de": "Rufen Sie einen Krankenwagen.",
+    "en": "Call an ambulance."
+   },
+   {
+    "es": "Llame a la policía.",
+    "de": "Rufen Sie die Polizei.",
+    "en": "Call the police."
+   },
+   {
+    "es": "Necesito un médico.",
+    "de": "Ich brauche einen Arzt.",
+    "en": "I need a doctor."
+   },
+   {
+    "es": "Ha habido un accidente.",
+    "de": "Es hat einen Unfall gegeben.",
+    "en": "There’s been an accident."
+   },
+   {
+    "es": "Mi amigo está herido.",
+    "de": "Mein Freund ist verletzt.",
+    "en": "My friend is injured.",
+    "note_de": "Freundin: Mi amiga está herida",
+    "note_en": "female friend: Mi amiga está herida"
+   },
+   {
+    "es": "Me han robado la cartera.",
+    "de": "Man hat mir den Geldbeutel gestohlen.",
+    "en": "My wallet has been stolen."
+   },
+   {
+    "es": "He perdido el móvil.",
+    "de": "Ich habe mein Handy verloren.",
+    "en": "I’ve lost my phone.",
+    "note_de": "LatAm: el celular",
+    "note_en": "Latin America: el celular"
+   },
+   {
+    "es": "¿Dónde está el hospital más cercano?",
+    "de": "Wo ist das nächste Krankenhaus?",
+    "en": "Where is the nearest hospital?"
+   },
+   {
+    "es": "Me encuentro mal.",
+    "de": "Mir geht es schlecht.",
+    "en": "I feel unwell."
+   },
+   {
+    "es": "Me duele mucho.",
+    "de": "Es tut sehr weh.",
+    "en": "It hurts a lot."
+   },
+   {
+    "es": "Venga rápido, por favor.",
+    "de": "Kommen Sie bitte schnell.",
+    "en": "Please come quickly."
+   },
+   {
+    "es": "El número de emergencias es el ciento doce.",
+    "de": "Die Notrufnummer ist die 112.",
+    "en": "The emergency number is 112."
+   }
+  ]
+ }
+]

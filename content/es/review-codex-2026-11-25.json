@@ -1,0 +1,242 @@
+[
+  {
+    "unit": "alphabet",
+    "es": "",
+    "field": "tip_de",
+    "problem": "“rauhes” uses obsolete German spelling.",
+    "fix": "Replace “ein rauhes ch” with “ein raues ch”.",
+    "severity": "error"
+  },
+  {
+    "unit": "alphabet",
+    "es": "",
+    "field": "tip_de",
+    "problem": "The geographical pronunciation rule omits seseo in parts of Andalusia; “in Spain” is too broad. See [RAE/ASALE: seseo](https://www.rae.es/dpd/seseo).",
+    "fix": "Replace the c/z sentence with: In weiten Teilen Spaniens spricht man c vor e/i und z wie das englische th in „think“; in Lateinamerika, auf den Kanaren und in Teilen Andalusiens wie s.",
+    "severity": "style"
+  },
+  {
+    "unit": "alphabet",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The geographical pronunciation rule omits seseo in parts of Andalusia; “in Spain” is too broad. See [RAE/ASALE: seseo](https://www.rae.es/dpd/seseo).",
+    "fix": "Replace the c/z sentence with: In much of Spain, c before e/i and z sound like th in “think”; in Latin America, the Canaries and parts of Andalusia they sound like s.",
+    "severity": "style"
+  },
+  {
+    "unit": "greetings",
+    "es": "Que tengas un buen día.",
+    "field": "note_de",
+    "problem": "“Subjunctive after que” suggests that que generally requires the subjunctive. Here it is an independent wish introduced by que.",
+    "fix": "Subjuntivo in Wünschen mit „que“: „Que tengas un buen día“. Als Ganzes lernen.",
+    "severity": "error"
+  },
+  {
+    "unit": "greetings",
+    "es": "Que tengas un buen día.",
+    "field": "note_en",
+    "problem": "“Subjunctive after que” suggests that que generally requires the subjunctive. Here it is an independent wish introduced by que.",
+    "fix": "Subjunctive in wishes introduced by “que”: “Que tengas un buen día”. Learn it as a chunk.",
+    "severity": "error"
+  },
+  {
+    "unit": "numbers1",
+    "es": "",
+    "field": "tip_de",
+    "problem": "“From 16 on” incorrectly extends one-word spelling to all higher numbers.",
+    "fix": "Replace “Ab 16 schreibt man zusammen” with “Die Zahlen von 16 bis 29 schreibt man zusammen”.",
+    "severity": "error"
+  },
+  {
+    "unit": "numbers1",
+    "es": "",
+    "field": "tip_en",
+    "problem": "“From 16 on” incorrectly extends one-word spelling to all higher numbers.",
+    "fix": "Replace “From 16 on the numbers are written as one word” with “The numbers from 16 to 29 are written as one word”.",
+    "severity": "error"
+  },
+  {
+    "unit": "numbers2",
+    "es": "",
+    "field": "tip_de",
+    "problem": "The rule for y needs to specify tens plus units: exact tens such as cuarenta have no y.",
+    "fix": "Replace “ab 31 mit „y“: treinta y uno” with “Bei 31–99 verbindet man Zehner und Einer mit „y“, sofern ein Einer folgt: treinta y uno; glatte Zehner stehen allein: cuarenta”.",
+    "severity": "style"
+  },
+  {
+    "unit": "numbers2",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The rule for y needs to specify tens plus units: exact tens such as cuarenta have no y.",
+    "fix": "Replace “from 31 on with “y”: treinta y uno” with “In 31–99, join tens and units with “y” when there is a units component: treinta y uno; exact tens stand alone: cuarenta”.",
+    "severity": "style"
+  },
+  {
+    "unit": "time",
+    "es": "",
+    "field": "tip_de",
+    "problem": "Weekday names do not always take an article: Hoy es lunes is a basic counterexample. Limit the rule to temporal expressions meaning on Monday/on Mondays.",
+    "fix": "Replace the final sentence with: Wochentage schreibt man klein. Als Zeitangabe: „el lunes“ = am Montag, „los lunes“ = montags; nach „ser“ ohne Artikel: „Hoy es lunes“.",
+    "severity": "error"
+  },
+  {
+    "unit": "time",
+    "es": "",
+    "field": "tip_en",
+    "problem": "Weekday names do not always take an article: Hoy es lunes is a basic counterexample. Limit the rule to temporal expressions meaning on Monday/on Mondays.",
+    "fix": "Replace the final sentence with: Weekdays are lowercase. For time expressions, “el lunes” means on Monday and “los lunes” on Mondays; after “ser”, omit the article: “Hoy es lunes”.",
+    "severity": "error"
+  },
+  {
+    "unit": "directions",
+    "es": "Está a cinco minutos a pie.",
+    "field": "de",
+    "problem": "The German gloss is an awkward calque and lacks an expression of distance.",
+    "fix": "Es ist fünf Gehminuten entfernt.",
+    "severity": "style"
+  },
+  {
+    "unit": "survival",
+    "es": "",
+    "field": "tip_de",
+    "problem": "Not all Spanish questions are statements with rising intonation. Neutral questions with a question word commonly have falling final intonation.",
+    "fix": "Replace the last sentence with: Ja-/Nein-Fragen können dieselbe Wortstellung wie Aussagen haben und enden oft mit steigender Intonation. Fragen mit Fragewort haben häufig fallende Schlussintonation. Geschriebene direkte Fragen stehen zwischen ¿ und ?.",
+    "severity": "error"
+  },
+  {
+    "unit": "survival",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The intonation explanation should distinguish yes/no questions from questions with a question word.",
+    "fix": "Replace the last sentence with: Yes/no questions can have the same word order as statements and often end with rising intonation. Questions with a question word commonly end with falling intonation. Written direct questions use ¿ at the start and ? at the end.",
+    "severity": "style"
+  },
+  {
+    "unit": "vegan",
+    "es": "",
+    "field": "tip_de",
+    "problem": "The example demonstrates no … ni, not the stated ni … ni pattern. Both patterns are valid, but the explanation and example should match.",
+    "fix": "Replace “Verneinung mit „ni … ni“” with “Verneinung mit „no … ni“”.",
+    "severity": "error"
+  },
+  {
+    "unit": "vegan",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The example demonstrates no … ni, not the stated ni … ni pattern. Both patterns are valid, but the explanation and example should match.",
+    "fix": "Replace “Negate with “ni … ni”” with “Negate with “no … ni””.",
+    "severity": "error"
+  },
+  {
+    "unit": "vegan",
+    "es": "",
+    "field": "tip_de",
+    "problem": "Eggs and cheese are compatible with vegetarian food; their presence does not constitute a loose interpretation of vegetariano. Tuna is not vegetarian. The tip conflates vegetarian and vegan.",
+    "fix": "Replace the warning with: „Vegetarisch“ ist nicht dasselbe wie „vegan“: Vegetarische Gerichte können Ei und Käse enthalten, aber keinen Thunfisch. Bei veganer Ernährung konkret nach tierischen Zutaten fragen.",
+    "severity": "error"
+  },
+  {
+    "unit": "vegan",
+    "es": "",
+    "field": "tip_en",
+    "problem": "Eggs and cheese are compatible with vegetarian food; their presence does not constitute a loose interpretation of vegetariano. Tuna is not vegetarian. The tip conflates vegetarian and vegan.",
+    "fix": "Replace the warning with: Vegetarian does not mean vegan: vegetarian dishes may contain eggs and cheese, but not tuna. If you eat vegan, ask specifically about animal ingredients.",
+    "severity": "error"
+  },
+  {
+    "unit": "shopping",
+    "es": "",
+    "field": "tip_de",
+    "problem": "In me lo llevo, me is part of the pronominal verb llevarse (take away), not a separate beneficiary meaning for me.",
+    "fix": "Replace the final sentence with: „Me lo llevo“ = Ich nehme es (mit): „lo“ ist das direkte Objekt; „me“ gehört zum pronominalen Verb „llevarse“ (mitnehmen).",
+    "severity": "error"
+  },
+  {
+    "unit": "shopping",
+    "es": "",
+    "field": "tip_en",
+    "problem": "In me lo llevo, me is part of the pronominal verb llevarse (take away), not a separate beneficiary meaning for me.",
+    "fix": "Replace the final sentence with: “Me lo llevo” = I’ll take it: “lo” is the direct object; “me” belongs to the pronominal verb “llevarse” (take away).",
+    "severity": "error"
+  },
+  {
+    "unit": "cafe",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The literal gloss “will you put me …?” makes me sound like the object being placed. In the Spanish request, me means for me.",
+    "fix": "Replace “literally: will you put me …?” with “literally: will you put … out for me?”.",
+    "severity": "style"
+  },
+  {
+    "unit": "transport",
+    "es": "¿Cuánto se tarda al aeropuerto?",
+    "field": "en",
+    "problem": "The English gloss is missing a verb of travel after take.",
+    "fix": "How long does it take to get to the airport?",
+    "severity": "error"
+  },
+  {
+    "unit": "pharmacy",
+    "es": "¿Tiene algo para la alergia?",
+    "field": "de",
+    "problem": "“gegen Allergie” is unnatural German without an article or plural.",
+    "fix": "Haben Sie etwas gegen Allergien?",
+    "severity": "style"
+  },
+  {
+    "unit": "aboutme",
+    "es": "",
+    "field": "tip_de",
+    "problem": "The y → e rule depends on the initial vowel sound /i/, not merely the letters i-/hi-. It does not apply before the glide in hielo/hierro. See [RAE orthography](https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf).",
+    "fix": "Replace the final sentence with: „y“ wird vor dem Vokallaut /i/ zu „e“: „alemán e inglés“. Vor einem Diphthong wie in „hielo“ bleibt „y“: „agua y hielo“.",
+    "severity": "error"
+  },
+  {
+    "unit": "aboutme",
+    "es": "",
+    "field": "tip_en",
+    "problem": "The y → e rule depends on the initial vowel sound /i/, not merely the letters i-/hi-. It does not apply before the glide in hielo/hierro. See [RAE orthography](https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf).",
+    "fix": "Replace the final sentence with: “y” becomes “e” before the vowel sound /i/: “alemán e inglés”. It stays “y” before a diphthong as in “hielo”: “agua y hielo”.",
+    "severity": "error"
+  },
+  {
+    "unit": "work",
+    "es": "",
+    "field": "tip_de",
+    "problem": "Te in Te llamo is a direct object, so this is not an example of an indirect object pronoun. The rule also overstates preverbal placement: pronouns can attach to infinitives and gerunds and must attach to affirmative imperatives.",
+    "fix": "Replace the first three sentences with: Indirekte Objektpronomen: „te“ (dir), „le“ (ihm/ihr/Ihnen), „os“ (euch, Spanien), „les“ (ihnen/Ihnen Pl.). Bei konjugierten Verben stehen sie normalerweise davor: „Te mando el documento“, „Le mando el documento“. Bei Infinitiven und Gerundien können sie angehängt werden, beim bejahten Imperativ müssen sie angehängt werden: „mandarte“, „mandándote“, „mándame“.",
+    "severity": "error"
+  },
+  {
+    "unit": "work",
+    "es": "",
+    "field": "tip_en",
+    "problem": "Te in Te llamo is a direct object, so this is not an example of an indirect object pronoun. The rule also overstates preverbal placement: pronouns can attach to infinitives and gerunds and must attach to affirmative imperatives.",
+    "fix": "Replace the first three sentences with: Indirect object pronouns: “te” (to you), “le” (to him/her/you formal), “os” (to you plural informal, Spain), “les” (to them/you plural formal). They normally precede a conjugated verb: “Te mando el documento”, “Le mando el documento”. They can attach to infinitives and gerunds and must attach to affirmative imperatives: “mandarte”, “mandándote”, “mándame”.",
+    "severity": "error"
+  },
+  {
+    "unit": "nightout",
+    "es": "",
+    "field": "tip_de",
+    "problem": "Vosotros is the informal plural in most of Spain, not the universal form for addressing any group. Formal address uses ustedes, and ustedes is also usual for informal groups in the Canaries.",
+    "fix": "Replace the first sentence with: In den meisten Teilen Spaniens spricht man eine Gruppe informell mit „vosotros“ (rein weiblich: „vosotras“) an: „¿Qué tenéis?“, „¿Queréis otra?“. Formell und auf den Kanaren auch informell verwendet man „ustedes“.",
+    "severity": "error"
+  },
+  {
+    "unit": "nightout",
+    "es": "",
+    "field": "tip_en",
+    "problem": "Vosotros is the informal plural in most of Spain, not the universal form for addressing any group. Formal address uses ustedes, and ustedes is also usual for informal groups in the Canaries.",
+    "fix": "Replace the first sentence with: In most of Spain, address a group informally with “vosotros” (an all-female group: “vosotras”): “¿Qué tenéis?”, “¿Queréis otra?”. Use “ustedes” formally; in the Canaries, “ustedes” is also usual informally.",
+    "severity": "error"
+  },
+  {
+    "unit": "smalltalk2",
+    "es": "El tiempo y charlar",
+    "field": "title_es",
+    "problem": "The title awkwardly coordinates a noun phrase with an infinitive; a parallel nominal title reads more naturally.",
+    "fix": "El tiempo y la charla informal",
+    "severity": "style"
+  }
+]

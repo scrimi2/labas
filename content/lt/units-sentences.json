@@ -1,0 +1,1117 @@
+[
+ {
+  "id": "cafe",
+  "icon": "☕",
+  "level": "A1+",
+  "title_de": "Im Café",
+  "title_en": "At the café",
+  "title_lt": "Kavinėje",
+  "tip_de": "Bestellen geht mit Akkusativ: „Vieną kavą“ (eine Kaffee). Nach „norėčiau“ (ich hätte gern) und „be“ (ohne) steht der Genitiv: „norėčiau kavos“, „be cukraus“.",
+  "tip_en": "Ordering uses the accusative: “Vieną kavą” (one coffee). After “norėčiau” (I’d like) and “be” (without) use the genitive: “norėčiau kavos”, “be cukraus”.",
+  "items": [
+   {
+    "lt": "Be cukraus, prašau.",
+    "de": "Ohne Zucker, bitte.",
+    "en": "Without sugar, please."
+   },
+   {
+    "lt": "Dar vieną, prašau.",
+    "de": "Noch einen, bitte.",
+    "en": "Another one, please."
+   },
+   {
+    "lt": "Išsinešti, prašau.",
+    "de": "Zum Mitnehmen, bitte.",
+    "en": "To go, please."
+   },
+   {
+    "lt": "Gersite čia ar išsinešite?",
+    "de": "Trinken Sie hier oder nehmen Sie mit?",
+    "en": "Drinking here or taking away?"
+   },
+   {
+    "lt": "Ar dar dirbate?",
+    "de": "Haben Sie noch offen?",
+    "en": "Are you still open?",
+    "note_de": "wörtlich: Arbeiten Sie noch?",
+    "note_en": "literally: are you still working?"
+   },
+   {
+    "lt": "Kada užsidarote?",
+    "de": "Wann schließen Sie?",
+    "en": "When do you close?"
+   },
+   {
+    "lt": "Ar ši vieta laisva?",
+    "de": "Ist dieser Platz frei?",
+    "en": "Is this seat free?"
+   },
+   {
+    "lt": "Ar galima čia atsisėsti?",
+    "de": "Darf ich mich hier hinsetzen?",
+    "en": "May I sit here?"
+   },
+   {
+    "lt": "Kiek kainuoja kapučinas?",
+    "de": "Was kostet ein Cappuccino?",
+    "en": "How much is a cappuccino?"
+   },
+   {
+    "lt": "Ar galite pašildyti?",
+    "de": "Können Sie es aufwärmen?",
+    "en": "Can you warm it up?"
+   },
+   {
+    "lt": "Ar ši bandelė veganiška?",
+    "de": "Ist dieses Gebäck vegan?",
+    "en": "Is this bun vegan?"
+   },
+   {
+    "lt": "Ar galiu sumokėti telefonu?",
+    "de": "Kann ich mit dem Handy bezahlen?",
+    "en": "Can I pay with my phone?"
+   },
+   {
+    "lt": "Ar turite augalinio pieno?",
+    "de": "Haben Sie Pflanzenmilch?",
+    "en": "Do you have plant milk?"
+   },
+   {
+    "lt": "Vieną kavą ir vieną arbatą, prašau.",
+    "de": "Einen Kaffee und einen Tee, bitte.",
+    "en": "One coffee and one tea, please."
+   },
+   {
+    "lt": "Kur galima įkrauti telefoną?",
+    "de": "Wo kann ich mein Handy laden?",
+    "en": "Where can I charge my phone?"
+   },
+   {
+    "lt": "Ką turite be pieno ir kiaušinių?",
+    "de": "Was haben Sie ohne Milch und Eier?",
+    "en": "What do you have without milk and eggs?"
+   },
+   {
+    "lt": "Norėčiau didelės kavos su avižų pienu.",
+    "de": "Ich hätte gern einen großen Kaffee mit Hafermilch.",
+    "en": "I’d like a large coffee with oat milk."
+   },
+   {
+    "lt": "Labai ačiū, buvo labai skanu.",
+    "de": "Vielen Dank, es war sehr lecker.",
+    "en": "Thanks a lot, it was very tasty."
+   },
+   {
+    "lt": "Atsiprašau, aš užsisakiau kavą su avižų pienu.",
+    "de": "Entschuldigung, ich hatte Kaffee mit Hafermilch bestellt.",
+    "en": "Excuse me, I ordered coffee with oat milk."
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "transport",
+  "icon": "🚌",
+  "level": "A1+",
+  "title_de": "Bus, Bahn & Bolt",
+  "title_en": "Bus, train & Bolt",
+  "title_lt": "Viešasis transportas",
+  "tip_de": "„į“ + Akkusativ = wohin: į centrą, į Kauną, į Trakus. „iki“ + Genitiv = bis: iki Katedros aikštės. „po“ + Genitiv = in (Zeit): po trijų minučių.",
+  "tip_en": "“į” + accusative = to (where): į centrą, į Kauną, į Trakus. “iki” + genitive = as far as: iki Katedros aikštės. “po” + genitive = in (time): po trijų minučių.",
+  "items": [
+   {
+    "lt": "Kokia kita stotelė?",
+    "de": "Was ist die nächste Haltestelle?",
+    "en": "What is the next stop?"
+   },
+   {
+    "lt": "Ar ši vieta užimta?",
+    "de": "Ist dieser Platz besetzt?",
+    "en": "Is this seat taken?"
+   },
+   {
+    "lt": "Važiuosiu paspirtuku.",
+    "de": "Ich fahre mit dem E-Scooter.",
+    "en": "I’ll take an e-scooter."
+   },
+   {
+    "lt": "Man reikia išlipti čia.",
+    "de": "Ich muss hier aussteigen.",
+    "en": "I need to get off here."
+   },
+   {
+    "lt": "Kur yra traukinių stotis?",
+    "de": "Wo ist der Bahnhof?",
+    "en": "Where is the train station?"
+   },
+   {
+    "lt": "Einu pėsčiomis, čia netoli.",
+    "de": "Ich gehe zu Fuß, es ist nicht weit.",
+    "en": "I’m walking, it’s close by."
+   },
+   {
+    "lt": "Atsiprašau, ar galiu praeiti?",
+    "de": "Entschuldigung, darf ich durch?",
+    "en": "Excuse me, may I get through?"
+   },
+   {
+    "lt": "Kur galima nusipirkti bilietą?",
+    "de": "Wo kann man ein Ticket kaufen?",
+    "en": "Where can I buy a ticket?"
+   },
+   {
+    "lt": "Kur yra artimiausia stotelė?",
+    "de": "Wo ist die nächste Haltestelle?",
+    "en": "Where is the nearest stop?"
+   },
+   {
+    "lt": "Vieną bilietą į Kauną, prašau.",
+    "de": "Ein Ticket nach Kaunas, bitte.",
+    "en": "One ticket to Kaunas, please."
+   },
+   {
+    "lt": "Ar šis autobusas važiuoja į centrą?",
+    "de": "Fährt dieser Bus ins Zentrum?",
+    "en": "Does this bus go to the centre?"
+   },
+   {
+    "lt": "Kuris autobusas važiuoja į oro uostą?",
+    "de": "Welcher Bus fährt zum Flughafen?",
+    "en": "Which bus goes to the airport?"
+   },
+   {
+    "lt": "Kada atvažiuos kitas autobusas?",
+    "de": "Wann kommt der nächste Bus?",
+    "en": "When will the next bus come?"
+   },
+   {
+    "lt": "Mašina atvažiuos po trijų minučių.",
+    "de": "Das Auto kommt in drei Minuten.",
+    "en": "The car will arrive in three minutes."
+   },
+   {
+    "lt": "Ar šis troleibusas važiuoja į stotį?",
+    "de": "Fährt dieser Trolleybus zum Bahnhof?",
+    "en": "Does this trolleybus go to the station?"
+   },
+   {
+    "lt": "Iš kurio perono išvyksta traukinys?",
+    "de": "Von welchem Bahnsteig fährt der Zug ab?",
+    "en": "Which platform does the train leave from?"
+   },
+   {
+    "lt": "Kiek stotelių iki Katedros aikštės?",
+    "de": "Wie viele Haltestellen bis zum Kathedralenplatz?",
+    "en": "How many stops to Cathedral Square?"
+   },
+   {
+    "lt": "Ar galiu mokėti kortele autobuse?",
+    "de": "Kann ich im Bus mit Karte zahlen?",
+    "en": "Can I pay by card on the bus?"
+   },
+   {
+    "lt": "Bilietą galima nusipirkti programėlėje.",
+    "de": "Das Ticket kann man in der App kaufen.",
+    "en": "You can buy the ticket in the app."
+   },
+   {
+    "lt": "Ar galite mane išleisti prie viešbučio?",
+    "de": "Können Sie mich am Hotel rauslassen?",
+    "en": "Can you drop me off at the hotel?"
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "supermarket",
+  "icon": "🛒",
+  "level": "A1+",
+  "title_de": "Im Supermarkt",
+  "title_en": "At the supermarket",
+  "title_lt": "Prekybos centre",
+  "tip_de": "Verneinung macht aus dem Akkusativ einen Genitiv: „Turiu kortelę“ → „Neturiu kortelės“. Auch „ieškoti“ (suchen) und „reikia“ (brauchen) wollen den Genitiv.",
+  "tip_en": "Negation turns the accusative into the genitive: “Turiu kortelę” → “Neturiu kortelės”. “ieškoti” (look for) and “reikia” (need) also take the genitive.",
+  "items": [
+   {
+    "lt": "Kur yra kasos?",
+    "de": "Wo sind die Kassen?",
+    "en": "Where are the checkouts?"
+   },
+   {
+    "lt": "Ar ši kasa dirba?",
+    "de": "Ist diese Kasse offen?",
+    "en": "Is this checkout open?"
+   },
+   {
+    "lt": "Kur yra daržovės?",
+    "de": "Wo ist das Gemüse?",
+    "en": "Where are the vegetables?"
+   },
+   {
+    "lt": "Ar turite tofu?",
+    "de": "Haben Sie Tofu?",
+    "en": "Do you have tofu?"
+   },
+   {
+    "lt": "Man reikia maišelio.",
+    "de": "Ich brauche eine Tüte.",
+    "en": "I need a bag."
+   },
+   {
+    "lt": "Ar tai be laktozės?",
+    "de": "Ist das laktosefrei?",
+    "en": "Is this lactose-free?"
+   },
+   {
+    "lt": "Ar ši duona šviežia?",
+    "de": "Ist dieses Brot frisch?",
+    "en": "Is this bread fresh?"
+   },
+   {
+    "lt": "Ne, neturiu kortelės.",
+    "de": "Nein, ich habe keine Karte.",
+    "en": "No, I don’t have a card."
+   },
+   {
+    "lt": "Ar galite man padėti?",
+    "de": "Können Sie mir helfen?",
+    "en": "Can you help me?"
+   },
+   {
+    "lt": "Savitarnos kasa neveikia.",
+    "de": "Die Selbstbedienungskasse funktioniert nicht.",
+    "en": "The self-checkout isn’t working."
+   },
+   {
+    "lt": "Ar turite nuolaidų kortelę?",
+    "de": "Haben Sie eine Kundenkarte?",
+    "en": "Do you have a loyalty card?",
+    "note_de": "Das fragt die Kassiererin fast immer.",
+    "note_en": "The cashier almost always asks this."
+   },
+   {
+    "lt": "Kur galima grąžinti butelius?",
+    "de": "Wo kann man Flaschen zurückgeben?",
+    "en": "Where can I return bottles?",
+    "note_de": "Litauen hat Pfand (užstatas).",
+    "note_en": "Lithuania has a bottle deposit (užstatas)."
+   },
+   {
+    "lt": "Kur galiu rasti avižų pieno?",
+    "de": "Wo finde ich Hafermilch?",
+    "en": "Where can I find oat milk?"
+   },
+   {
+    "lt": "Ieškau juodos ruginės duonos.",
+    "de": "Ich suche dunkles Roggenbrot.",
+    "en": "I’m looking for dark rye bread."
+   },
+   {
+    "lt": "Duokite, prašau, pusę kilogramo.",
+    "de": "Geben Sie mir bitte ein halbes Kilo.",
+    "en": "Give me half a kilo, please."
+   },
+   {
+    "lt": "Kiek kainuoja kilogramas obuolių?",
+    "de": "Was kostet ein Kilo Äpfel?",
+    "en": "How much is a kilo of apples?"
+   },
+   {
+    "lt": "Ačiū, gražios dienos!",
+    "de": "Danke, einen schönen Tag!",
+    "en": "Thanks, have a nice day!"
+   },
+   {
+    "lt": "Ar turite didesnį maišelį?",
+    "de": "Haben Sie eine größere Tüte?",
+    "en": "Do you have a bigger bag?"
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "pharmacy",
+  "icon": "💊",
+  "level": "A1+",
+  "title_de": "Apotheke & Arzt",
+  "title_en": "Pharmacy & doctor",
+  "title_lt": "Vaistinėje ir pas gydytoją",
+  "tip_de": "Schmerzen: „Man skauda“ + Akkusativ (mir tut … weh): „Man skauda gerklę“. „nuo“ + Genitiv = gegen: vaistai nuo galvos skausmo.",
+  "tip_en": "Pain: “Man skauda” + accusative (… hurts me): “Man skauda gerklę”. “nuo” + genitive = for/against: vaistai nuo galvos skausmo.",
+  "items": [
+   {
+    "lt": "Man skauda čia.",
+    "de": "Es tut hier weh.",
+    "en": "It hurts here."
+   },
+   {
+    "lt": "Man sloga.",
+    "de": "Ich habe Schnupfen.",
+    "en": "I have a runny nose."
+   },
+   {
+    "lt": "Jau tris dienas.",
+    "de": "Schon seit drei Tagen.",
+    "en": "For three days already."
+   },
+   {
+    "lt": "Jaučiuosi geriau.",
+    "de": "Ich fühle mich besser.",
+    "en": "I feel better."
+   },
+   {
+    "lt": "Man skauda gerklę.",
+    "de": "Ich habe Halsschmerzen.",
+    "en": "I have a sore throat."
+   },
+   {
+    "lt": "Man svaigsta galva.",
+    "de": "Mir ist schwindelig.",
+    "en": "I feel dizzy."
+   },
+   {
+    "lt": "Turiu temperatūros.",
+    "de": "Ich habe Fieber.",
+    "en": "I have a temperature."
+   },
+   {
+    "lt": "Ar reikia recepto?",
+    "de": "Braucht man ein Rezept?",
+    "en": "Do I need a prescription?"
+   },
+   {
+    "lt": "Ar turite pleistrų?",
+    "de": "Haben Sie Pflaster?",
+    "en": "Do you have plasters?"
+   },
+   {
+    "lt": "Ar turite ko nors nuo peršalimo?",
+    "de": "Haben Sie etwas gegen Erkältung?",
+    "en": "Do you have something for a cold?"
+   },
+   {
+    "lt": "Esu alergiškas penicilinui.",
+    "de": "Ich bin allergisch gegen Penicillin.",
+    "en": "I’m allergic to penicillin.",
+    "note_de": "Frau: alergiška",
+    "note_en": "woman: alergiška"
+   },
+   {
+    "lt": "Tris kartus per dieną po valgio.",
+    "de": "Dreimal täglich nach dem Essen.",
+    "en": "Three times a day after meals."
+   },
+   {
+    "lt": "Man reikia vaistų nuo galvos skausmo.",
+    "de": "Ich brauche etwas gegen Kopfschmerzen.",
+    "en": "I need something for a headache."
+   },
+   {
+    "lt": "Noriu užsiregistruoti pas gydytoją.",
+    "de": "Ich möchte einen Arzttermin.",
+    "en": "I’d like a doctor’s appointment."
+   },
+   {
+    "lt": "Kaip dažnai reikia gerti šiuos vaistus?",
+    "de": "Wie oft muss ich das einnehmen?",
+    "en": "How often do I take this medicine?"
+   },
+   {
+    "lt": "Kur yra visą parą dirbanti vaistinė?",
+    "de": "Wo ist eine 24-Stunden-Apotheke?",
+    "en": "Where is a 24-hour pharmacy?"
+   },
+   {
+    "lt": "Man reikia gydytojo, kuris kalba angliškai.",
+    "de": "Ich brauche einen Arzt, der Englisch spricht.",
+    "en": "I need a doctor who speaks English."
+   },
+   {
+    "lt": "Ar galiu gauti sąskaitą draudimui?",
+    "de": "Kann ich eine Rechnung für die Versicherung bekommen?",
+    "en": "Can I get an invoice for my insurance?"
+   },
+   {
+    "lt": "Ar šiuos vaistus galima vartoti kartu su kitais?",
+    "de": "Kann man das zusammen mit anderen Medikamenten nehmen?",
+    "en": "Can this be taken with other medicines?"
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "aboutme",
+  "icon": "🙋",
+  "level": "A1+",
+  "title_de": "Über mich",
+  "title_en": "About me",
+  "title_lt": "Apie save",
+  "tip_de": "Wo? = Lokativ: Kelnas → Kelne, Vilnius → Vilniuje. Woher? = „iš“ + Genitiv: iš Vokietijos, iš Kelno. Beruf: „Dirbu konsultantu“ (Instrumental).",
+  "tip_en": "Where? = locative: Kelnas → Kelne, Vilnius → Vilniuje. From where? = “iš” + genitive: iš Vokietijos, iš Kelno. Job: “Dirbu konsultantu” (instrumental).",
+  "items": [
+   {
+    "lt": "Mano vardas Moritz.",
+    "de": "Ich heiße Moritz.",
+    "en": "My name is Moritz.",
+    "note_de": "Litauer machen daraus oft „Moricas“.",
+    "note_en": "Lithuanians often adapt it to “Moricas”."
+   },
+   {
+    "lt": "O jūs iš kur?",
+    "de": "Und woher kommen Sie?",
+    "en": "And where are you from?"
+   },
+   {
+    "lt": "Dirbu konsultantu.",
+    "de": "Ich arbeite als Berater.",
+    "en": "I work as a consultant."
+   },
+   {
+    "lt": "Turiu savo įmonę.",
+    "de": "Ich habe meine eigene Firma.",
+    "en": "I have my own company."
+   },
+   {
+    "lt": "Aš iš Vokietijos, iš Kelno.",
+    "de": "Ich komme aus Deutschland, aus Köln.",
+    "en": "I’m from Germany, from Cologne."
+   },
+   {
+    "lt": "Kalbu vokiškai ir angliškai.",
+    "de": "Ich spreche Deutsch und Englisch.",
+    "en": "I speak German and English."
+   },
+   {
+    "lt": "Mėgstu bėgioti ir keliauti.",
+    "de": "Ich laufe und reise gern.",
+    "en": "I like running and travelling."
+   },
+   {
+    "lt": "Čia esu darbo reikalais.",
+    "de": "Ich bin beruflich hier.",
+    "en": "I’m here for work."
+   },
+   {
+    "lt": "Čia mano telefono numeris.",
+    "de": "Hier ist meine Telefonnummer.",
+    "en": "Here is my phone number."
+   },
+   {
+    "lt": "Esu veganas jau daug metų.",
+    "de": "Ich bin seit vielen Jahren vegan.",
+    "en": "I’ve been vegan for many years."
+   },
+   {
+    "lt": "Kiek laiko gyvenate Vilniuje?",
+    "de": "Wie lange leben Sie schon in Vilnius?",
+    "en": "How long have you lived in Vilnius?"
+   },
+   {
+    "lt": "Lietuviškai kalbu tik truputį.",
+    "de": "Ich spreche nur ein bisschen Litauisch.",
+    "en": "I only speak a little Lithuanian."
+   },
+   {
+    "lt": "Labai malonu su jumis susipažinti.",
+    "de": "Sehr schön, Sie kennenzulernen.",
+    "en": "Very nice to meet you."
+   },
+   {
+    "lt": "Galime susirašinėti per WhatsApp.",
+    "de": "Wir können per WhatsApp schreiben.",
+    "en": "We can text on WhatsApp."
+   },
+   {
+    "lt": "Gyvenu Kelne, bet dabar esu Vilniuje.",
+    "de": "Ich wohne in Köln, aber jetzt bin ich in Vilnius.",
+    "en": "I live in Cologne, but now I’m in Vilnius."
+   },
+   {
+    "lt": "Mokausi lietuvių kalbos programėlėje.",
+    "de": "Ich lerne Litauisch mit einer App.",
+    "en": "I’m learning Lithuanian with an app."
+   },
+   {
+    "lt": "Vilniuje būsiu iki gruodžio pirmos dienos.",
+    "de": "Ich bin bis zum 1. Dezember in Vilnius.",
+    "en": "I’ll be in Vilnius until 1 December."
+   },
+   {
+    "lt": "Esu čia pirmą kartą, bet tikrai sugrįšiu.",
+    "de": "Ich bin zum ersten Mal hier, komme aber sicher wieder.",
+    "en": "It’s my first time here, but I’ll definitely be back."
+   },
+   {
+    "lt": "Mano gimtadienis lapkričio dvidešimt trečią dieną.",
+    "de": "Mein Geburtstag ist am 23. November.",
+    "en": "My birthday is on 23 November."
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "understand",
+  "icon": "❓",
+  "level": "A1+",
+  "title_de": "Nachfragen & verstehen",
+  "title_en": "Asking & understanding",
+  "title_lt": "Klausimai",
+  "tip_de": "Ja/Nein-Fragen beginnen mit „Ar“: „Ar galite pakartoti?“. Höflich bittet man mit „Gal galite …?“ (Könnten Sie vielleicht …?).",
+  "tip_en": "Yes/no questions start with “Ar”: “Ar galite pakartoti?”. A softer request is “Gal galite …?” (Could you perhaps …?).",
+  "items": [
+   {
+    "lt": "Nesupratau.",
+    "de": "Das habe ich nicht verstanden.",
+    "en": "I didn’t understand."
+   },
+   {
+    "lt": "Supratau!",
+    "de": "Verstanden!",
+    "en": "Got it!"
+   },
+   {
+    "lt": "Kas tai?",
+    "de": "Was ist das?",
+    "en": "What is this?"
+   },
+   {
+    "lt": "Kodėl ne?",
+    "de": "Warum nicht?",
+    "en": "Why not?"
+   },
+   {
+    "lt": "Prašau, lėčiau.",
+    "de": "Langsamer, bitte.",
+    "en": "Slower, please."
+   },
+   {
+    "lt": "Kuris geresnis?",
+    "de": "Welches ist besser?",
+    "en": "Which one is better?"
+   },
+   {
+    "lt": "Ką jūs pasakėte?",
+    "de": "Was haben Sie gesagt?",
+    "en": "What did you say?"
+   },
+   {
+    "lt": "Ką patartumėte?",
+    "de": "Was würden Sie raten?",
+    "en": "What would you advise?"
+   },
+   {
+    "lt": "Kaip tai rašoma?",
+    "de": "Wie schreibt man das?",
+    "en": "How is that spelled?"
+   },
+   {
+    "lt": "Kiek tai užtruks?",
+    "de": "Wie lange dauert das?",
+    "en": "How long will it take?"
+   },
+   {
+    "lt": "Ar galite parašyti?",
+    "de": "Können Sie es aufschreiben?",
+    "en": "Can you write it down?"
+   },
+   {
+    "lt": "Ar teisingai sakau?",
+    "de": "Sage ich das richtig?",
+    "en": "Am I saying it right?"
+   },
+   {
+    "lt": "Viskas aišku, ačiū.",
+    "de": "Alles klar, danke.",
+    "en": "All clear, thanks."
+   },
+   {
+    "lt": "Gal galite man padėti?",
+    "de": "Könnten Sie mir vielleicht helfen?",
+    "en": "Could you help me?"
+   },
+   {
+    "lt": "Ar tai toli nuo čia?",
+    "de": "Ist das weit von hier?",
+    "en": "Is that far from here?"
+   },
+   {
+    "lt": "Ką reiškia šis žodis?",
+    "de": "Was bedeutet dieses Wort?",
+    "en": "What does this word mean?"
+   },
+   {
+    "lt": "Pataisykite mane, prašau.",
+    "de": "Korrigieren Sie mich bitte.",
+    "en": "Please correct me."
+   },
+   {
+    "lt": "Ar čia galima fotografuoti?",
+    "de": "Darf man hier fotografieren?",
+    "en": "May I take photos here?"
+   },
+   {
+    "lt": "Atsiprašau, ar galite pakartoti?",
+    "de": "Entschuldigung, können Sie das wiederholen?",
+    "en": "Sorry, could you repeat that?"
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "plans",
+  "icon": "🗓️",
+  "level": "A2",
+  "title_de": "Verabreden & Wochenende",
+  "title_en": "Plans & weekend",
+  "title_lt": "Planai ir susitikimai",
+  "tip_de": "Zukunft mit -s-: eisiu (ich werde gehen), važiuosiu (ich werde fahren), būsiu (ich werde sein). Uhrzeit im Akkusativ: „septintą valandą“ = um sieben. „tu“-Formen sind für Freunde, „jūs“ für Fremde.",
+  "tip_en": "Future tense with -s-: eisiu (I’ll go), važiuosiu (I’ll drive/ride), būsiu (I’ll be). Clock time in the accusative: “septintą valandą” = at seven. “tu” forms are for friends, “jūs” for strangers.",
+  "items": [
+   {
+    "lt": "Iki rytojaus!",
+    "de": "Bis morgen!",
+    "en": "See you tomorrow!"
+   },
+   {
+    "lt": "Iki šeštadienio!",
+    "de": "Bis Samstag!",
+    "en": "See you on Saturday!"
+   },
+   {
+    "lt": "Gal kitą kartą?",
+    "de": "Vielleicht ein andermal?",
+    "en": "Maybe another time?"
+   },
+   {
+    "lt": "Einam pavalgyti?",
+    "de": "Gehen wir was essen?",
+    "en": "Shall we go and eat?",
+    "note_de": "umgangssprachlich",
+    "note_en": "colloquial"
+   },
+   {
+    "lt": "Kur susitinkame?",
+    "de": "Wo treffen wir uns?",
+    "en": "Where do we meet?"
+   },
+   {
+    "lt": "Kada tau patogu?",
+    "de": "Wann passt es dir?",
+    "en": "When suits you?",
+    "note_de": "du-Form",
+    "note_en": "informal (tu)"
+   },
+   {
+    "lt": "Deja, šiandien negaliu.",
+    "de": "Leider kann ich heute nicht.",
+    "en": "Unfortunately I can’t today."
+   },
+   {
+    "lt": "Gal susitinkame rytoj?",
+    "de": "Treffen wir uns vielleicht morgen?",
+    "en": "Shall we meet tomorrow?"
+   },
+   {
+    "lt": "Ką veiksi savaitgalį?",
+    "de": "Was machst du am Wochenende?",
+    "en": "What are you doing at the weekend?",
+    "note_de": "du-Form",
+    "note_en": "informal (tu)"
+   },
+   {
+    "lt": "Šį vakarą esu laisvas.",
+    "de": "Heute Abend habe ich Zeit.",
+    "en": "I’m free this evening.",
+    "note_de": "Frau: laisva",
+    "note_en": "woman: laisva"
+   },
+   {
+    "lt": "Laukiu tavęs kavinėje.",
+    "de": "Ich warte im Café auf dich.",
+    "en": "I’m waiting for you in the café."
+   },
+   {
+    "lt": "Kitą savaitę būsiu Kaune.",
+    "de": "Nächste Woche bin ich in Kaunas.",
+    "en": "Next week I’ll be in Kaunas."
+   },
+   {
+    "lt": "Man tinka penktadienį vakare.",
+    "de": "Freitagabend passt mir.",
+    "en": "Friday evening works for me."
+   },
+   {
+    "lt": "Ar nori eiti išgerti kavos?",
+    "de": "Willst du einen Kaffee trinken gehen?",
+    "en": "Do you want to go for a coffee?"
+   },
+   {
+    "lt": "Šeštadienį eisiu į muziejų.",
+    "de": "Am Samstag gehe ich ins Museum.",
+    "en": "On Saturday I’ll go to the museum."
+   },
+   {
+    "lt": "Sekmadienį važiuosiu į Trakus.",
+    "de": "Am Sonntag fahre ich nach Trakai.",
+    "en": "On Sunday I’ll go to Trakai."
+   },
+   {
+    "lt": "Jau atvykau, esu prie įėjimo.",
+    "de": "Ich bin da, ich stehe am Eingang.",
+    "en": "I’ve arrived, I’m at the entrance."
+   },
+   {
+    "lt": "Vėluoju dešimt minučių, atsiprašau.",
+    "de": "Ich bin zehn Minuten zu spät, sorry.",
+    "en": "I’m ten minutes late, sorry."
+   },
+   {
+    "lt": "Rezervavau staliuką aštuntai valandai.",
+    "de": "Ich habe einen Tisch für acht Uhr reserviert.",
+    "en": "I booked a table for eight o’clock."
+   },
+   {
+    "lt": "Susitikime septintą valandą prie Katedros.",
+    "de": "Treffen wir uns um sieben an der Kathedrale.",
+    "en": "Let’s meet at seven at the Cathedral."
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "work",
+  "icon": "💻",
+  "level": "A2",
+  "title_de": "Im Job & in Calls",
+  "title_en": "Work & calls",
+  "title_lt": "Darbe",
+  "tip_de": "„už“ + Akkusativ = für (Dank, Verantwortung): ačiū už susitikimą, atsakingas už pirkimus. „su“ + Instrumental = mit: sutinku su jumis.",
+  "tip_en": "“už” + accusative = for (thanks, responsibility): ačiū už susitikimą, atsakingas už pirkimus. “su” + instrumental = with: sutinku su jumis.",
+  "items": [
+   {
+    "lt": "Ar girdite mane?",
+    "de": "Hören Sie mich?",
+    "en": "Can you hear me?"
+   },
+   {
+    "lt": "Jūsų negirdžiu.",
+    "de": "Ich höre Sie nicht.",
+    "en": "I can’t hear you."
+   },
+   {
+    "lt": "Sutinku su jumis.",
+    "de": "Da stimme ich Ihnen zu.",
+    "en": "I agree with you."
+   },
+   {
+    "lt": "Tai gera mintis.",
+    "de": "Das ist ein guter Gedanke.",
+    "en": "That’s a good idea."
+   },
+   {
+    "lt": "Gero savaitgalio!",
+    "de": "Schönes Wochenende!",
+    "en": "Have a good weekend!"
+   },
+   {
+    "lt": "Turime mažai laiko.",
+    "de": "Wir haben wenig Zeit.",
+    "en": "We don’t have much time."
+   },
+   {
+    "lt": "Ar matote mano ekraną?",
+    "de": "Sehen Sie meinen Bildschirm?",
+    "en": "Can you see my screen?"
+   },
+   {
+    "lt": "Pasidalinsiu savo ekranu.",
+    "de": "Ich teile meinen Bildschirm.",
+    "en": "I’ll share my screen."
+   },
+   {
+    "lt": "Kokie tolesni žingsniai?",
+    "de": "Was sind die nächsten Schritte?",
+    "en": "What are the next steps?"
+   },
+   {
+    "lt": "Kiek tiekėjų turite?",
+    "de": "Wie viele Lieferanten haben Sie?",
+    "en": "How many suppliers do you have?"
+   },
+   {
+    "lt": "Galiu parodyti demonstraciją.",
+    "de": "Ich kann eine Demo zeigen.",
+    "en": "I can show you a demo."
+   },
+   {
+    "lt": "Prisijungsiu po penkių minučių.",
+    "de": "Ich bin in fünf Minuten dabei.",
+    "en": "I’ll join in five minutes."
+   },
+   {
+    "lt": "Kas dar dalyvaus susitikime?",
+    "de": "Wer nimmt noch am Termin teil?",
+    "en": "Who else will join the meeting?"
+   },
+   {
+    "lt": "Ačiū už puikų susitikimą.",
+    "de": "Danke für das tolle Treffen.",
+    "en": "Thanks for a great meeting."
+   },
+   {
+    "lt": "Kas atsakingas už pirkimus?",
+    "de": "Wer ist für den Einkauf zuständig?",
+    "en": "Who is responsible for procurement?"
+   },
+   {
+    "lt": "Kokie jūsų didžiausi iššūkiai?",
+    "de": "Was sind Ihre größten Herausforderungen?",
+    "en": "What are your biggest challenges?"
+   },
+   {
+    "lt": "Atsiųsiu pasiūlymą iki penktadienio.",
+    "de": "Ich schicke das Angebot bis Freitag.",
+    "en": "I’ll send the offer by Friday."
+   },
+   {
+    "lt": "Ar tinka antradienį dešimtą valandą?",
+    "de": "Passt Dienstag um zehn?",
+    "en": "Does Tuesday at ten work?"
+   },
+   {
+    "lt": "Pradėkime nuo trumpo prisistatymo.",
+    "de": "Fangen wir mit einer kurzen Vorstellungsrunde an.",
+    "en": "Let’s start with a quick round of introductions."
+   },
+   {
+    "lt": "Mano lietuvių kalba dar silpna, todėl kalbėsiu angliškai.",
+    "de": "Mein Litauisch ist noch schwach, deshalb spreche ich Englisch.",
+    "en": "My Lithuanian is still weak, so I’ll speak English."
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "nightout",
+  "icon": "🍻",
+  "level": "A2",
+  "title_de": "Abends unterwegs",
+  "title_en": "Evening out",
+  "title_lt": "Vakaras mieste",
+  "tip_de": "Mengenangaben + Genitiv: „bokalą alaus“ (ein Glas Bier), „taurę vyno“ (ein Glas Wein). „per“ vor Adjektiv = zu: per garsi (zu laut), per brangu (zu teuer).",
+  "tip_en": "Quantities + genitive: “bokalą alaus” (a glass of beer), “taurę vyno” (a glass of wine). “per” before an adjective = too: per garsi (too loud), per brangu (too expensive).",
+  "items": [
+   {
+    "lt": "Labanakt!",
+    "de": "Gute Nacht!",
+    "en": "Good night!"
+   },
+   {
+    "lt": "Aš vaišinu!",
+    "de": "Ich lade dich ein!",
+    "en": "It’s on me!"
+   },
+   {
+    "lt": "Čia labai jauku.",
+    "de": "Hier ist es sehr gemütlich.",
+    "en": "It’s very cosy here."
+   },
+   {
+    "lt": "Muzika per garsi.",
+    "de": "Die Musik ist zu laut.",
+    "en": "The music is too loud."
+   },
+   {
+    "lt": "Iškviesiu taksi.",
+    "de": "Ich rufe ein Taxi.",
+    "en": "I’ll call a taxi."
+   },
+   {
+    "lt": "Bokalą alaus, prašau.",
+    "de": "Ein Bier, bitte.",
+    "en": "A beer, please."
+   },
+   {
+    "lt": "Užsisakysiu dar vieną.",
+    "de": "Ich bestelle noch eins.",
+    "en": "I’ll order one more."
+   },
+   {
+    "lt": "Ar virtuvė dar dirba?",
+    "de": "Hat die Küche noch offen?",
+    "en": "Is the kitchen still open?"
+   },
+   {
+    "lt": "Ar reikia rezervacijos?",
+    "de": "Braucht man eine Reservierung?",
+    "en": "Do we need a reservation?"
+   },
+   {
+    "lt": "Kiek kainuoja įėjimas?",
+    "de": "Was kostet der Eintritt?",
+    "en": "How much is entry?"
+   },
+   {
+    "lt": "Sąskaitas atskirai, prašau.",
+    "de": "Getrennte Rechnungen, bitte.",
+    "en": "Separate bills, please."
+   },
+   {
+    "lt": "Taurę raudonojo vyno, prašau.",
+    "de": "Ein Glas Rotwein, bitte.",
+    "en": "A glass of red wine, please."
+   },
+   {
+    "lt": "Ar turite meniu anglų kalba?",
+    "de": "Haben Sie eine Karte auf Englisch?",
+    "en": "Do you have a menu in English?"
+   },
+   {
+    "lt": "Ar čia groja gyva muzika?",
+    "de": "Gibt es hier Livemusik?",
+    "en": "Is there live music here?"
+   },
+   {
+    "lt": "Ką rekomenduotumėte išgerti?",
+    "de": "Was würden Sie zum Trinken empfehlen?",
+    "en": "What would you recommend to drink?"
+   },
+   {
+    "lt": "Kur geriausia eiti vakare?",
+    "de": "Wo geht man abends am besten hin?",
+    "en": "Where is the best place to go in the evening?"
+   },
+   {
+    "lt": "Ar turite nealkoholinio alaus?",
+    "de": "Haben Sie alkoholfreies Bier?",
+    "en": "Do you have non-alcoholic beer?"
+   },
+   {
+    "lt": "Kaip parvažiuoti į viešbutį?",
+    "de": "Wie komme ich zurück zum Hotel?",
+    "en": "How do I get back to the hotel?"
+   },
+   {
+    "lt": "Ačiū, buvo puikus vakaras.",
+    "de": "Danke, es war ein toller Abend.",
+    "en": "Thanks, it was a great evening."
+   }
+  ],
+  "gate": "greetings"
+ },
+ {
+  "id": "smalltalk2",
+  "icon": "🌨️",
+  "level": "A2",
+  "title_de": "Wetter & Gespräche",
+  "title_en": "Weather & chat",
+  "title_lt": "Orai ir pokalbiai",
+  "tip_de": "Komparativ mit -iau: šalta → šalčiau (kälter), šilta → šilčiau (wärmer). Wünsche stehen im Genitiv: „Gero savaitgalio!“, „Gražių švenčių!“.",
+  "tip_en": "Comparative with -iau: šalta → šalčiau (colder), šilta → šilčiau (warmer). Wishes take the genitive: “Gero savaitgalio!”, “Gražių švenčių!”.",
+  "items": [
+   {
+    "lt": "Koks šiandien oras?",
+    "de": "Wie ist das Wetter heute?",
+    "en": "What’s the weather like today?"
+   },
+   {
+    "lt": "Gražių švenčių!",
+    "de": "Schöne Feiertage!",
+    "en": "Happy holidays!"
+   },
+   {
+    "lt": "Ar jau buvote Kelne?",
+    "de": "Waren Sie schon in Köln?",
+    "en": "Have you been to Cologne?"
+   },
+   {
+    "lt": "Rytoj žada sniegą.",
+    "de": "Für morgen ist Schnee angesagt.",
+    "en": "Snow is forecast for tomorrow.",
+    "note_de": "umgangssprachlich: „sie versprechen Schnee“",
+    "note_en": "colloquial: “they promise snow”"
+   },
+   {
+    "lt": "Buvo malonu pasikalbėti.",
+    "de": "Es war schön, mit Ihnen zu reden.",
+    "en": "It was nice talking to you."
+   },
+   {
+    "lt": "Lietuviai labai draugiški.",
+    "de": "Litauer sind sehr freundlich.",
+    "en": "Lithuanians are very friendly."
+   },
+   {
+    "lt": "Ar žiūrite krepšinį?",
+    "de": "Schauen Sie Basketball?",
+    "en": "Do you watch basketball?"
+   },
+   {
+    "lt": "Puikiai, buvau Trakuose.",
+    "de": "Super, ich war in Trakai.",
+    "en": "Great, I was in Trakai."
+   },
+   {
+    "lt": "Man patinka lietuviška duona.",
+    "de": "Ich mag litauisches Brot.",
+    "en": "I like Lithuanian bread."
+   },
+   {
+    "lt": "Vokietijoje dabar šilčiau.",
+    "de": "In Deutschland ist es jetzt wärmer.",
+    "en": "It’s warmer in Germany right now."
+   },
+   {
+    "lt": "Kaip praėjo jūsų savaitgalis?",
+    "de": "Wie war Ihr Wochenende?",
+    "en": "How was your weekend?"
+   },
+   {
+    "lt": "Laikas bėga labai greitai.",
+    "de": "Die Zeit vergeht sehr schnell.",
+    "en": "Time flies."
+   },
+   {
+    "lt": "Būtinai aplankykite Kelną!",
+    "de": "Besuchen Sie unbedingt Köln!",
+    "en": "You must visit Cologne!"
+   },
+   {
+    "lt": "Kur išmokote anglų kalbą?",
+    "de": "Wo haben Sie Englisch gelernt?",
+    "en": "Where did you learn English?"
+   },
+   {
+    "lt": "Ar dažnai būnate Vokietijoje?",
+    "de": "Sind Sie oft in Deutschland?",
+    "en": "Are you often in Germany?"
+   },
+   {
+    "lt": "Šiandien labai šalta, minus dešimt.",
+    "de": "Heute ist es sehr kalt, minus zehn.",
+    "en": "It’s very cold today, minus ten."
+   },
+   {
+    "lt": "Žiemą Vilniuje anksti sutemsta.",
+    "de": "Im Winter wird es in Vilnius früh dunkel.",
+    "en": "In winter it gets dark early in Vilnius."
+   },
+   {
+    "lt": "Jūs labai gerai kalbate angliškai.",
+    "de": "Sie sprechen sehr gut Englisch.",
+    "en": "You speak English very well."
+   },
+   {
+    "lt": "Koks jūsų mėgstamiausias restoranas?",
+    "de": "Was ist Ihr Lieblingsrestaurant?",
+    "en": "What is your favourite restaurant?"
+   },
+   {
+    "lt": "Ką rekomenduojate paragauti Lietuvoje?",
+    "de": "Was sollte man in Litauen probieren?",
+    "en": "What do you recommend trying in Lithuania?"
+   }
+  ],
+  "gate": "greetings"
+ }
+]

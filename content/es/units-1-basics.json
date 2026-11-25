@@ -1,0 +1,917 @@
+[
+ {
+  "id": "alphabet",
+  "icon": "🔤",
+  "level": "A1",
+  "title_de": "Aussprache",
+  "title_en": "Pronunciation",
+  "title_es": "Pronunciación",
+  "tip_de": "Spanisch spricht man fast so, wie man schreibt. h ist immer stumm. j (und g vor e/i) ist ein raues ch wie in ‚Bach‘. ñ = nj. ll und y klingen wie das j in ‚ja‘. In weiten Teilen Spaniens klingen c (vor e/i) und z wie das englische ‚th‘ in ‚think‘ – in Lateinamerika, auf den Kanaren und in Teilen Andalusiens einfach wie ein scharfes s. Der Akzent (á, é …) zeigt die betonte Silbe.",
+  "tip_en": "Spanish is read almost the way it is written. h is always silent. j (and g before e/i) is a rough ch as in Scottish ‘loch’. ñ = ny as in ‘canyon’. ll and y sound like the y in ‘yes’. In much of Spain, c (before e/i) and z sound like the ‘th’ in ‘think’ – in Latin America, the Canaries and parts of Andalusia simply like an s. The accent (á, é …) marks the stressed syllable.",
+  "items": [
+   {
+    "es": "hola",
+    "de": "hallo",
+    "en": "hello",
+    "note_de": "h ist stumm: ‚ola‘",
+    "note_en": "h is silent: ‘ola’"
+   },
+   {
+    "es": "gracias",
+    "de": "danke",
+    "en": "thank you",
+    "note_de": "Spanien: ‚gra-thias‘, Lateinamerika: ‚gra-sias‘",
+    "note_en": "Spain: ‘gra-thyas’, Latin America: ‘gra-syas’"
+   },
+   {
+    "es": "España",
+    "de": "Spanien",
+    "en": "Spain",
+    "note_de": "ñ = nj wie in ‚Champagner‘",
+    "note_en": "ñ = ny as in ‘canyon’"
+   },
+   {
+    "es": "mañana",
+    "de": "morgen",
+    "en": "tomorrow",
+    "note_de": "auch: der Morgen",
+    "note_en": "also: the morning"
+   },
+   {
+    "es": "ajo",
+    "de": "Knoblauch",
+    "en": "garlic",
+    "note_de": "j = ch wie in ‚Bach‘",
+    "note_en": "j = ch as in ‘loch’"
+   },
+   {
+    "es": "gente",
+    "de": "Leute",
+    "en": "people",
+    "note_de": "g vor e/i = ch wie in ‚Bach‘",
+    "note_en": "g before e/i = ch as in ‘loch’"
+   },
+   {
+    "es": "guitarra",
+    "de": "Gitarre",
+    "en": "guitar",
+    "note_de": "gu vor e/i: u ist stumm, g ist hart",
+    "note_en": "gu before e/i: silent u, hard g"
+   },
+   {
+    "es": "aquí",
+    "de": "hier",
+    "en": "here",
+    "note_de": "qu = k, Betonung auf -í",
+    "note_en": "qu = k, stress on -í"
+   },
+   {
+    "es": "calle",
+    "de": "Straße",
+    "en": "street",
+    "note_de": "ll = j wie in ‚ja‘ (Argentinien: sch)",
+    "note_en": "ll = y as in ‘yes’ (Argentina: sh)"
+   },
+   {
+    "es": "playa",
+    "de": "Strand",
+    "en": "beach",
+    "note_de": "y = j wie in ‚ja‘",
+    "note_en": "y = y as in ‘yes’"
+   },
+   {
+    "es": "cerveza",
+    "de": "Bier",
+    "en": "beer",
+    "note_de": "Spanien: ce und z gelispelt (th)",
+    "note_en": "Spain: ce and z as ‘th’"
+   },
+   {
+    "es": "perro",
+    "de": "Hund",
+    "en": "dog",
+    "note_de": "rr = stark gerolltes r",
+    "note_en": "rr = strongly rolled r"
+   },
+   {
+    "es": "pero",
+    "de": "aber",
+    "en": "but",
+    "note_de": "einfaches r = ein kurzer Zungenschlag",
+    "note_en": "single r = one quick tap"
+   },
+   {
+    "es": "vino",
+    "de": "Wein",
+    "en": "wine",
+    "note_de": "v klingt wie b",
+    "note_en": "v sounds like b"
+   },
+   {
+    "es": "chocolate",
+    "de": "Schokolade",
+    "en": "chocolate",
+    "note_de": "ch = tsch",
+    "note_en": "ch = ch as in ‘church’"
+   },
+   {
+    "es": "ciudad",
+    "de": "Stadt",
+    "en": "city",
+    "note_de": "End-d ist ganz weich, fast stumm",
+    "note_en": "final d is very soft, almost silent"
+   },
+   {
+    "es": "teléfono",
+    "de": "Telefon",
+    "en": "phone",
+    "note_de": "Akzent = Betonung: te-LÉ-fo-no",
+    "note_en": "accent = stress: te-LÉ-fo-no"
+   },
+   {
+    "es": "jueves",
+    "de": "Donnerstag",
+    "en": "Thursday",
+    "note_de": "j = ch, ue = ue (zwei Laute)",
+    "note_en": "j = ch as in ‘loch’, ue = ‘weh’"
+   }
+  ]
+ },
+ {
+  "id": "greetings",
+  "icon": "👋",
+  "level": "A1",
+  "title_de": "Begrüßung",
+  "title_en": "Greetings",
+  "title_es": "Saludos",
+  "tip_de": "Du (tú) oder Sie (usted)? In Spanien duzt man schnell – unter Gleichaltrigen, im Café, oft auch im Job. Usted für Ältere, Behörden, sehr formelle Situationen. In Lateinamerika siezt man häufiger. „Buenos días“ sagt man bis zum Mittagessen (in Spanien ca. 14 Uhr), danach „buenas tardes“, ab Dunkelheit „buenas noches“.",
+  "tip_en": "Tú or usted? In Spain people switch to tú quickly – among peers, in cafés, often at work. Usted is for older people, officials, very formal settings. Latin America uses usted more often. “Buenos días” lasts until lunch (in Spain around 2 pm), then “buenas tardes”, after dark “buenas noches”.",
+  "items": [
+   {
+    "es": "Hola.",
+    "de": "Hallo.",
+    "en": "Hello."
+   },
+   {
+    "es": "Buenos días.",
+    "de": "Guten Morgen. / Guten Tag.",
+    "en": "Good morning."
+   },
+   {
+    "es": "Buenas tardes.",
+    "de": "Guten Tag. (nachmittags)",
+    "en": "Good afternoon."
+   },
+   {
+    "es": "Buenas noches.",
+    "de": "Guten Abend. / Gute Nacht.",
+    "en": "Good evening. / Good night."
+   },
+   {
+    "es": "Buenas.",
+    "de": "Hallo. (locker, jederzeit)",
+    "en": "Hi. (casual, any time)"
+   },
+   {
+    "es": "¿Qué tal?",
+    "de": "Wie geht’s?",
+    "en": "How’s it going?"
+   },
+   {
+    "es": "¿Cómo estás?",
+    "de": "Wie geht es dir?",
+    "en": "How are you? (informal)"
+   },
+   {
+    "es": "¿Cómo está usted?",
+    "de": "Wie geht es Ihnen?",
+    "en": "How are you? (formal)"
+   },
+   {
+    "es": "Muy bien, gracias.",
+    "de": "Sehr gut, danke.",
+    "en": "Very well, thanks."
+   },
+   {
+    "es": "Bien, ¿y tú?",
+    "de": "Gut, und dir?",
+    "en": "Fine, and you?"
+   },
+   {
+    "es": "Me llamo Moritz.",
+    "de": "Ich heiße Moritz.",
+    "en": "My name is Moritz."
+   },
+   {
+    "es": "¿Cómo te llamas?",
+    "de": "Wie heißt du?",
+    "en": "What’s your name?"
+   },
+   {
+    "es": "Encantado.",
+    "de": "Freut mich.",
+    "en": "Nice to meet you.",
+    "note_de": "als Frau: Encantada",
+    "note_en": "said by a woman: Encantada"
+   },
+   {
+    "es": "Mucho gusto.",
+    "de": "Sehr erfreut.",
+    "en": "Pleased to meet you."
+   },
+   {
+    "es": "Bienvenido.",
+    "de": "Willkommen.",
+    "en": "Welcome.",
+    "note_de": "zu einer Frau: Bienvenida",
+    "note_en": "to a woman: Bienvenida"
+   },
+   {
+    "es": "Hasta luego.",
+    "de": "Bis später. / Tschüss.",
+    "en": "See you later. / Bye."
+   },
+   {
+    "es": "Hasta mañana.",
+    "de": "Bis morgen.",
+    "en": "See you tomorrow."
+   },
+   {
+    "es": "Nos vemos.",
+    "de": "Wir sehen uns.",
+    "en": "See you."
+   },
+   {
+    "es": "Adiós.",
+    "de": "Auf Wiedersehen.",
+    "en": "Goodbye."
+   },
+   {
+    "es": "Que tengas un buen día.",
+    "de": "Hab einen schönen Tag.",
+    "en": "Have a nice day.",
+    "note_de": "Subjuntivo in Wünschen mit „que“ – als Ganzes lernen",
+    "note_en": "subjunctive in wishes starting with “que” – learn it as a chunk"
+   }
+  ]
+ },
+ {
+  "id": "courtesy",
+  "icon": "🙏",
+  "level": "A1",
+  "title_de": "Höflichkeit",
+  "title_en": "Courtesy",
+  "title_es": "Cortesía",
+  "tip_de": "„Perdón“ ist eine Entschuldigung, „perdone“ / „disculpe“ (Sie-Form) sprechen jemanden an: „Disculpe, ¿dónde está …?“. „Vale“ (okay) hört man in Spanien ständig – in Lateinamerika sagt man eher „está bien“ oder „dale“. Spanier sagen „por favor“ seltener als Deutsche; ein freundlicher Ton zählt mehr.",
+  "tip_en": "“Perdón” is an apology, “perdone” / “disculpe” (formal) get someone’s attention: “Disculpe, ¿dónde está …?”. You hear “vale” (okay) constantly in Spain – in Latin America people say “está bien” or “dale”. Spaniards say “por favor” less often than Germans; a friendly tone matters more.",
+  "items": [
+   {
+    "es": "Por favor.",
+    "de": "Bitte.",
+    "en": "Please."
+   },
+   {
+    "es": "Gracias.",
+    "de": "Danke.",
+    "en": "Thanks."
+   },
+   {
+    "es": "Muchas gracias.",
+    "de": "Vielen Dank.",
+    "en": "Thank you very much."
+   },
+   {
+    "es": "De nada.",
+    "de": "Gern geschehen.",
+    "en": "You’re welcome."
+   },
+   {
+    "es": "Perdón.",
+    "de": "Entschuldigung.",
+    "en": "Sorry."
+   },
+   {
+    "es": "Disculpe.",
+    "de": "Entschuldigen Sie.",
+    "en": "Excuse me. (formal)"
+   },
+   {
+    "es": "Lo siento.",
+    "de": "Es tut mir leid.",
+    "en": "I’m sorry."
+   },
+   {
+    "es": "Lo siento mucho.",
+    "de": "Es tut mir sehr leid.",
+    "en": "I’m really sorry."
+   },
+   {
+    "es": "Con permiso.",
+    "de": "Darf ich mal? (beim Vorbeigehen)",
+    "en": "Excuse me. (to get past)"
+   },
+   {
+    "es": "Sí.",
+    "de": "Ja.",
+    "en": "Yes."
+   },
+   {
+    "es": "No.",
+    "de": "Nein.",
+    "en": "No."
+   },
+   {
+    "es": "Vale.",
+    "de": "Okay.",
+    "en": "Okay.",
+    "note_de": "typisch Spanien; LatAm: está bien / dale",
+    "note_en": "typical of Spain; Latin America: está bien / dale"
+   },
+   {
+    "es": "Claro.",
+    "de": "Klar.",
+    "en": "Sure."
+   },
+   {
+    "es": "No pasa nada.",
+    "de": "Kein Problem. / Macht nichts.",
+    "en": "No problem. / Never mind."
+   },
+   {
+    "es": "Un momento, por favor.",
+    "de": "Einen Moment, bitte.",
+    "en": "One moment, please."
+   },
+   {
+    "es": "¡Salud!",
+    "de": "Prost! / Gesundheit!",
+    "en": "Cheers! / Bless you!"
+   },
+   {
+    "es": "¡Que aproveche!",
+    "de": "Guten Appetit!",
+    "en": "Enjoy your meal!"
+   },
+   {
+    "es": "Con mucho gusto.",
+    "de": "Sehr gern.",
+    "en": "With pleasure."
+   }
+  ]
+ },
+ {
+  "id": "numbers1",
+  "icon": "🔢",
+  "level": "A1",
+  "title_de": "Zahlen 0–20",
+  "title_en": "Numbers 0–20",
+  "title_es": "Números 0–20",
+  "tip_de": "„Uno“ wird vor männlichen Nomen zu „un“ (un café), vor weiblichen zu „una“ (una cerveza). 16 bis 29 schreibt man zusammen: dieciséis = diez y seis. Achtung Akzent: dieciséis.",
+  "tip_en": "“Uno” becomes “un” before masculine nouns (un café) and “una” before feminine ones (una cerveza). 16 to 29 are written as one word: dieciséis = diez y seis. Watch the accent: dieciséis.",
+  "items": [
+   {
+    "es": "cero",
+    "de": "null",
+    "en": "zero"
+   },
+   {
+    "es": "uno",
+    "de": "eins",
+    "en": "one"
+   },
+   {
+    "es": "dos",
+    "de": "zwei",
+    "en": "two"
+   },
+   {
+    "es": "tres",
+    "de": "drei",
+    "en": "three"
+   },
+   {
+    "es": "cuatro",
+    "de": "vier",
+    "en": "four"
+   },
+   {
+    "es": "cinco",
+    "de": "fünf",
+    "en": "five"
+   },
+   {
+    "es": "seis",
+    "de": "sechs",
+    "en": "six"
+   },
+   {
+    "es": "siete",
+    "de": "sieben",
+    "en": "seven"
+   },
+   {
+    "es": "ocho",
+    "de": "acht",
+    "en": "eight"
+   },
+   {
+    "es": "nueve",
+    "de": "neun",
+    "en": "nine"
+   },
+   {
+    "es": "diez",
+    "de": "zehn",
+    "en": "ten"
+   },
+   {
+    "es": "once",
+    "de": "elf",
+    "en": "eleven"
+   },
+   {
+    "es": "doce",
+    "de": "zwölf",
+    "en": "twelve"
+   },
+   {
+    "es": "trece",
+    "de": "dreizehn",
+    "en": "thirteen"
+   },
+   {
+    "es": "catorce",
+    "de": "vierzehn",
+    "en": "fourteen"
+   },
+   {
+    "es": "quince",
+    "de": "fünfzehn",
+    "en": "fifteen"
+   },
+   {
+    "es": "dieciséis",
+    "de": "sechzehn",
+    "en": "sixteen"
+   },
+   {
+    "es": "diecisiete",
+    "de": "siebzehn",
+    "en": "seventeen"
+   },
+   {
+    "es": "dieciocho",
+    "de": "achtzehn",
+    "en": "eighteen"
+   },
+   {
+    "es": "diecinueve",
+    "de": "neunzehn",
+    "en": "nineteen"
+   },
+   {
+    "es": "veinte",
+    "de": "zwanzig",
+    "en": "twenty"
+   }
+  ]
+ },
+ {
+  "id": "numbers2",
+  "icon": "💶",
+  "level": "A1",
+  "title_de": "Zahlen bis 100 & Preise",
+  "title_en": "Numbers to 100 & prices",
+  "title_es": "Números y precios",
+  "tip_de": "21–29 schreibt man zusammen (veintiuno, veintidós), von 31 bis 99 verbindet „y“ Zehner und Einer: treinta y uno (glatte Zehner allein: cuarenta). 100 allein = „cien“, darüber „ciento“ (ciento veinte). Preise: „dos euros con cincuenta“ oder kurz „dos cincuenta“.",
+  "tip_en": "21–29 are one word (veintiuno, veintidós), from 31 to 99 “y” joins tens and units: treinta y uno (round tens stand alone: cuarenta). 100 on its own is “cien”, above it “ciento” (ciento veinte). Prices: “dos euros con cincuenta” or just “dos cincuenta”.",
+  "items": [
+   {
+    "es": "veintiuno",
+    "de": "einundzwanzig",
+    "en": "twenty-one"
+   },
+   {
+    "es": "veintidós",
+    "de": "zweiundzwanzig",
+    "en": "twenty-two"
+   },
+   {
+    "es": "treinta",
+    "de": "dreißig",
+    "en": "thirty"
+   },
+   {
+    "es": "treinta y cinco",
+    "de": "fünfunddreißig",
+    "en": "thirty-five"
+   },
+   {
+    "es": "cuarenta",
+    "de": "vierzig",
+    "en": "forty"
+   },
+   {
+    "es": "cincuenta",
+    "de": "fünfzig",
+    "en": "fifty"
+   },
+   {
+    "es": "sesenta",
+    "de": "sechzig",
+    "en": "sixty"
+   },
+   {
+    "es": "setenta",
+    "de": "siebzig",
+    "en": "seventy"
+   },
+   {
+    "es": "ochenta",
+    "de": "achtzig",
+    "en": "eighty"
+   },
+   {
+    "es": "noventa",
+    "de": "neunzig",
+    "en": "ninety"
+   },
+   {
+    "es": "cien",
+    "de": "hundert",
+    "en": "one hundred"
+   },
+   {
+    "es": "¿Cuánto cuesta?",
+    "de": "Was kostet das?",
+    "en": "How much is it?"
+   },
+   {
+    "es": "¿Cuánto es?",
+    "de": "Wie viel macht das?",
+    "en": "How much is that? (to pay)"
+   },
+   {
+    "es": "Son diez euros.",
+    "de": "Das macht zehn Euro.",
+    "en": "That’s ten euros."
+   },
+   {
+    "es": "Son tres euros con veinte.",
+    "de": "Das macht drei Euro zwanzig.",
+    "en": "That’s three euros twenty."
+   },
+   {
+    "es": "Es muy caro.",
+    "de": "Das ist sehr teuer.",
+    "en": "It’s very expensive."
+   },
+   {
+    "es": "Es barato.",
+    "de": "Das ist billig.",
+    "en": "It’s cheap."
+   },
+   {
+    "es": "¿Tiene cambio?",
+    "de": "Haben Sie Wechselgeld?",
+    "en": "Do you have change?"
+   }
+  ]
+ },
+ {
+  "id": "time",
+  "icon": "🕒",
+  "level": "A1",
+  "title_de": "Uhrzeit & Tage",
+  "title_en": "Time & days",
+  "title_es": "La hora y los días",
+  "tip_de": "Uhrzeit mit „ser“: „Es la una“ (1 Uhr, Einzahl), sonst „Son las tres“. „Y media“ = halb nach (las tres y media = 3:30), „menos cuarto“ = Viertel vor. Wochentage schreibt man klein. Als Zeitangabe mit Artikel: „el lunes“ = am Montag, „los lunes“ = montags; aber „Hoy es lunes“ (ohne Artikel).",
+  "tip_en": "Telling the time uses “ser”: “Es la una” (1 o’clock, singular), otherwise “Son las tres”. “Y media” = half past (las tres y media = 3:30), “menos cuarto” = quarter to. Weekdays are lowercase. As time expressions they take the article: “el lunes” = on Monday, “los lunes” = on Mondays; but “Hoy es lunes” (no article).",
+  "items": [
+   {
+    "es": "lunes",
+    "de": "Montag",
+    "en": "Monday"
+   },
+   {
+    "es": "martes",
+    "de": "Dienstag",
+    "en": "Tuesday"
+   },
+   {
+    "es": "miércoles",
+    "de": "Mittwoch",
+    "en": "Wednesday"
+   },
+   {
+    "es": "viernes",
+    "de": "Freitag",
+    "en": "Friday"
+   },
+   {
+    "es": "sábado",
+    "de": "Samstag",
+    "en": "Saturday"
+   },
+   {
+    "es": "domingo",
+    "de": "Sonntag",
+    "en": "Sunday"
+   },
+   {
+    "es": "hoy",
+    "de": "heute",
+    "en": "today"
+   },
+   {
+    "es": "ayer",
+    "de": "gestern",
+    "en": "yesterday"
+   },
+   {
+    "es": "pasado mañana",
+    "de": "übermorgen",
+    "en": "the day after tomorrow"
+   },
+   {
+    "es": "¿Qué hora es?",
+    "de": "Wie spät ist es?",
+    "en": "What time is it?"
+   },
+   {
+    "es": "Es la una.",
+    "de": "Es ist ein Uhr.",
+    "en": "It’s one o’clock."
+   },
+   {
+    "es": "Son las tres y media.",
+    "de": "Es ist halb vier.",
+    "en": "It’s half past three."
+   },
+   {
+    "es": "Son las ocho menos cuarto.",
+    "de": "Es ist Viertel vor acht.",
+    "en": "It’s quarter to eight."
+   },
+   {
+    "es": "a las nueve",
+    "de": "um neun",
+    "en": "at nine"
+   },
+   {
+    "es": "por la mañana",
+    "de": "am Morgen / vormittags",
+    "en": "in the morning"
+   },
+   {
+    "es": "por la tarde",
+    "de": "am Nachmittag / frühen Abend",
+    "en": "in the afternoon / early evening"
+   },
+   {
+    "es": "por la noche",
+    "de": "am Abend / in der Nacht",
+    "en": "at night / in the evening"
+   },
+   {
+    "es": "el fin de semana",
+    "de": "das Wochenende",
+    "en": "the weekend"
+   },
+   {
+    "es": "la semana que viene",
+    "de": "nächste Woche",
+    "en": "next week"
+   },
+   {
+    "es": "¿A qué hora?",
+    "de": "Um wie viel Uhr?",
+    "en": "At what time?"
+   }
+  ]
+ },
+ {
+  "id": "directions",
+  "icon": "🧭",
+  "level": "A1",
+  "title_de": "Wegbeschreibung",
+  "title_en": "Directions",
+  "title_es": "Orientarse",
+  "tip_de": "„Estar“ für Orte: „¿Dónde está la estación?“ – „Está cerca“. „Hay“ (es gibt) fragt, ob etwas existiert: „¿Hay una farmacia por aquí?“. a + el wird zu „al“: „al lado del hotel“ (de + el = „del“).",
+  "tip_en": "Use “estar” for location: “¿Dónde está la estación?” – “Está cerca”. “Hay” (there is) asks whether something exists: “¿Hay una farmacia por aquí?”. a + el contracts to “al”: “al lado del hotel” (de + el = “del”).",
+  "items": [
+   {
+    "es": "¿Dónde está la estación?",
+    "de": "Wo ist der Bahnhof?",
+    "en": "Where is the station?"
+   },
+   {
+    "es": "¿Dónde están los servicios?",
+    "de": "Wo sind die Toiletten?",
+    "en": "Where are the toilets?",
+    "note_de": "Spanien: servicios/aseos; LatAm: el baño",
+    "note_en": "Spain: servicios/aseos; Latin America: el baño"
+   },
+   {
+    "es": "¿Hay una farmacia por aquí?",
+    "de": "Gibt es hier in der Nähe eine Apotheke?",
+    "en": "Is there a pharmacy around here?"
+   },
+   {
+    "es": "a la izquierda",
+    "de": "links",
+    "en": "on the left"
+   },
+   {
+    "es": "a la derecha",
+    "de": "rechts",
+    "en": "on the right"
+   },
+   {
+    "es": "todo recto",
+    "de": "geradeaus",
+    "en": "straight ahead",
+    "note_de": "LatAm: derecho",
+    "note_en": "Latin America: derecho"
+   },
+   {
+    "es": "Gire a la izquierda.",
+    "de": "Biegen Sie links ab.",
+    "en": "Turn left."
+   },
+   {
+    "es": "la primera calle a la derecha",
+    "de": "die erste Straße rechts",
+    "en": "the first street on the right"
+   },
+   {
+    "es": "allí",
+    "de": "dort",
+    "en": "there"
+   },
+   {
+    "es": "cerca",
+    "de": "nah",
+    "en": "near"
+   },
+   {
+    "es": "lejos",
+    "de": "weit",
+    "en": "far"
+   },
+   {
+    "es": "¿Está lejos?",
+    "de": "Ist es weit?",
+    "en": "Is it far?"
+   },
+   {
+    "es": "Está a cinco minutos a pie.",
+    "de": "Es ist fünf Gehminuten entfernt.",
+    "en": "It’s five minutes on foot."
+   },
+   {
+    "es": "al lado del hotel",
+    "de": "neben dem Hotel",
+    "en": "next to the hotel"
+   },
+   {
+    "es": "enfrente de la iglesia",
+    "de": "gegenüber der Kirche",
+    "en": "opposite the church"
+   },
+   {
+    "es": "en la esquina",
+    "de": "an der Ecke",
+    "en": "on the corner"
+   },
+   {
+    "es": "¿Me lo puede enseñar en el mapa?",
+    "de": "Können Sie es mir auf der Karte zeigen?",
+    "en": "Can you show me on the map?",
+    "note_de": "LatAm eher: mostrar",
+    "note_en": "Latin America more often: mostrar"
+   },
+   {
+    "es": "Estoy perdido.",
+    "de": "Ich habe mich verlaufen.",
+    "en": "I’m lost.",
+    "note_de": "als Frau: perdida",
+    "note_en": "said by a woman: perdida"
+   }
+  ]
+ },
+ {
+  "id": "survival",
+  "icon": "🆘",
+  "level": "A1",
+  "title_de": "20 Überlebenssätze",
+  "title_en": "20 survival phrases",
+  "title_es": "Frases de supervivencia",
+  "tip_de": "Mit „¿Puede …?“ (Können Sie …?) + Infinitiv kommst du überall weiter: „¿Puede repetir?“, „¿Puede escribirlo?“. Ja/Nein-Fragen haben oft die Wortstellung einer Aussage und enden mit steigender Stimme; Fragen mit Fragewort (¿dónde?, ¿cuánto?) enden meist fallend. Geschrieben: ¿ am Anfang, ? am Ende.",
+  "tip_en": "“¿Puede …?” (can you …?) + infinitive gets you through anything: “¿Puede repetir?”, “¿Puede escribirlo?”. Yes/no questions often keep statement word order and end with a rising voice; questions with a question word (¿dónde?, ¿cuánto?) usually fall at the end. Written: ¿ at the start, ? at the end.",
+  "items": [
+   {
+    "es": "¿Habla inglés?",
+    "de": "Sprechen Sie Englisch?",
+    "en": "Do you speak English?"
+   },
+   {
+    "es": "No hablo español.",
+    "de": "Ich spreche kein Spanisch.",
+    "en": "I don’t speak Spanish."
+   },
+   {
+    "es": "Hablo un poco de español.",
+    "de": "Ich spreche ein bisschen Spanisch.",
+    "en": "I speak a little Spanish."
+   },
+   {
+    "es": "No entiendo.",
+    "de": "Ich verstehe nicht.",
+    "en": "I don’t understand."
+   },
+   {
+    "es": "¿Puede repetir, por favor?",
+    "de": "Können Sie das bitte wiederholen?",
+    "en": "Could you repeat that, please?"
+   },
+   {
+    "es": "Más despacio, por favor.",
+    "de": "Langsamer, bitte.",
+    "en": "More slowly, please."
+   },
+   {
+    "es": "¿Puede escribirlo?",
+    "de": "Können Sie es aufschreiben?",
+    "en": "Can you write it down?"
+   },
+   {
+    "es": "¿Qué significa esto?",
+    "de": "Was bedeutet das?",
+    "en": "What does this mean?"
+   },
+   {
+    "es": "¿Cómo se dice esto en español?",
+    "de": "Wie sagt man das auf Spanisch?",
+    "en": "How do you say this in Spanish?"
+   },
+   {
+    "es": "Necesito ayuda.",
+    "de": "Ich brauche Hilfe.",
+    "en": "I need help."
+   },
+   {
+    "es": "¿Me puede ayudar?",
+    "de": "Können Sie mir helfen?",
+    "en": "Can you help me?"
+   },
+   {
+    "es": "Quiero esto.",
+    "de": "Ich möchte das.",
+    "en": "I want this."
+   },
+   {
+    "es": "¿Cuánto cuesta esto?",
+    "de": "Was kostet das hier?",
+    "en": "How much does this cost?"
+   },
+   {
+    "es": "¿Dónde hay un cajero?",
+    "de": "Wo gibt es einen Geldautomaten?",
+    "en": "Where is there an ATM?"
+   },
+   {
+    "es": "¿Tiene wifi?",
+    "de": "Haben Sie WLAN?",
+    "en": "Do you have wifi?",
+    "note_de": "Aussprache in Spanien oft ‚uifi‘",
+    "note_en": "often pronounced ‘wee-fee’ in Spain"
+   },
+   {
+    "es": "¿Cuál es la contraseña del wifi?",
+    "de": "Wie ist das WLAN-Passwort?",
+    "en": "What’s the wifi password?"
+   },
+   {
+    "es": "¿Se puede pagar con tarjeta?",
+    "de": "Kann man mit Karte zahlen?",
+    "en": "Can you pay by card?"
+   },
+   {
+    "es": "¿Está abierto?",
+    "de": "Ist geöffnet?",
+    "en": "Is it open?"
+   },
+   {
+    "es": "Está cerrado.",
+    "de": "Es ist geschlossen.",
+    "en": "It’s closed."
+   },
+   {
+    "es": "Tengo una pregunta.",
+    "de": "Ich habe eine Frage.",
+    "en": "I have a question."
+   }
+  ]
+ }
+]
