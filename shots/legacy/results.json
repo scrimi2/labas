@@ -1,0 +1,32 @@
+[
+ {
+  "course": "lt",
+  "name": "legacy: \"new address\" banner shown",
+  "ok": true,
+  "info": "📦 New permanent address: scrimi2.github.io/labas/lt\n      Tap “Copy code” (your"
+ },
+ {
+  "course": "lt",
+  "name": "legacy: progress kept (xp 321)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "legacy: \"Copy code\" yields LABAS1 code",
+  "ok": true,
+  "info": "LABAS1:eyJsYW5nIjoiZ…"
+ },
+ {
+  "course": "lt",
+  "name": "legacy: no page errors",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "new address: pasted code restores progress (xp 321)",
+  "ok": true,
+  "info": ""
+ }
+]
