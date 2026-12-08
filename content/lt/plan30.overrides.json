@@ -1,0 +1,50 @@
+{
+ "iki": {
+  "Iki": "Ikì",
+  "_why": "freistehend betont (Wörterbuch: ikì); im Satz vor einem Wort unbetont"
+ },
+ "sauniu": {
+  "Šaunu": "Šaunù",
+  "_why": "Neutrum von šaunùs (lietuviuzodynas.lt); Engine wählte šáunu = 'ich schieße'"
+ },
+ "pamoka": {
+  "pamoka": "pamokà",
+  "_why": "lietuviuzodynas.lt: pamokà"
+ },
+ "laisva": {
+  "laisva": "laisvà",
+  "_why": "Femininum zu vietà (laĩsvas, 4. Akzentklasse -> laisvà); Engine wählte Neutrum"
+ },
+ "balta": {
+  "balta": "baltà",
+  "_why": "Femininum (passt zu spalvà): báltas, 3. Klasse -> baltà"
+ },
+ "juoda": {
+  "juoda": "juodà",
+  "_why": "Femininum: júodas, 3. Klasse -> juodà"
+ },
+ "salta": {
+  "šalta": "šálta",
+  "_why": "Wetter = Neutrum: šálta"
+ },
+ "saltatau": {
+  "šalta": "šálta",
+  "_why": "Neutrum: šálta"
+ },
+ "zierna": {
+  "tikra": "tikrà",
+  "_why": "Femininum zu žiemà: tìkras, 4. Klasse -> tikrà"
+ },
+ "sunki": {
+  "kalba": "kalbà",
+  "_why": "Nominativ kalbà; Engine wählte Instrumental kal̃ba"
+ },
+ "gerasidea": {
+  "Gera": "Gerà",
+  "_why": "Femininum zu idė́ja: gẽras, 4. Klasse -> gerà"
+ },
+ "malonu": {
+  "susipažinti": "susipažìnti",
+  "_why": "lietuviuzodynas.lt: pažìnti; Engine setzte susipažínti"
+ }
+}

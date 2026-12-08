@@ -11,6 +11,11 @@ const C = Object.assign({ tl: 'lt', code: 'LT', brand: 'Labas!', flag: 'lt', nam
 const UNITS = D.units;
 if (C.tl !== 'lt') UNITS.forEach(u => { u.title_lt = u['title_' + C.tl]; u.items.forEach(it => { it.lt = it[C.tl]; }); }); // engine reads .lt = target text
 const ITEMS = {}; UNITS.forEach(u => u.items.forEach(it => { it.unit = u.id; ITEMS[it.id] = it; }));
+/* 30-Tage-Modul (D.plan, built by plan30.py): its phrases join ITEMS, so SRS, lessons and audio run on the same engine */
+const P = D.plan || null, PU = {};
+if (P) { P.items.forEach(it => { it.unit = 'p30'; ITEMS[it.id] = it; }); PU.p30 = { id: 'p30', items: P.items }; }
+const unitItems = it => (UNITS.find(u => u.id === it.unit) || PU[it.unit] || { items: [it] }).items;
+const unstress = s => C.tl !== 'lt' ? String(s) : String(s).normalize('NFD').replace(/[\u0300\u0301\u0303]/g, '').normalize('NFC'); // LT stress marks only (ES á é are spelling)
 const $ = (s, r = document) => r.querySelector(s);
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -37,7 +42,7 @@ const T = {
     offReady: 'Offline bereit ✓', offLoading: 'Lädt für offline …', offErr: 'Download unterbrochen', retry: 'Erneut', files: 'Dateien',
     sprintDone: 'Sprint beendet!', correct: 'richtig', quit: 'Lektion beenden? Der Fortschritt dieser Lektion geht verloren.', slow: 'langsam', crowns: 'Kronen',
     heartsFull: 'Herzen voll', install: 'Tipp: Teilen → „Zum Home-Bildschirm“, dann startet ' + C.brand + ' wie eine App.', intro: 'Neu', cardsDone: 'Runde fertig!', heartsRefilled: 'Herzen aufgefüllt ❤️',
-    unit: 'Einheit', practiceUnit: 'Diese Einheit üben', about: C.about_de },
+    unit: 'Einheit', practiceUnit: 'Diese Einheit üben', about: C.about_de, plan: '30 Tage' },
   en: { path: 'Learn', practice: 'Practice', phrases: 'Phrases', me: 'Profile', start: 'Start lesson', lesson: 'Lesson', of: 'of',
     vocab: 'Words & phrases', tip: 'Grammar tip', locked: 'Locked – finish the previous unit first.', check: 'Check', next: 'Continue',
     right: 'Correct!', wrong: 'Not quite.', solution: 'Answer:', almost: 'Almost – watch out for: ', typo: 'Small typo – correct is:',
@@ -54,13 +59,14 @@ const T = {
     offReady: 'Offline ready ✓', offLoading: 'Downloading for offline …', offErr: 'Download interrupted', retry: 'Retry', files: 'files',
     sprintDone: 'Sprint finished!', correct: 'correct', quit: 'Quit lesson? Progress in this lesson will be lost.', slow: 'slow', crowns: 'Crowns',
     heartsFull: 'Hearts full', install: 'Tip: Share → “Add to Home Screen” to launch ' + C.brand + ' like an app.', intro: 'New', cardsDone: 'Round done!', heartsRefilled: 'Hearts refilled ❤️',
-    unit: 'Unit', practiceUnit: 'Practise this unit', about: C.about_en }
+    unit: 'Unit', practiceUnit: 'Practise this unit', about: C.about_en, plan: '30 days' }
 };
 
 /* ---------- state ---------- */
 const KEY = C.key;
 const fresh = () => ({ lang: (navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en', xp: 0, streak: { n: 0, last: '' }, hearts: { n: MAX_HEARTS, t: 0 },
-  units: {}, srs: {}, unlockAll: false, speak: true, sounds: true, best: 0, tab: 'path' });
+  units: {}, srs: {}, unlockAll: false, speak: true, sounds: true, best: 0, tab: 'path',
+  p30: { start: '', days: {}, lv: { kind: 1, erw: 1, alltag: 1 }, time: '0800', tz: 'vilnius', view: 0 } });
 let S;
 try { S = Object.assign(fresh(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { S = fresh(); }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { /* private mode */ } };
@@ -116,7 +122,8 @@ const dueIds = () => Object.keys(S.srs).filter(id => ITEMS[id] && S.srs[id].d <=
 let AC = null, cur = null, curEl = null, unlocked0 = false;
 const bytes = new Map(), bufs = new WeakMap(); // f -> ArrayBuffer ; AudioContext -> Map(f -> AudioBuffer)
 const sleep = ms => new Promise(r => setTimeout(r, ms));
-const withTimeout = (p, ms, what) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout ' + what)), ms))]);
+const withTimeout = (p, ms, what) => { Promise.resolve(p).catch(() => {}); /* the loser of the race must not surface as an unhandled rejection */
+  return Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout ' + what)), ms))]); };
 function setSession(type) { try { if (navigator.audioSession && navigator.audioSession.type !== type) navigator.audioSession.type = type; } catch (e) {} }
 setSession('playback');
 function ctx() {
@@ -173,7 +180,7 @@ function viaSpeech(text) {
   return new Promise((res, rej) => {
     try { if (!window.speechSynthesis || !text) return rej(new Error('no tts'));
       const v = speechSynthesis.getVoices().find(x => x.lang && x.lang.toLowerCase().startsWith(C.speech.slice(0, 2).toLowerCase()));
-      const u = new SpeechSynthesisUtterance(text); u.lang = C.speech; if (v) u.voice = v; u.rate = .9;
+      const u = new SpeechSynthesisUtterance(unstress(text)); u.lang = C.speech; if (v) u.voice = v; u.rate = .9;
       u.onend = res; u.onerror = rej; speechSynthesis.cancel(); speechSynthesis.speak(u); setTimeout(res, 8000); } catch (e) { rej(e); }
   });
 }
@@ -197,8 +204,8 @@ function showReplay(fn) {
   b.onclick = () => { b.remove(); fn(); }; document.body.appendChild(b); setTimeout(() => b.remove(), 8000);
 }
 function hideReplay() { const b = document.getElementById('replay'); if (b) b.remove(); }
-const audioOf = (it, slow) => { const a = D.audio[it.lt]; if (!a) return null; return slow && a.s ? a.s : a.n; };
-const say = (it, slow) => playFile(audioOf(it, slow), it.lt);
+const audioOf = (it, slow, male) => { const a = D.audio[it.lt]; if (!a) return null; return male && a.m ? a.m : slow && a.s ? a.s : a.n; };
+const say = (it, slow, male) => playFile(audioOf(it, slow, male), it.lt);
 function beep(kind) {
   if (!S.sounds) return; const ac = ctx(); if (!ac) return;
   const seq = kind === 'ok' ? [[660, 0], [880, .09]] : kind === 'combo' ? [[660, 0], [880, .07], [1100, .14], [1320, .21]] : kind === 'done' ? [[523, 0], [659, .12], [784, .24], [1046, .36]] : [[220, 0], [180, .12]];
@@ -214,7 +221,7 @@ const norm = s => s.toLowerCase().replace(/[.,!?¿¡…–—\-:;"„“‚‘'�
 function lev(a, b) { const m = a.length, n = b.length; const d = Array.from({ length: m + 1 }, (_, i) => [i]); for (let j = 1; j <= n; j++) d[0][j] = j;
   for (let i = 1; i <= m; i++) for (let j = 1; j <= n; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[m][n]; }
 function checkTyped(input, target) {
-  const a = norm(input), b = norm(target);
+  const a = norm(unstress(input)), b = norm(unstress(target)); // stress marks are a reading aid, never required when typing
   if (!a) return { ok: false };
   if (a === b) return { ok: true };
   if (base(a) === base(b)) { const miss = new Set(); const A = [...a], B = [...b]; B.forEach((ch, i) => { if (A[i] !== ch) miss.add(ch); }); return { ok: true, almost: [...miss].join(', ') }; }
@@ -268,7 +275,7 @@ function topbar() {
   $('#langbtn').textContent = (S.lang === 'de' ? 'DE' : 'EN') + ' → ' + C.code;
   document.querySelectorAll('.tabs [data-tab]').forEach(b => { b.classList.toggle('on', b.dataset.tab === S.tab); b.querySelector('span').textContent = t(b.dataset.tab); });
 }
-function render() { topbar(); const m = $('#main'); m.innerHTML = ''; ({ path: viewPath, practice: viewPractice, phrases: viewPhrases, me: viewMe })[S.tab](m); }
+function render() { topbar(); const m = $('#main'); m.innerHTML = ''; if (S.tab === 'plan' && !P) S.tab = 'path'; ({ path: viewPath, plan: viewPlan, practice: viewPractice, phrases: viewPhrases, me: viewMe })[S.tab](m); }
 function setTab(tab) { S.tab = tab; save(); render(); window.scrollTo(0, 0); }
 
 /* path map */
@@ -292,6 +299,7 @@ function moveBanners(m) {
 }
 function viewPath(m) {
   moveBanners(m);
+  if (P) planBanner(m);
   const wrap = h('<div class="path"></div>'); let curSet = false;
   const offs = [0, 46, 70, 46, 0, -46, -70, -46];
   UNITS.forEach((u, i) => {
@@ -308,7 +316,7 @@ function viewPath(m) {
     }
   });
   m.appendChild(wrap);
-  const cur = m.querySelector('.node.current'); if (cur && !viewPath.scrolled && !m.querySelector('.card.move')) { viewPath.scrolled = true; setTimeout(() => cur.scrollIntoView({ block: 'center' }), 50); }
+  const cur = m.querySelector('.node.current'); if (cur && !viewPath.scrolled && !m.querySelector('.card.move') && !(m.querySelector('.p30ban') && !dayDone(30))) /* the 30-day entry stays on screen while the plan runs */ { viewPath.scrolled = true; setTimeout(() => cur.scrollIntoView({ block: 'center' }), 50); }
 }
 function sheet(inner) {
   const bg = h('<div class="sheet-bg"><div class="sheet"></div></div>'); bg.firstChild.appendChild(inner);
@@ -316,9 +324,9 @@ function sheet(inner) {
 }
 function vocRow(it) {
   const a = D.audio[it.lt] || {};
-  const r = h(`<div class="voc"><div class="w"><div class="lt">${esc(it.lt)}</div><div class="gl">${esc(gl(it))}</div>${it['note_' + S.lang] ? `<div class="nt">${esc(it['note_' + S.lang])}</div>` : ''}</div>
-    <button class="spk" aria-label="play">🔊</button>${a.s ? '<button class="spk slow" aria-label="slow">🐢</button>' : ''}</div>`);
-  r.querySelector('.spk').onclick = () => say(it); if (a.s) r.querySelector('.spk.slow').onclick = () => say(it, true);
+  const r = h(`<div class="voc"><div class="w"><div class="lt" lang="${C.tl}">${esc(it.lt)}</div>${it.pron ? `<div class="pron">[${esc(it.pron)}]</div>` : ''}<div class="gl">${esc(gl(it))}</div>${it['note_' + S.lang] ? `<div class="nt">${esc(it['note_' + S.lang])}</div>` : ''}</div>
+    <button class="spk" aria-label="play">🔊</button>${a.s ? '<button class="spk slow" aria-label="slow">🐢</button>' : ''}${a.m ? '<button class="spk male" aria-label="male voice">♂</button>' : ''}</div>`);
+  r.querySelector('.spk').onclick = () => say(it); if (a.s) r.querySelector('.spk.slow').onclick = () => say(it, true); if (a.m) r.querySelector('.spk.male').onclick = () => say(it, false, true);
   return r;
 }
 function openUnit(i) {
@@ -385,7 +393,8 @@ const words = s => s.replace(/[.,!?¿¡…–—:;]/g, ' ').split(/\s+/).filter(
 function distract(it, pool, n, key) {
   const v = x => key === 'lt' ? x.lt : gl(x);
   const seen = new Set([norm(v(it))]); const out = [];
-  for (const x of shuffle(pool).concat(shuffle(Object.values(ITEMS)))) { const k = norm(v(x)); if (!seen.has(k)) { seen.add(k); out.push(x); } if (out.length >= n) break; }
+  /* p30: never mix in unmarked course sentences */
+  for (const x of shuffle(pool).concat(shuffle(it.unit === 'p30' ? P.items : Object.values(ITEMS)))) { const k = norm(v(x)); if (!seen.has(k)) { seen.add(k); out.push(x); } if (out.length >= n) break; }
   return out;
 }
 function makeEx(type, it, pool) {
@@ -400,7 +409,7 @@ function makeEx(type, it, pool) {
   return { type, it };
 }
 function buildLesson(ui, k) {
-  const u = UNITS[ui]; const n = u.items.length; const per = Math.ceil(n / LESSONS_PER_UNIT);
+  const u = typeof ui === 'object' ? ui : UNITS[ui]; const n = u.items.length; const per = Math.ceil(n / LESSONS_PER_UNIT);
   let focus = u.items.slice(k * per, (k + 1) * per); if (!focus.length) focus = u.items.slice();
   if (k === 2) focus = shuffle(u.items).slice(0, Math.max(focus.length, 8)); // final lesson: whole unit
   const pool = u.items;
@@ -421,11 +430,11 @@ function buildLesson(ui, k) {
 
 /* ---------- lesson runner ---------- */
 let LS = null;
-function startLesson(ui, k) {
+function startLesson(ui, k, plan) {
   tickHearts();
-  if (S.hearts.n <= 0) return noHearts();
+  if (S.hearts.n <= 0 && !plan) return noHearts();
   ctx();
-  LS = { mode: 'lesson', ui, k, ex: buildLesson(ui, k), i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), total: 0 };
+  LS = { mode: 'lesson', ui, k, ex: plan && plan.ex ? plan.ex : buildLesson(ui, k), i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), total: 0, plan };
   LS.total = LS.ex.length; openLessonUI(); showEx();
 }
 function startSprint() {
@@ -434,7 +443,7 @@ function startSprint() {
   if (pool.length < 12) pool = UNITS.filter((u, i) => unlocked(i)).flatMap(u => u.items);
   const types = ['listen', 'pick', 'tiles', 'type', 'match', 'pick', 'listen'];
   const gen = () => { const it = pool[Math.random() * pool.length | 0]; let ty = types[Math.random() * types.length | 0];
-    if (ty === 'tiles' && words(it.lt).length < 2) ty = 'pick'; const up = UNITS.find(u => u.id === it.unit).items; return makeEx(ty, it, up); };
+    if (ty === 'tiles' && words(it.lt).length < 2) ty = 'pick'; const up = unitItems(it); return makeEx(ty, it, up); };
   LS = { mode: 'sprint', gen, ex: [gen()], i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), end: Date.now() + 5 * 60 * 1000, total: 0 };
   openLessonUI(); showEx();
   LS.timer = setInterval(() => { if (!LS) return; const left = Math.max(0, LS.end - Date.now()); const el = $('#lprog'); if (el) el.innerHTML = `<span class="timer">⏱ ${Math.floor(left / 60000)}:${String(Math.floor(left / 1000) % 60).padStart(2, '0')}</span>`; if (!left && !LS.answered) finish(); }, 250);
@@ -462,7 +471,7 @@ function result(ok, it, extraMsg, opts = {}) {
   LS.answered = true;
   if (ok) { LS.ok++; LS.combo++; LS.best = Math.max(LS.best, LS.combo); LS.xp += 1 + (LS.combo >= 5 ? 1 : 0);
     if ([3, 5, 10, 15, 20].includes(LS.combo)) { beep('combo'); const c = h(`<div class="combo">🔥 Combo ×${LS.combo}</div>`); document.body.appendChild(c); setTimeout(() => c.remove(), 950); } else beep('ok'); }
-  else { LS.bad++; LS.combo = 0; beep('bad'); if (LS.mode === 'lesson' && !opts.noHeart) { loseHeart(); } if (LS.mode === 'lesson' && !opts.noRequeue) LS.ex.push(makeEx(LS.ex[LS.i].type === 'match' ? 'pick' : LS.ex[LS.i].type, it, UNITS.find(u => u.id === it.unit).items)); }
+  else { LS.bad++; LS.combo = 0; beep('bad'); if (LS.mode === 'lesson' && !opts.noHeart && !LS.plan) { loseHeart(); } if (LS.mode === 'lesson' && !opts.noRequeue) LS.ex.push(makeEx(LS.ex[LS.i].type === 'match' ? 'pick' : LS.ex[LS.i].type, it, unitItems(it))); }
   if (it && !opts.noSrs) { srsSeen(it.id); if (!ok) srsGrade(it.id, 1); }
   save(); setProg();
   const f = $('#lf'); f.className = 'foot ' + (ok ? 'good' : 'bad');
@@ -472,7 +481,7 @@ function result(ok, it, extraMsg, opts = {}) {
   if (it && LS.ex[LS.i].type !== 'listen') say(it);
 }
 function advance() {
-  if (LS.mode === 'lesson' && S.hearts.n <= 0) { closeLesson(); return noHearts(); }
+  if (LS.mode === 'lesson' && S.hearts.n <= 0 && !LS.plan) { closeLesson(); return noHearts(); }
   LS.i++;
   if (LS.mode === 'sprint') { if (Date.now() >= LS.end) return finish(); LS.ex.push(LS.gen()); return showEx(); }
   if (LS.i >= LS.ex.length) return finish();
@@ -488,9 +497,10 @@ function finish() {
   let gained = LS.xp;
   if (mode === 'lesson') {
     gained += 10 + (LS.bad === 0 ? 5 : 0);
-    const u = UNITS[LS.ui], us = uState(u.id);
+    if (LS.plan) planMark(LS.plan.d, LS.plan.block);
+    else { const u = UNITS[LS.ui], us = uState(u.id);
     if (LS.k >= us.l) us.l = LS.k + 1;
-    if (us.l >= LESSONS_PER_UNIT) { us.c = Math.min(5, (us.c || 0) + 1); us.l = 0; }
+    if (us.l >= LESSONS_PER_UNIT) { us.c = Math.min(5, (us.c || 0) + 1); us.l = 0; } }
     LS.ex.forEach(e => { const its = e.items || [e.it]; its.forEach(it => { srsSeen(it.id); if (!S.srs[it.id].r) srsGrade(it.id, 4); }); });
   }
   S.xp += gained; bumpStreak(); save(); beep('done');
@@ -632,33 +642,179 @@ function exSpeak(ex, b) {
 }
 
 /* ---------- review (flashcards, SM-2 light) ---------- */
-function startReview(extra) {
+function startReview(extra, only) {
   ctx();
-  let ids = dueIds();
+  const ok = only || (() => true);
+  let ids = dueIds().filter(ok);
   if (!ids.length) {
-    const seen = Object.keys(S.srs).filter(id => ITEMS[id]);
+    const seen = Object.keys(S.srs).filter(id => ITEMS[id] && ok(id));
     if (!seen.length) { const box = h(`<div class="center"><div style="font-size:54px">🃏</div><p>${t('nothingYet')}</p><button class="btn" id="ok">OK</button></div>`); const bg = sheet(box); box.querySelector('#ok').onclick = () => bg.remove(); return; }
-    if (!extra) { const box = h(`<div class="center"><div style="font-size:54px">✅</div><p>${t('noDue')}</p><button class="btn blue" id="ex">${t('extra')}</button></div>`); const bg = sheet(box); box.querySelector('#ex').onclick = () => { bg.remove(); startReview(true); }; return; }
+    if (!extra) { const box = h(`<div class="center"><div style="font-size:54px">✅</div><p>${t('noDue')}</p><button class="btn blue" id="ex">${t('extra')}</button></div>`); const bg = sheet(box); box.querySelector('#ex').onclick = () => { bg.remove(); startReview(true, only); }; return; }
     ids = pick(seen, 10);
   }
   ids = shuffle(ids).slice(0, 15);
-  LS = { mode: 'review', ids, i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), total: ids.length };
+  LS = { mode: 'review', ids, i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), total: ids.length, plan: only && only.plan };
   openLessonUI(); $('#lh').textContent = '🃏'; showCard();
 }
 function showCard() {
   const p = $('#lprog i'); if (p) p.style.width = (LS.i / LS.total * 100) + '%';
-  if (LS.i >= LS.ids.length) { refillHearts(); LS.xp = LS.ok; LS.mode = 'review'; const b = $('#lb');
+  if (LS.i >= LS.ids.length) { refillHearts(); LS.xp = LS.ok; LS.mode = 'review'; const b = $('#lb'); if (LS.plan) planMark(LS.plan.d, 'cards');
     S.xp += LS.ok; bumpStreak(); save(); beep('done');
     b.innerHTML = `<div class="sum"><div class="medal">🃏</div><h1>${t('cardsDone')}</h1><p>${t('heartsRefilled')}</p><div class="kpis"><div class="kpi k1"><div class="h">${t('xp')}</div><div class="v">+${LS.ok}</div></div><div class="kpi k2"><div class="h">✓</div><div class="v">${LS.ok}</div></div><div class="kpi k3"><div class="h">🔁</div><div class="v">${LS.bad}</div></div></div></div>`;
     $('#lf').className = 'foot'; $('#lf').innerHTML = `<div><button class="btn" id="fin">${t('cont')}</button></div>`; $('#fin').onclick = closeLesson; return; }
   const it = ITEMS[LS.ids[LS.i]]; const b = $('#lb');
-  b.innerHTML = `<div class="kind">🃏 ${t('k_flash')} · ${LS.i + 1}/${LS.total}</div><div class="flash" id="fl"><div class="fc"><div class="face"><div class="big" lang="${C.tl}">${esc(it.lt)}</div><div style="margin-top:14px"><button class="spk" id="fs">🔊</button></div></div><div class="face back"><div class="big">${esc(gl(it))}</div><div class="muted" style="margin-top:8px" lang="${C.tl}">${esc(it.lt)}</div></div></div></div>`;
-  $('#fs').onclick = e => { e.stopPropagation(); say(it); };
-  say(it);
+  b.innerHTML = `<div class="kind">🃏 ${t('k_flash')} · ${LS.i + 1}/${LS.total}</div><div class="flash" id="fl"><div class="fc"><div class="face"><div class="big" lang="${C.tl}">${esc(it.lt)}</div><div style="margin-top:14px"><button class="spk" id="fs">🔊</button></div></div><div class="face back"><div class="big">${esc(gl(it))}</div><div class="muted" style="margin-top:8px" lang="${C.tl}">${esc(it.lt)}</div>${it.pron ? `<div class="pron">[${esc(it.pron)}]</div>` : ''}</div></div></div>`;
+  const male = LS.i % 2 === 1 && !!(D.audio[it.lt] || {}).m; // alternate Ona / Leonas where both exist
+  $('#fs').onclick = e => { e.stopPropagation(); say(it, false, male); };
+  say(it, false, male);
   const f = $('#lf'); f.className = 'foot'; f.innerHTML = `<div><button class="btn blue" id="flp">${t('flip')}</button></div>`;
   const flip = () => { $('#fl').classList.add('flip'); f.innerHTML = `<div class="grade"><button class="g0" data-q="1">${t('g0')}</button><button class="g3" data-q="3">${t('g3')}</button><button class="g4" data-q="4">${t('g4')}</button><button class="g5" data-q="5">${t('g5')}</button></div>`;
     f.querySelectorAll('[data-q]').forEach(x => x.onclick = () => { const q = +x.dataset.q; srsGrade(it.id, q); if (q >= 3) { LS.ok++; beep('ok'); } else { LS.bad++; beep('bad'); } save(); LS.i++; showCard(); }); };
   $('#flp').onclick = flip; $('#fl').onclick = flip;
+}
+
+/* ---------- 30-Tage-Modul ----------
+   Day N = the first day not yet finished (you never skip content); the calendar only drives the nudge.
+   A day is finished when Lernen + Hörkurs + Sprechen are ticked; Karten and Spickzettel are extra. */
+const P30 = () => S.p30 || (S.p30 = fresh().p30);
+const dkey = d => String(d);
+const dayOf = d => P.days[d - 1];
+const ymd = dt => dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+const levelOk = it => it.lv === 1 || it.track === 'core' || (P30().lv[it.track] || 1) >= 2;
+function planItems(d) { const day = dayOf(d); return day.items.map(id => ITEMS[id]).filter(it => it && (levelOk(it) || day.plus && it.day === d)); }
+const REQ = ['learn', 'listen', 'talk'];
+function planBlocks(d) { const day = dayOf(d); return ['cards', 'learn', 'listen', 'talk', d >= 8 && 'read'].filter(Boolean); }
+const dayDone = d => { const x = P30().days[dkey(d)]; return !!(x && REQ.every(b => x[b])); };
+function planToday() { for (let d = 1; d <= 30; d++) if (!dayDone(d)) return d; return 30; }
+function calDay() { const st = P30().start; if (!st) return 1; const a = new Date(st + 'T12:00:00'), b = new Date(today() + 'T12:00:00'); return Math.max(1, Math.min(30, Math.round((b - a) / 86400000) + 1)); }
+function planStreak() { // consecutive calendar days with at least one finished plan day, ending today or yesterday
+  const dates = new Set(Object.values(P30().days).filter(x => x.at).map(x => x.at)); let n = 0; const dt = new Date();
+  if (!dates.has(ymd(dt))) dt.setDate(dt.getDate() - 1);
+  while (dates.has(ymd(dt))) { n++; dt.setDate(dt.getDate() - 1); }
+  return n;
+}
+function planMark(d, block) {
+  const p = P30(); const x = p.days[dkey(d)] || (p.days[dkey(d)] = {}); const was = dayDone(d);
+  x[block] = 1; if (!p.start) p.start = today();
+  if (block === 'learn') planItems(d).forEach(it => { srsSeen(it.id); if (!S.srs[it.id].r) srsGrade(it.id, 4); }); // every phrase of the day goes into the cards
+  if (!was && dayDone(d)) { x.at = today(); bumpStreak(); S.xp += 20; }
+  save();
+}
+const fmtT = t => t.slice(0, 2) + ':' + t.slice(2);
+function nudge() {
+  const d = planToday(), p = P30(); let hhmm; try { hhmm = new Intl.DateTimeFormat('de-DE', { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: p.tz === 'berlin' ? 'Europe/Berlin' : 'Europe/Vilnius' }).format(new Date()).replace(':', ''); } catch (e) { const n = new Date(); hhmm = String(n.getHours()).padStart(2, '0') + String(n.getMinutes()).padStart(2, '0'); }
+  const doneToday = Object.values(p.days).some(x => x.at === today());
+  if (dayDone(30)) return { cls: 'ok', txt: '🏆 Alle 30 Tage geschafft!' };
+  if (doneToday) return { cls: 'ok', txt: `✓ Heute erledigt – morgen Tag ${d}` };
+  const behind = p.start ? calDay() - d : 0;
+  if (behind > 0) return { cls: 'warn', txt: `📅 ${behind} Tag${behind > 1 ? 'e' : ''} hinter dem Plan – heute einfach weitermachen` };
+  if (hhmm >= p.time) return { cls: 'warn', txt: `⏰ Zeit für heute – ${planMins(d)} min` };
+  return { cls: '', txt: `Heute ca. ${planMins(d)} min · Erinnerung ${fmtT(p.time)}` };
+}
+const BMIN = { cards: 8, learn: 15, talk: 12, read: 5 };
+const listenMin = d => Math.min(20, Math.max(10, Math.round(dayOf(d).sec / 60 * 2))); // track twice
+const planMins = d => planBlocks(d).reduce((a, b) => a + (b === 'listen' ? listenMin(d) : BMIN[b]), 0);
+function planBanner(m) {
+  const d = planToday(), day = dayOf(d), n = nudge();
+  const b = h(`<button class="p30ban ${n.cls}" id="p30go"><div class="p30l"><div class="p30k">📅 30 Tage · ${n.cls === 'ok' && dayDone(30) ? 'fertig' : 'Heute'}</div>
+    <div class="p30t">Tag ${d}: ${esc(day.title)}</div><div class="p30s">${n.txt}${planStreak() ? ` · 🔥 ${planStreak()}` : ''}</div></div><div class="p30a">▶</div></button>`);
+  b.onclick = () => { P30().view = 0; setTab('plan'); };
+  m.appendChild(b);
+}
+function viewPlan(m) {
+  const p = P30();
+  const td = planToday(), d = p.view || td, day = dayOf(d), x = p.days[dkey(d)] || {}, n = nudge();
+  const box = h(`<div class="p30"><div class="p30head"><div><div class="p30k">Woche ${day.w} · Tag ${d} von 30${d === td ? ' · heute' : ''}</div><h2 style="margin:2px 0 0">${esc(day.title)}</h2></div>
+     <div class="p30streak">🔥<b>${planStreak()}</b></div></div>
+     <div class="p30nudge ${n.cls}">${n.txt}</div>
+     <div class="p30days" id="pdays">${P.days.map(o => `<button data-d="${o.d}" class="${dayDone(o.d) ? 'done' : ''} ${o.d === d ? 'cur' : ''} ${o.d === td ? 'td' : ''}">${o.d}</button>`).join('')}</div>
+     ${day.tip ? `<div class="tip"><b>💡 Tipp</b>${esc(day.tip)}</div>` : ''}
+     <div id="pblocks"></div>
+     <div class="card"><div style="font-weight:800">⭐ Ausbaustufen</div><p class="muted" style="margin:4px 0 8px">Plus-Sätze kommen in Lektion und Karten, sobald du die Stufe hochstellst.</p>
+       ${['kind', 'erw', 'alltag'].map(k => `<div class="toggle"><span>${P.tracks[k]}</span><span class="seg" data-k="${k}"><button data-v="1" class="${(p.lv[k] || 1) === 1 ? 'on' : ''}">Basis</button><button data-v="2" class="${p.lv[k] === 2 ? 'on' : ''}">Plus</button></span></div>`).join('')}</div>
+     <div class="card" id="remind"><div style="font-weight:800">⏰ Tägliche Erinnerung</div>
+       <p class="muted" style="margin:4px 0 8px">iPhone-Web-Apps dürfen ohne Server keine Benachrichtigungen planen. Deshalb: ein Kalendertermin, 30 Tage lang, mit Alarm und Link zu „Heute“.</p>
+       <div class="row" style="margin-bottom:12px"><select id="rtime" class="search" style="margin:0">${P.times.map(t => `<option value="${t}" ${t === p.time ? 'selected' : ''}>${fmtT(t)}</option>`).join('')}</select>
+       <select id="rtz" class="search" style="margin:0"><option value="vilnius" ${p.tz === 'vilnius' ? 'selected' : ''}>Zeit Vilnius</option><option value="berlin" ${p.tz === 'berlin' ? 'selected' : ''}>Zeit Deutschland</option></select></div>
+       <a class="btn blue" id="ics" href="ics/labas-30tage-${p.tz}-${p.time}.ics" target="_blank" rel="noopener" style="display:flex;align-items:center;justify-content:center;text-decoration:none">📆 In Kalender übernehmen</a>
+       <p class="muted" style="margin:10px 0 0">Ab ${+P.start.slice(6)}.${+P.start.slice(4, 6)}. 30 Tage lang täglich um ${fmtT(p.time)} (${p.tz === 'vilnius' ? 'Vilnius' : 'Deutschland'}). Im Kalender „Alle hinzufügen“ tippen. Der Link im Termin öffnet Safari – zum Üben dann die Labas!-App vom Home-Bildschirm öffnen, dort liegt dein Fortschritt. Neue Uhrzeit? Erst den alten Termin im Kalender löschen.</p></div>
+     <a class="btn ghost" href="spick.html" id="spick" style="display:flex;align-items:center;justify-content:center;text-decoration:none">📄 Spickzettel (druckbar)</a></div>`);
+  m.appendChild(box);
+  box.querySelectorAll('#pdays button').forEach(b => b.onclick = () => { P30().view = +b.dataset.d === td ? 0 : +b.dataset.d; save(); render(); });
+  box.querySelectorAll('.seg').forEach(sg => sg.querySelectorAll('button').forEach(b => b.onclick = () => { P30().lv[sg.dataset.k] = +b.dataset.v; save(); render(); }));
+  const upd = () => { p.time = $('#rtime').value; p.tz = $('#rtz').value; save(); render(); };
+  $('#rtime').onchange = upd; $('#rtz').onchange = upd;
+  const pb = $('#pblocks'), items = planItems(d);
+  const blk = (id, icon, title, sub, body) => { const c = h(`<div class="card pblk ${x[id] ? 'done' : ''}" data-b="${id}"><div class="pbh"><span class="pbi">${x[id] ? '✅' : icon}</span><div style="flex:1"><div style="font-weight:800">${title}</div><div class="muted">${sub}</div></div></div></div>`); if (body) c.appendChild(body); pb.appendChild(c); return c; };
+  if (planBlocks(d).includes('cards')) {
+    const due = dueIds().filter(id => id.startsWith('p30-') && levelOk(ITEMS[id])).length;
+    const b = h(`<div><button class="btn blue" id="pcards">🃏 Karten (${due} fällig)</button></div>`);
+    blk('cards', '🃏', 'Karten wiederholen', `${BMIN.cards} min · Spaced Repetition`, b);
+    b.querySelector('#pcards').onclick = () => { const f = id => id.startsWith('p30-') && levelOk(ITEMS[id]); f.plan = { d }; startReview(false, f); };
+  }
+  { const b = h(`<div><div class="card plist" id="plist" style="margin:8px 0 12px"></div><button class="btn" id="plearn">Lektion starten</button></div>`);
+    items.forEach(it => b.querySelector('#plist').appendChild(vocRow(it)));
+    blk('learn', '📚', 'Neu lernen', `${BMIN.learn} min · ${items.length} Sätze, anhören, dann Lektion`, b);
+    b.querySelector('#plearn').onclick = () => startLesson({ id: 'p30', items: items.length >= 4 ? items : items.concat(planItems(Math.max(1, d - 1))), slow: true }, 2, { d, block: 'learn' }); }
+  { const b = h(`<div><audio id="trk" controls preload="none" src="audio/${day.track}"></audio><p class="muted" style="margin:6px 0 0">Deutsch → Pause (du sprichst) → Litauisch (Ona, dann Leonas). Läuft auch bei gesperrtem Bildschirm. Ideal: 2× hören.</p></div>`);
+    blk('listen', '🎧', 'Hörkurs', `${Math.round(day.sec / 60)} min Track · 2× hören ≈ ${listenMin(d)} min`, b);
+    const a = b.querySelector('#trk');
+    a.onplay = () => { stopAll(); setSession('playback'); try { if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title: `Tag ${d}: ${day.title}`, artist: 'Labas! 30 Tage', album: 'Hörkurs Litauisch', artwork: [{ src: 'icon-512.png', sizes: '512x512', type: 'image/png' }] }); } catch (e) {} };
+    const chk = () => { if (a.duration && a.currentTime / a.duration > .85 && !(P30().days[dkey(d)] || {}).listen) { planMark(d, 'listen'); const c = a.closest('.pblk'); c.classList.add('done'); c.querySelector('.pbi').textContent = '✅'; } };
+    a.ontimeupdate = chk; a.onended = chk; }
+  { const tk = day.talk || { type: 'shadow' }; let sub, label;
+    if (tk.type === 'shadow') { sub = 'Nachsprechen mit Aufnahme & Vergleich'; label = '🎙️ Nachsprechen'; }
+    else if (tk.type === 'scaffold') { sub = 'Gesprächsgerüst: du stellst die Fragen'; label = '💬 Gespräch üben'; }
+    else if (tk.type === 'roleplay') { sub = 'Rollenspiel: ' + P.roleplays[tk.id].title; label = '🎭 Rollenspiel starten'; }
+    else { sub = '3 Minuten am Stück, mit Reparatur-Sätzen'; label = '⏱️ 3-Minuten-Gespräch'; }
+    const b = h(`<div>${tk.type === 'scaffold' ? '<div class="card dlg" id="dlg" style="margin:8px 0 12px"></div>' : ''}<button class="btn yellow" id="ptalk">${label}</button></div>`);
+    blk('talk', '🗣️', 'Sprechen', `${BMIN.talk} min · ${sub}`, b);
+    if (tk.type === 'scaffold') dialogLines(tk).forEach(([w, it]) => b.querySelector('#dlg').appendChild(dlgRow(w, it)));
+    b.querySelector('#ptalk').onclick = () => {
+      if (tk.type === 'shadow') { const its = items.slice(0, 12); startLesson({ id: 'p30', items: its }, 0, { d, block: 'talk', ex: its.map(it => ({ type: 'speak', it })) }); }
+      else startDialog(d, tk); }; }
+  if (planBlocks(d).includes('read')) {
+    const b = h(`<div class="row"><a class="btn ghost" href="spick.html" style="display:flex;align-items:center;justify-content:center;text-decoration:none">📄 Öffnen</a><button class="btn ghost" id="pread">✓ Gelesen</button></div>`);
+    blk('read', '📄', 'Spickzettel laut lesen', `${BMIN.read} min · beide Gespräche einmal laut`, b);
+    b.querySelector('#pread').onclick = () => { planMark(d, 'read'); render(); }; }
+  pb.appendChild(h(`<p class="muted center">Heute zusammen ca. ${planMins(d)} min${dayDone(d) ? ' · ✅ Tag geschafft' : ''}</p>`));
+}
+function dialogLines(tk) {
+  const ids = tk.id === 'both' ? ['kind', 'erw'] : tk.id === 'alltag' ? Object.keys(P.roleplays) : [tk.id];
+  return ids.flatMap(i => (P.scaffolds[i] || P.roleplays[i]).lines).map(([w, id]) => [w, ITEMS[id]]).filter(([, it]) => it && levelOk(it));
+}
+function dlgRow(w, it) {
+  const r = h(`<div class="bub ${w === 'M' ? 'me' : 'them'}"><div class="who">${w === 'M' ? 'Du' : 'Gegenüber'}</div><div class="lt" lang="${C.tl}">${esc(it.lt)}</div><div class="pron">[${esc(it.pron)}]</div><div class="gl">${esc(gl(it))}</div><button class="spk mini" aria-label="play">🔊</button></div>`);
+  r.querySelector('.spk').onclick = () => say(it, false, w !== 'M'); return r;
+}
+/* role-play / scaffold / 3-minute drill: the partner speaks (Leonas), you get the German cue, answer out loud, then reveal */
+function startDialog(d, tk) {
+  ctx(); const lines = dialogLines(tk); const drill = tk.type === 'drill';
+  LS = { mode: 'dialog', i: 0, ok: 0, bad: 0, combo: 0, best: 0, xp: 0, t0: Date.now(), total: lines.length, ex: [], d, drill, end: drill ? Date.now() + 3 * 60 * 1000 : 0 };
+  openLessonUI(); $('#lh').textContent = drill ? '⏱️' : '🎭';
+  const body = $('#lb'), foot = $('#lf'); body.innerHTML = `<div class="kind">${drill ? '⏱️ 3-Minuten-Gespräch' : '🎭 ' + (P.roleplays[tk.id] ? P.roleplays[tk.id].title : 'Gespräch')}</div>${drill ? '<p class="muted">Sprich frei weiter, auch über das Gerüst hinaus. Wenn es hakt: „Dar kartą, prašau“ · „Lėčiau, prašau“ · „Kaip pasakyti …?“ – oder 🆘 tippen.</p>' : ''}<div id="chat"></div>`;
+  const chat = $('#chat');
+  if (drill) { const pg = $('#lprog'); pg.style.height = 'auto'; pg.style.background = 'none'; pg.style.textAlign = 'center'; pg.style.fontSize = '20px';
+    LS.timer = setInterval(() => { if (!LS) return; const left = Math.max(0, LS.end - Date.now()); const el = $('#lprog'); if (el) el.innerHTML = `<span class="timer">⏱ ${Math.floor(left / 60000)}:${String(Math.floor(left / 1000) % 60).padStart(2, '0')}</span>`; if (!left && !LS.over) done(); }, 250); }
+  const add = (w, it) => { const r = dlgRow(w, it); chat.appendChild(r); r.scrollIntoView({ block: 'end', behavior: 'smooth' }); };
+  const done = () => { LS.over = true; if (LS.timer) clearInterval(LS.timer); planMark(d, 'talk'); S.xp += 10; save(); beep('done');
+    chat.appendChild(h(`<div class="sum" id="summary"><div class="medal">${drill ? '⏱️' : '🎭'}</div><h1>${drill ? '3 Minuten geschafft!' : 'Gespräch geschafft!'}</h1><p class="muted">${LS.ok} Antworten · ${Math.max(1, Math.round((Date.now() - LS.t0) / 60000))} min</p></div>`));
+    $('#summary').scrollIntoView({ block: 'end' });
+    foot.className = 'foot'; foot.innerHTML = `<div><button class="btn" id="fin">${t('cont')}</button></div>`; $('#fin').onclick = closeLesson; LS.answered = true; };
+  const step = () => {
+    if (!LS || LS.over) return;
+    if (LS.i >= lines.length) { if (drill) LS.i = 0; else return done(); }
+    const [w, it] = lines[LS.i++]; setProg2();
+    if (w !== 'M') { add('P', it); say(it, false, true);
+      foot.className = 'foot'; foot.innerHTML = `<div><div class="row"><button class="btn ghost" id="dag">🔁 ${S.lang === 'de' ? 'Nochmal' : 'Again'}</button><button class="btn" id="dnx">${t('next')}</button></div><button class="linkbtn" id="drep">🆘 Reparieren: „Dar kartą, prašau“</button></div>`;
+      $('#dag').onclick = () => say(it, true); $('#dnx').onclick = step; $('#drep').onclick = () => { const r = P.items.find(x => x.id === 'p30-darkartaprasau'); if (r) { add('M', r); say(r); } setTimeout(() => say(it, true), 1800); };
+    } else {
+      foot.className = 'foot'; foot.innerHTML = `<div><div class="cue">🗣️ Du sagst: <b>${esc(gl(it))}</b></div><button class="btn yellow" id="dsol">${S.lang === 'de' ? 'Gesagt – Lösung zeigen' : 'Said it – show answer'}</button></div>`;
+      $('#dsol').onclick = () => { add('M', it); say(it); LS.ok++; foot.innerHTML = `<div><button class="btn" id="dnx">${t('next')}</button></div>`; $('#dnx').onclick = step; };
+    }
+  };
+  const setProg2 = () => { if (drill) return; const p = $('#lprog i'); if (p) p.style.width = (LS.i / lines.length * 100) + '%'; };
+  step();
 }
 
 /* ---------- boot ---------- */
@@ -667,12 +823,13 @@ function boot() {
      <span class="stat fire">🔥<span id="st-streak">0</span></span><span class="stat heart">❤️<span id="st-hearts">5</span></span><span class="stat xp">⚡<span id="st-xp">0</span></span>
      <button class="langbtn" id="langbtn">DE → LT</button></div><div class="subrow"><div class="offline" id="offline">…</div>${C.courses.length > 1 ? `<div class="course" id="course">${C.courses.map(c => `<a href="${c.href}" data-code="${c.code}" class="${c.code === C.code ? 'on' : ''}">${{ LT: '🇱🇹', ES: '🇪🇸' }[c.code] || ''} ${c.code}</a>`).join('')}</div>` : ''}</div></header>
      <main id="main"></main>
-     <nav class="tabs"><div class="in">${[['path', '🗺️'], ['practice', '🏋️'], ['phrases', '📖'], ['me', '👤']].map(([k, i]) => `<button data-tab="${k}"><b>${i}</b><span></span></button>`).join('')}</div></nav>`;
+     <nav class="tabs"><div class="in">${[['path', '🗺️']].concat(P ? [['plan', '📅']] : [], [['practice', '🏋️'], ['phrases', '📖'], ['me', '👤']]).map(([k, i]) => `<button data-tab="${k}"><b>${i}</b><span></span></button>`).join('')}</div></nav>`;
   document.querySelectorAll('.tabs [data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
   $('#langbtn').onclick = () => { S.lang = S.lang === 'de' ? 'en' : 'de'; save(); render(); };
   document.documentElement.lang = S.lang;
   try { localStorage.setItem('labas.course', C.code); } catch (e) {}
   document.querySelectorAll('#course a').forEach(a => a.onclick = () => { try { localStorage.setItem('labas.course', a.dataset.code); } catch (e) {} });
+  if (P && /^#(heute|today|30)/.test(location.hash)) { S.tab = 'plan'; S.p30.view = 0; save(); }
   render();
   setInterval(topbar, 30000);
   try { if ('serviceWorker' in navigator) navigator.serviceWorker.register(C.sw, { scope: C.scope }).then(reg => {
@@ -686,6 +843,6 @@ function boot() {
     }); } catch (e) { console.warn('sw blocked', e); }
   ensureOffline().catch(e => { const el = offEl(); el.className = 'offline err'; el.textContent = 'Offline: ' + e.message; });
 }
-window.LABAS = { state: () => S, ITEMS, checkTyped, refillHearts, showEx, get LS() { return LS; } };
+window.LABAS = { state: () => S, ITEMS, checkTyped, refillHearts, showEx, get LS() { return LS; }, planToday: () => P && planToday(), D, say };
 boot();
 })();

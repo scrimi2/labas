@@ -1,0 +1,142 @@
+[
+ {
+  "lt": "trýlika",
+  "voice": "Ona",
+  "file": "eefbbf75d3.mp3",
+  "whisper": "Trilika",
+  "sim": 0.86
+ },
+ {
+  "lt": "Nè, visái netolì.",
+  "voice": "Leonas",
+  "file": "467aa226dd.mp3",
+  "whisper": "Ne, visai netoli.",
+  "sim": 1.0
+ },
+ {
+  "lt": "Iki pasimãtymo!",
+  "voice": "Ona",
+  "file": "8965c4f1dd.mp3",
+  "whisper": "Iki pasimatymu.",
+  "sim": 0.93
+ },
+ {
+  "lt": "Kóks jū́sų var̃das?",
+  "voice": "Leonas",
+  "file": "58924f2010.mp3",
+  "whisper": "Kok sių suvardas?",
+  "sim": 0.81
+ },
+ {
+  "lt": "dù",
+  "voice": "Ona",
+  "file": "cdc1491cb0.mp3",
+  "whisper": "Do.",
+  "sim": 0.5
+ },
+ {
+  "lt": "Vìlnius – labaĩ gražùs miẽstas.",
+  "voice": "Leonas",
+  "file": "7835fdd371.mp3",
+  "whisper": "Vilnius labai gražus miestas.",
+  "sim": 1.0
+ },
+ {
+  "lt": "Žaĩskime slėpỹnių!",
+  "voice": "Ona",
+  "file": "6af733a341s.mp3",
+  "whisper": "Žeis kėmas lepinu.",
+  "sim": 0.59
+ },
+ {
+  "lt": "Àš esù Moritz. O tù?",
+  "voice": "Leonas",
+  "file": "4ae3be3582s.mp3",
+  "whisper": "Aš esu Moritz. O tu?",
+  "sim": 1.0
+ },
+ {
+  "lt": "Sveikì!",
+  "voice": "Ona",
+  "file": "df15e277f6.mp3",
+  "whisper": "Sveiki",
+  "sim": 1.0
+ },
+ {
+  "lt": "Ar tolì?",
+  "voice": "Leonas",
+  "file": "135c670c29.mp3",
+  "whisper": "Artole?",
+  "sim": 0.77
+ },
+ {
+  "lt": "Ką̃ tù piešì?",
+  "voice": "Ona",
+  "file": "5675bdd2c7s.mp3",
+  "whisper": "Ka tu pieši?",
+  "sim": 1.0
+ },
+ {
+  "lt": "Ar tùri kãtę?",
+  "voice": "Leonas",
+  "file": "1506f84963s.mp3",
+  "whisper": "Ar turi ką te?",
+  "sim": 0.96
+ },
+ {
+  "lt": "Atsiprašaũ, kur̃ yrà dúona?",
+  "voice": "Ona",
+  "file": "7388beb028.mp3",
+  "whisper": "Atsiprašau, kur yra duona?",
+  "sim": 1.0
+ },
+ {
+  "lt": "Eĩkite tiẽsiai, paskuĩ į kaĩrę.",
+  "voice": "Leonas",
+  "file": "243a860cd7.mp3",
+  "whisper": "Eikite tiesiai, paskui į kairą.",
+  "sim": 0.97
+ },
+ {
+  "lt": "Ne visái.",
+  "voice": "Ona",
+  "file": "4e9beaa4c0.mp3",
+  "whisper": "Ne visai.",
+  "sim": 1.0
+ },
+ {
+  "lt": "Ar galiù sumokė́ti telefonù?",
+  "voice": "Leonas",
+  "file": "44e42bb7e2.mp3",
+  "whisper": "Ar galiu sumokėti telefonų?",
+  "sim": 1.0
+ },
+ {
+  "lt": "Kaĩp praė̃jo jū́sų saváitgalis?",
+  "voice": "Ona",
+  "file": "312b8b198c.mp3",
+  "whisper": "Kaip praėjo jūsų savaitgalis?",
+  "sim": 1.0
+ },
+ {
+  "lt": "Àš veganas.",
+  "voice": "Leonas",
+  "file": "df63668328.mp3",
+  "whisper": "Aš veganas.",
+  "sim": 1.0
+ },
+ {
+  "lt": "Vìso gẽro!",
+  "voice": "Ona",
+  "file": "059ba0ec17.mp3",
+  "whisper": "Viso gero.",
+  "sim": 1.0
+ },
+ {
+  "lt": "Labãnakt!",
+  "voice": "Leonas",
+  "file": "c93e99b6a4.mp3",
+  "whisper": "Labanakt",
+  "sim": 1.0
+ }
+]

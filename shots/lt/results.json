@@ -3,7 +3,7 @@
   "course": "lt",
   "name": "offline cache complete",
   "ok": true,
-  "info": "Offline ready ✓ (804/804 files)"
+  "info": "Offline ready ✓ (1684/1684 files)"
  },
  {
   "course": "lt",
@@ -135,7 +135,7 @@
   "course": "lt",
   "name": "switcher opens ES",
   "ok": true,
-  "info": "https://scrimi2.github.io/labas/es/"
+  "info": "http://127.0.0.1:4560/labas/es/"
  },
  {
   "course": "lt",
@@ -160,5 +160,113 @@
   "name": "fallback: speechSynthesis or replay toast when file fails",
   "ok": true,
   "info": "{\"src\":0,\"el\":0,\"elSrc\":[],\"speech\":1,\"rec\":0} toast=false"
+ },
+ {
+  "course": "lt",
+  "name": "p30: \"Heute\" entry visible on the start screen without scrolling",
+  "ok": true,
+  "info": "{\"bb\":{\"x\":16,\"y\":309.375,\"width\":361,\"height\":93.578125},\"vp\":{\"width\":393,\"height\":659}}"
+ },
+ {
+  "course": "lt",
+  "name": "p30: one tap opens today (Tag 1)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30: offline cache complete (incl. listening tracks)",
+  "ok": true,
+  "info": "Offline bereit ✓ (1684/1684 Dateien)"
+ },
+ {
+  "course": "lt",
+  "name": "p30: phrase shows stress-marked Lithuanian + pronunciation",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30: female voice plays",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30: male voice plays",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30: listening track plays (Tag 1)",
+  "ok": true,
+  "info": "{\"t\":2.451751091016548,\"d\":432.624}"
+ },
+ {
+  "course": "lt",
+  "name": "p30: SRS grade survives reload (interval set, due in future)",
+  "ok": true,
+  "info": "{\"e\":2.5,\"i\":1,\"r\":1,\"d\":1796818107658}"
+ },
+ {
+  "course": "lt",
+  "name": "p30: role-play runs (partner + my lines)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30: 3-minute drill with timer",
+  "ok": true,
+  "info": "⏱ 2:58"
+ },
+ {
+  "course": "lt",
+  "name": "p30: .ics validates (08:00 Vilnius, 30 days, alarm, deep link)",
+  "ok": true,
+  "info": "{\"href\":\"labas-30tage-vilnius-0800.ics\",\"crlf\":true,\"longest\":75,\"n\":30,\"first\":\"2026-12-09T06:00:00.000Z\",\"last\":\"2027-01-07T06:00:00.000Z\",\"alarm\":true}"
+ },
+ {
+  "course": "lt",
+  "name": "p30: .ics follows the chosen time (07:30 Germany)",
+  "ok": true,
+  "info": "{\"href\":\"labas-30tage-berlin-0730.ics\",\"crlf\":true,\"longest\":75,\"n\":30,\"first\":\"2026-12-09T06:30:00.000Z\",\"last\":\"2027-01-07T06:30:00.000Z\",\"alarm\":true}"
+ },
+ {
+  "course": "lt",
+  "name": "p30: 20 random phrases play (alternating voices)",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30 offline: deep link #heute opens today",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30 offline: phrase audio plays",
+  "ok": true,
+  "info": ""
+ },
+ {
+  "course": "lt",
+  "name": "p30 offline: listening track plays",
+  "ok": true,
+  "info": "{\"t\":2.453756349014998,\"d\":718.752}"
+ },
+ {
+  "course": "lt",
+  "name": "p30 offline: copy sheet + .ics come from the cache",
+  "ok": true,
+  "info": "[200,200,true]"
+ },
+ {
+  "course": "lt",
+  "name": "p30: no page errors",
+  "ok": true,
+  "info": ""
  }
 ]

@@ -1,6 +1,7 @@
 // Smoke test: headless WebKit, iPhone viewport. One course per run.
 //   SITE=<site root, e.g. https://scrimi2.github.io/labas/>  COURSE=lt|es  OUT=<screenshot dir>  node smoke.mjs
 //   LEGACY=<url of the old single-folder LT app>  -> only checks the "new address" banner + backup code there.
+//   ONLY_P30=1 -> only the 30-Tage module checks (LT); SKIP_P30=1 -> without them.
 import { webkit, devices } from 'playwright';
 import fs from 'node:fs';
 
@@ -63,7 +64,7 @@ if (process.env.LEGACY) { // ---- old address: banner + backup code
   await np.click('#imp'); await np.waitForTimeout(500);
   check('new address: pasted code restores progress (xp 321)', (await np.textContent('#st-xp')).trim() === '321');
   await nb.close();
-} else {
+} else if (!process.env.ONLY_P30) {
 { // ---- main flow
   const { browser, ctx, page, errors } = await run();
   if (!process.env.SKIP_OFFLINE) {
@@ -182,6 +183,97 @@ if (process.env.LEGACY) { // ---- old address: banner + backup code
   await page.screenshot({ path: OUT + '11-fallback.png' });
   await browser.close();
 }
+}
+
+if (COURSE === 'lt' && !process.env.SKIP_P30 && !process.env.LEGACY) { // ---- 30-Tage-Modul (iPhone 15)
+  const ICAL = (await import('ical.js')).default;
+  const browser = await webkit.launch();
+  const ctx = await browser.newContext({ ...devices['iPhone 15'], locale: 'de-DE' });
+  await ctx.addInitScript(instrument({}));
+  const page = await ctx.newPage(); const errors = []; page.on('pageerror', e => errors.push(e.message + ' @ ' + page.url() + ' ' + String(e.stack || '').split('\n').slice(0, 3).join(' < ')));
+  await page.goto(BASE); await page.waitForSelector('#p30go');
+  const vp = page.viewportSize(), bb = await (await page.$('#p30go')).boundingBox();
+  check('p30: "Heute" entry visible on the start screen without scrolling', bb && bb.y >= 0 && bb.y + bb.height <= vp.height, JSON.stringify({ bb, vp }));
+  await page.screenshot({ path: OUT + 'p30-01-start.png' });
+  await page.click('#p30go'); await page.waitForSelector('.p30');
+  check('p30: one tap opens today (Tag 1)', (await page.textContent('.p30head')).includes('Tag 1 von 30'));
+  await page.screenshot({ path: OUT + 'p30-02-today.png', fullPage: true });
+  await page.waitForSelector('#offok', { timeout: 600000 }).catch(() => {});
+  check('p30: offline cache complete (incl. listening tracks)', !!(await page.$('#offok')), await page.textContent('#offline'));
+  // phrases: stress marks + pronunciation + both voices
+  const row = await page.$('#plist .voc');
+  check('p30: phrase shows stress-marked Lithuanian + pronunciation', /[̀́̃]/.test((await row.$eval('.lt', e => e.textContent)).normalize('NFD')) && !!(await row.$('.pron')));
+  let s0 = (await page.evaluate(() => window.__t)).src; await row.$eval('.spk', e => e.click()); await page.waitForTimeout(1800);
+  check('p30: female voice plays', (await page.evaluate(() => window.__t)).src > s0);
+  s0 = (await page.evaluate(() => window.__t)).src; await row.$eval('.spk.male', e => e.click()); await page.waitForTimeout(1800);
+  check('p30: male voice plays', (await page.evaluate(() => window.__t)).src > s0);
+  // listening track
+  const trackPlays = async () => page.evaluate(async () => { const a = document.querySelector('#trk'); a.muted = true; await a.play(); await new Promise(r => setTimeout(r, 2500)); const t = a.currentTime; a.pause(); return { t, d: a.duration }; });
+  let tr = await trackPlays();
+  check('p30: listening track plays (Tag 1)', tr.t > 1 && tr.d > 120, JSON.stringify(tr));
+  // lesson on the same engine
+  await page.click('#plearn'); await page.waitForSelector('#lesson .kind'); await page.waitForTimeout(500);
+  await page.screenshot({ path: OUT + 'p30-03-lesson.png' });
+  page.on('dialog', d => d.accept()); await page.click('#lx'); await page.waitForSelector('.p30');
+  // SRS: grade a real card, reload, state must still be there
+  await page.evaluate(() => { const S = window.LABAS.state(); ['p30-labas', 'p30-aciu', 'p30-prasau'].forEach(id => { S.srs[id] = { e: 2.5, i: 0, r: 0, d: Date.now() - 1000 }; }); S.p30.view = 2; localStorage.setItem('labas.v1', JSON.stringify(S)); });
+  await page.reload(); await page.click('[data-tab="plan"]'); await page.waitForSelector('#pcards');
+  await page.click('#pcards'); await page.waitForSelector('#flp'); await page.screenshot({ path: OUT + 'p30-04-card-front.png' });
+  await page.click('#flp'); await page.waitForTimeout(500); await page.screenshot({ path: OUT + 'p30-05-card-back.png' });
+  const graded = await page.evaluate(() => window.LABAS.LS.ids[0]); await page.click('.grade .g4');
+  const before = await page.evaluate(id => window.LABAS.state().srs[id], graded);
+  await page.reload(); await page.waitForSelector('.p30');
+  const after = await page.evaluate(id => JSON.parse(localStorage.getItem('labas.v1')).srs[id], graded);
+  check('p30: SRS grade survives reload (interval set, due in future)', after && after.r === 1 && after.d > Date.now() && JSON.stringify(after) === JSON.stringify(before), JSON.stringify(after));
+  // role-play (day 15) and 3-minute drill (day 23)
+  await page.click('[data-tab="plan"]'); await page.click('#pdays [data-d="15"]'); await page.waitForSelector('#ptalk');
+  await page.click('#ptalk'); await page.waitForSelector('#chat .bub');
+  for (let i = 0; i < 3; i++) { if (await page.$('#dsol')) await page.click('#dsol'); await page.waitForTimeout(250); if (await page.$('#dnx')) await page.click('#dnx'); await page.waitForTimeout(250); }
+  check('p30: role-play runs (partner + my lines)', (await page.$$('#chat .bub.them')).length >= 1 && (await page.$$('#chat .bub.me')).length >= 1);
+  await page.screenshot({ path: OUT + 'p30-06-roleplay.png' });
+  await page.click('#lx'); await page.click('#pdays [data-d="23"]'); await page.click('#ptalk'); await page.waitForTimeout(1500);
+  const timer = await page.textContent('#lprog');
+  check('p30: 3-minute drill with timer', /⏱ 2:5\d/.test(timer), timer);
+  await page.screenshot({ path: OUT + 'p30-07-drill.png' });
+  await page.click('#lx'); await page.click('#pdays [data-d="11"]'); await page.waitForSelector('#dlg .bub');
+  await page.screenshot({ path: OUT + 'p30-08-scaffold.png', fullPage: true });
+  // .ics: default 08:00 Vilnius, then 07:30 Germany
+  const validate = async (expectUtc) => {
+    const href = await page.$eval('#ics', a => a.href); const txt = await page.evaluate(u => fetch(u).then(r => r.text()), href);
+    const crlf = !/[^\r]\n/.test(txt) && txt.endsWith('\r\n'), longest = Math.max(...txt.split('\r\n').map(l => Buffer.byteLength(l)));
+    const comp = new ICAL.Component(ICAL.parse(txt)); const tzc = comp.getFirstSubcomponent('vtimezone'); ICAL.TimezoneService.register(tzc);
+    const ev = new ICAL.Event(comp.getFirstSubcomponent('vevent')); const it = ev.iterator(); const occ = []; let n; while ((n = it.next()) && occ.length < 40) occ.push(n);
+    const first = occ[0].toJSDate().toISOString(), last = occ[occ.length - 1].toJSDate().toISOString();
+    const alarm = !!comp.getFirstSubcomponent('vevent').getFirstSubcomponent('valarm');
+    const ok = crlf && longest <= 75 && occ.length === 30 && first === expectUtc && alarm && !!ev.uid && /#heute/.test(comp.getFirstSubcomponent('vevent').getFirstPropertyValue('url'));
+    return { ok, info: JSON.stringify({ href: href.split('/').pop(), crlf, longest, n: occ.length, first, last, alarm }) };
+  };
+  let v = await validate('2026-12-09T06:00:00.000Z'); check('p30: .ics validates (08:00 Vilnius, 30 days, alarm, deep link)', v.ok, v.info);
+  await page.selectOption('#rtime', '0730'); await page.selectOption('#rtz', 'berlin'); await page.waitForTimeout(200);
+  v = await validate('2026-12-09T06:30:00.000Z'); check('p30: .ics follows the chosen time (07:30 Germany)', v.ok, v.info);
+  await page.screenshot({ path: OUT + 'p30-09-reminder.png' });
+  // 20 random phrases: every one plays
+  const r20 = await page.evaluate(async () => { const all = window.LABAS.D.plan.items; const pickd = all.slice().sort(() => Math.random() - .5).slice(0, 20); const out = [];
+    for (const it of pickd) { const a = window.__t.src; await window.LABAS.say(window.LABAS.ITEMS[it.id], false, out.length % 2 === 1); out.push({ lt: it.lt, ok: window.__t.src > a }); } return out; });
+  fs.writeFileSync(OUT + 'p30-random20.json', JSON.stringify(r20, null, 1));
+  check('p30: 20 random phrases play (alternating voices)', r20.every(x => x.ok), r20.filter(x => !x.ok).map(x => x.lt).join(', '));
+  // flight mode: reload offline, everything from the cache
+  await ctx.setOffline(true);
+  await page.goto(BASE + '#heute'); await page.waitForSelector('.p30', { timeout: 15000 }).catch(() => {});
+  check('p30 offline: deep link #heute opens today', !!(await page.$('.p30')));
+  s0 = (await page.evaluate(() => window.__t)).src; await page.$eval('#plist .voc .spk', e => e.click()); await page.waitForTimeout(900);
+  check('p30 offline: phrase audio plays', (await page.evaluate(() => window.__t)).src > s0);
+  tr = await trackPlays(); check('p30 offline: listening track plays', tr.t > 1, JSON.stringify(tr));
+  const off = await page.evaluate(async () => { const a = await fetch('spick.html'); const b = await fetch(document.querySelector('#ics').getAttribute('href')); return [a.status, b.status, (await a.text()).includes('Gespräch mit einem Kind')]; });
+  check('p30 offline: copy sheet + .ics come from the cache', off[0] === 200 && off[1] === 200 && off[2], JSON.stringify(off));
+  await page.screenshot({ path: OUT + 'p30-10-offline.png' });
+  await page.goto(BASE + 'spick.html'); await page.waitForSelector('table');
+  await page.screenshot({ path: OUT + 'p30-11-spick.png', fullPage: true });
+  await ctx.setOffline(false);
+  // WebKit reports a refused/reset fetch as a page error even though getBytes() catches it and retries; count only real script errors
+  const net = errors.filter(e => /^Fetch API cannot load .* due to access control checks/.test(e) || /due to access control checks/.test(e.split(' @ ')[0]));
+  check('p30: no page errors', errors.length === net.length, errors.filter(e => !net.includes(e)).join(' | ') + (net.length ? ` (retried network errors: ${net.length})` : ''));
+  await browser.close();
 }
 
 fs.writeFileSync(OUT + 'results.json', JSON.stringify(results, null, 1));

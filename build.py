@@ -15,6 +15,8 @@ from pathlib import Path
 
 import edge_tts
 
+import plan30
+
 HERE = Path(__file__).parent
 DOCS = HERE / "docs"
 SITE = "https://scrimi2.github.io/labas/"
@@ -151,6 +153,8 @@ def main():
         built[cid] = data
     print("tts jobs:", len(jobs))
     asyncio.run(tts_all(jobs))
+    # 30-Tage-Modul (Lithuanian only): phrase audio in two voices, daily listening tracks, .ics reminders
+    p30_audio, p30_ics, p30_src, p30_items = plan30.build(DOCS / "lt", built["lt"], audio_name, lambda j: asyncio.run(tts_all(j)))
 
     engine = {f: (HERE / "engine" / f).read_text() for f in ("app.js", "style.css")}
     # one version over everything
@@ -160,14 +164,15 @@ def main():
     site_core = ["index.html"]
     for cid, c in COURSES.items():
         data, out = built[cid], DOCS / cid
-        files = sorted({f for a in data["audio"].values() for f in a.values()})
+        files = sorted({f for a in data["audio"].values() for f in a.values()} | (set(p30_audio) if cid == "lt" else set()))
         missing = [f for f in files if not (out / "audio" / f).exists()]
         if missing:
             raise SystemExit(f"{cid}: missing audio {missing[:5]}")
         for f in (out / "audio").iterdir():  # drop audio no sentence uses any more
             if f.name not in files:
                 f.unlink()
-        data["assets"] = CORE + ["audio/" + f for f in files]
+        extra = ["spick.html"] + p30_ics if cid == "lt" else []
+        data["assets"] = CORE + extra + ["audio/" + f for f in files]
         data["version"] = ver
         data["cfg"] = {**c["cfg"], "sw": "../sw.js", "scope": "../", "courses": SWITCH}
         (out / "content.js").write_text("window.LABAS_DATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", "utf-8")
@@ -177,7 +182,9 @@ def main():
         (out / "manifest.json").write_text(manifest(cid, c, "../", "./"))
         for ic in ("icon-192.png", "icon-512.png", "apple-touch-icon.png"):
             shutil.copy(HERE / "icons" / cid / ic, out / ic)
-        site_core += [f"{cid}/{f}" for f in CORE]
+        site_core += [f"{cid}/{f}" for f in CORE + (["spick.html"] if cid == "lt" else [])]
+        if cid == "lt":
+            plan30.write_spick(out, p30_src, p30_items, ver)
         n_items = sum(len(u["items"]) for u in data["units"])
         print(f"{cid}: {len(data['units'])} units, {n_items} items, {len(files)} audio files")
     (DOCS / "index.html").write_text(ROOT_INDEX)

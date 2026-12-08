@@ -10,6 +10,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
+    "ical.js": "^2.2.1",
     "playwright": "^1.65.1"
   }
 }

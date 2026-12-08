@@ -1,0 +1,1422 @@
+{
+ "labas": {
+  "a": "Lãbas!",
+  "p": "LA-bas"
+ },
+ "aciu": {
+  "a": "Ãčiū!",
+  "p": "A-tschuu"
+ },
+ "prasau": {
+  "a": "Prašaũ.",
+  "p": "pra-SCHAU"
+ },
+ "taip": {
+  "a": "Taĩp.",
+  "p": "taip"
+ },
+ "ne": {
+  "a": "Nè.",
+  "p": "nä"
+ },
+ "gerai": {
+  "a": "Geraĩ.",
+  "p": "gä-RAI"
+ },
+ "atsiprasau": {
+  "a": "Atsiprašaũ.",
+  "p": "at-si-pra-SCHAU"
+ },
+ "sveiki": {
+  "a": "Sveikì!",
+  "p": "swäi-KI"
+ },
+ "rytas": {
+  "a": "Lãbas rýtas!",
+  "p": "LA-bas RII-tas"
+ },
+ "diena": {
+  "a": "Lãba dienà!",
+  "p": "LA-ba djä-NA",
+  "amb": {
+   "Laba": [
+    "lãba",
+    "labà"
+   ]
+  }
+ },
+ "vakaras": {
+  "a": "Lãbas vãkaras!",
+  "p": "LA-bas WA-ka-ras"
+ },
+ "labanakt": {
+  "a": "Labãnakt!",
+  "p": "la-BA-nakt"
+ },
+ "iki": {
+  "a": "Ikì!",
+  "p": "iki"
+ },
+ "visogero": {
+  "a": "Vìso gẽro!",
+  "p": "WI-so GÄ-ro"
+ },
+ "aciulabai": {
+  "a": "Labaĩ ãčiū!",
+  "p": "la-BAI A-tschuu",
+  "amb": {
+   "Labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "lietuva": {
+  "a": "Lietuvà",
+  "p": "ljä-tu-WA"
+ },
+ "duona": {
+  "a": "dúona",
+  "p": "DUO-na"
+ },
+ "zuvis": {
+  "a": "žuvìs",
+  "p": "shu-WIS"
+ },
+ "kaipsekasi": {
+  "a": "Kaĩp sẽkasi?",
+  "p": "kaip SÄ-ka-si"
+ },
+ "aciugerai": {
+  "a": "Ãčiū, geraĩ. O júms?",
+  "p": "A-tschuu gä-RAI o jums",
+  "unk": [
+   "O"
+  ]
+ },
+ "otau": {
+  "a": "Geraĩ. O táu?",
+  "p": "gä-RAI o tau",
+  "unk": [
+   "O"
+  ]
+ },
+ "malonu": {
+  "a": "Malonù susipažìnti.",
+  "p": "ma-lo-NU su-si-pa-SHIN-ti"
+ },
+ "vardas": {
+  "a": "Màno var̃das Moritz.",
+  "p": "MA-no WAR-das moritz",
+  "unk": [
+   "Moritz"
+  ]
+ },
+ "koksvardas": {
+  "a": "Kóks jū́sų var̃das?",
+  "p": "koks JUU-suu WAR-das"
+ },
+ "iskur": {
+  "a": "Iš kur̃ jū̃s?",
+  "p": "iš kur juus",
+  "unk": [
+   "Iš"
+  ]
+ },
+ "vokietija": {
+  "a": "Àš iš Vokietìjos.",
+  "p": "asch iš wo-kjä-TI-jos",
+  "unk": [
+   "iš"
+  ]
+ },
+ "neraka": {
+  "a": "Nėrà už ką̃.",
+  "p": "nee-RA už kaa",
+  "unk": [
+   "už"
+  ]
+ },
+ "pasimatymo": {
+  "a": "Iki pasimãtymo!",
+  "p": "iki pa-si-MA-tii-mo",
+  "unk": [
+   "Iki"
+  ]
+ },
+ "gerosdienos": {
+  "a": "Gerõs dienõs!",
+  "p": "gä-ROS djä-NOS",
+  "amb": {
+   "Geros": [
+    "gẽros",
+    "gerõs"
+   ]
+  }
+ },
+ "irjums": {
+  "a": "Ir júms!",
+  "p": "ir jums",
+  "unk": [
+   "Ir"
+  ]
+ },
+ "n1": {
+  "a": "víenas",
+  "p": "WJÄ-nas"
+ },
+ "n2": {
+  "a": "dù",
+  "p": "du"
+ },
+ "n3": {
+  "a": "trỹs",
+  "p": "triis"
+ },
+ "n4": {
+  "a": "keturì",
+  "p": "kä-tu-RI"
+ },
+ "n5": {
+  "a": "penkì",
+  "p": "pän-KI"
+ },
+ "n6": {
+  "a": "šešì",
+  "p": "schä-SCHI"
+ },
+ "n7": {
+  "a": "septynì",
+  "p": "säp-tii-NI"
+ },
+ "n8": {
+  "a": "aštuonì",
+  "p": "a-schtuo-NI"
+ },
+ "n9": {
+  "a": "devynì",
+  "p": "dä-wii-NI"
+ },
+ "n10": {
+  "a": "dẽšimt",
+  "p": "DÄ-schimt"
+ },
+ "nesuprantu": {
+  "a": "Àš nesuprantù.",
+  "p": "asch nä-su-pran-TU"
+ },
+ "angliskai": {
+  "a": "Ar kal̃bate ángliškai?",
+  "p": "ar KAL-ba-tä AN-gli-schkai",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "truputi": {
+  "a": "Àš trupùtį kalbù lietùviškai.",
+  "p": "asch tru-PU-tii kal-BU ljä-TU-wi-schkai"
+ },
+ "leciau": {
+  "a": "Ar gãlite kalbė́ti lėčiaũ?",
+  "p": "ar GA-li-tä kal-BEE-ti lee-TSCHAU",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "nezinau": {
+  "a": "Nežinaũ.",
+  "p": "nä-shi-NAU"
+ },
+ "padeti": {
+  "a": "Ar gãlite mán padė́ti?",
+  "p": "ar GA-li-tä man pa-DEE-ti",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "n11": {
+  "a": "vienúolika",
+  "p": "wjä-NUO-li-ka"
+ },
+ "n12": {
+  "a": "dvýlika",
+  "p": "DWII-li-ka"
+ },
+ "n13": {
+  "a": "trýlika",
+  "p": "TRII-li-ka"
+ },
+ "n14": {
+  "a": "keturiólika",
+  "p": "kä-tu-RJO-li-ka"
+ },
+ "n15": {
+  "a": "penkiólika",
+  "p": "pän-KJO-li-ka"
+ },
+ "n16": {
+  "a": "šešiólika",
+  "p": "schä-SCHO-li-ka"
+ },
+ "n17": {
+  "a": "septyniólika",
+  "p": "säp-tii-NJO-li-ka"
+ },
+ "n18": {
+  "a": "aštuoniólika",
+  "p": "a-schtuo-NJO-li-ka"
+ },
+ "n19": {
+  "a": "devyniólika",
+  "p": "dä-wii-NJO-li-ka"
+ },
+ "n20": {
+  "a": "dvìdešimt",
+  "p": "DWI-dä-schimt"
+ },
+ "kiekkainuoja": {
+  "a": "Kíek kainúoja?",
+  "p": "kjäk kai-NUO-ja"
+ },
+ "dueurai": {
+  "a": "Dù eũrai.",
+  "p": "du ÄU-rai"
+ },
+ "desimteuru": {
+  "a": "Dẽšimt eũrų.",
+  "p": "DÄ-schimt ÄU-ruu"
+ },
+ "kortele": {
+  "a": "Ar galiù mokė́ti kortelè?",
+  "p": "ar ga-LJU mo-KEE-ti kor-tä-LÄ",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "saskaita": {
+  "a": "Są́skaitą, prašaũ.",
+  "p": "SAA-skai-taa pra-SCHAU"
+ },
+ "kiekvalandu": {
+  "a": "Kíek dabar̃ valandų̃?",
+  "p": "kjäk da-BAR wa-lan-DUU"
+ },
+ "kava": {
+  "a": "Víeną kãvą, prašaũ.",
+  "p": "WJÄ-naa KA-waa pra-SCHAU"
+ },
+ "arbata": {
+  "a": "Víeną arbãtą, prašaũ.",
+  "p": "WJÄ-naa ar-BA-taa pra-SCHAU"
+ },
+ "vandens": {
+  "a": "Vandeñs, prašaũ.",
+  "p": "wan-DÄNS pra-SCHAU"
+ },
+ "veganas": {
+  "a": "Àš veganas.",
+  "p": "asch veganas",
+  "unk": [
+   "veganas"
+  ]
+ },
+ "bemesos": {
+  "a": "Be mėsõs ir be píeno, prašaũ.",
+  "p": "be mee-SOS ir be PJÄ-no pra-SCHAU",
+  "unk": [
+   "Be",
+   "ir",
+   "be"
+  ]
+ },
+ "skanu": {
+  "a": "Labaĩ skanù!",
+  "p": "la-BAI ska-NU",
+  "amb": {
+   "Labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "sveikata": {
+  "a": "Į sveikãtą!",
+  "p": "į swäi-KA-taa",
+  "unk": [
+   "Į"
+  ]
+ },
+ "laisva": {
+  "a": "Ar šì vietà laisvà?",
+  "p": "ar schi wjä-TA lai-SWA",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "tualetas": {
+  "a": "Kur̃ yrà tualètas?",
+  "p": "kur ii-RA tu-a-LÄ-tas"
+ },
+ "oro": {
+  "a": "Į óro úostą, prašaũ.",
+  "p": "į O-ro UO-staa pra-SCHAU",
+  "unk": [
+   "Į"
+  ]
+ },
+ "centras": {
+  "a": "Į ceñtrą, prašaũ.",
+  "p": "į TSÄN-traa pra-SCHAU",
+  "unk": [
+   "Į"
+  ]
+ },
+ "sustokite": {
+  "a": "Sustókite čià, prašaũ.",
+  "p": "su-STO-ki-tä tscha pra-SCHAU"
+ },
+ "toli": {
+  "a": "Ar tolì?",
+  "p": "ar to-LI",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "kaire": {
+  "a": "į kaĩrę",
+  "p": "į KAI-rää",
+  "unk": [
+   "į"
+  ]
+ },
+ "desine": {
+  "a": "į dẽšinę",
+  "p": "į DÄ-schi-nää",
+  "unk": [
+   "į"
+  ]
+ },
+ "tiesiai": {
+  "a": "tiẽsiai",
+  "p": "TJÄ-sjai"
+ },
+ "padekite": {
+  "a": "Padė́kite!",
+  "p": "pa-DEE-ki-tä"
+ },
+ "viskasgerai": {
+  "a": "Vìskas geraĩ.",
+  "p": "WI-skas gä-RAI"
+ },
+ "puiku": {
+  "a": "Puikù!",
+  "p": "pui-KU"
+ },
+ "zinoma": {
+  "a": "Žìnoma.",
+  "p": "SHI-no-ma",
+  "amb": {
+   "Žinoma": [
+    "žìnoma",
+    "žínoma"
+   ]
+  }
+ },
+ "galbut": {
+  "a": "Galbū́t.",
+  "p": "gal-BUUT"
+ },
+ "kastai": {
+  "a": "Kàs tai?",
+  "p": "kas tai",
+  "unk": [
+   "tai"
+  ]
+ },
+ "reiskia": {
+  "a": "Ką̃ tai réiškia?",
+  "p": "kaa tai RÄI-schkja",
+  "unk": [
+   "tai"
+  ]
+ },
+ "kuovardu": {
+  "a": "Lãbas! Kuõ tù vardù?",
+  "p": "LA-bas kuo tu war-DU"
+ },
+ "asesu": {
+  "a": "Àš esù Moritz. O tù?",
+  "p": "asch ä-SU moritz o tu",
+  "unk": [
+   "Moritz",
+   "O"
+  ]
+ },
+ "kiekmetu": {
+  "a": "Kíek táu mẽtų?",
+  "p": "kjäk tau MÄ-tuu"
+ },
+ "seseri": {
+  "a": "Mán šešerì mẽtai.",
+  "p": "man schä-schä-RI MÄ-tai"
+ },
+ "desimtmetu": {
+  "a": "Mán dẽšimt mẽtų.",
+  "p": "man DÄ-schimt MÄ-tuu"
+ },
+ "mokykla": {
+  "a": "Ar tù jau einì į mokỹklą?",
+  "p": "ar tu jau äi-NI į mo-KII-klaa",
+  "unk": [
+   "Ar",
+   "jau",
+   "į"
+  ]
+ },
+ "klase": {
+  "a": "Į kurią̃ klãsę einì?",
+  "p": "į ku-RJAA KLA-sää äi-NI",
+  "unk": [
+   "Į"
+  ]
+ },
+ "antra": {
+  "a": "Einù į añtrą klãsę.",
+  "p": "äi-NU į AN-traa KLA-sää",
+  "unk": [
+   "į"
+  ]
+ },
+ "patinkamokykla": {
+  "a": "Ar táu patiñka mokyklà?",
+  "p": "ar tau pa-TIN-ka mo-kii-KLA",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "taiplabai": {
+  "a": "Taĩp, labaĩ!",
+  "p": "taip la-BAI",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "sauniu": {
+  "a": "Šaunù!",
+  "p": "schau-NU"
+ },
+ "draugas": {
+  "a": "Kàs tàvo geriáusias draũgas?",
+  "p": "kas TA-wo gä-RJAU-sjas DRAU-gas"
+ },
+ "pamoka": {
+  "a": "Kokià tàvo mėgstamiáusia pamokà?",
+  "p": "ko-KJA TA-wo meeg-sta-MJAU-sja pa-mo-KA"
+ },
+ "brolis": {
+  "a": "Ar tùri brólį ar sẽsę?",
+  "p": "ar TU-ri BRO-lii ar SÄ-sää",
+  "unk": [
+   "Ar",
+   "ar"
+  ]
+ },
+ "spalva": {
+  "a": "Kokià tàvo mėgstamiáusia spalvà?",
+  "p": "ko-KJA TA-wo meeg-sta-MJAU-sja spal-WA"
+ },
+ "manospalva": {
+  "a": "Màno mėgstamiáusia spalvà – mė́lyna.",
+  "p": "MA-no meeg-sta-MJAU-sja spal-WA MEE-lii-na"
+ },
+ "raudona": {
+  "a": "raudóna",
+  "p": "rau-DO-na"
+ },
+ "melyna": {
+  "a": "mė́lyna",
+  "p": "MEE-lii-na"
+ },
+ "geltona": {
+  "a": "geltóna",
+  "p": "gäl-TO-na"
+ },
+ "zalia": {
+  "a": "žalià",
+  "p": "sha-LJA"
+ },
+ "balta": {
+  "a": "baltà",
+  "p": "bal-TA"
+ },
+ "juoda": {
+  "a": "juodà",
+  "p": "juo-DA"
+ },
+ "rozine": {
+  "a": "rõžinė",
+  "p": "RO-shi-nee"
+ },
+ "norizaisti": {
+  "a": "Ar nóri žaĩsti?",
+  "p": "ar NO-ri SHAI-sti",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "zaiskime": {
+  "a": "Žaĩskime!",
+  "p": "SHAI-ski-mä"
+ },
+ "kazaisime": {
+  "a": "Ką̃ žaĩsime?",
+  "p": "kaa SHAI-si-mä"
+ },
+ "slepyniu": {
+  "a": "Žaĩskime slėpỹnių!",
+  "p": "SHAI-ski-mä slee-PII-njuu"
+ },
+ "taveile": {
+  "a": "Tàvo eilė̃.",
+  "p": "TA-wo äi-LEE"
+ },
+ "maneile": {
+  "a": "Màno eilė̃.",
+  "p": "MA-no äi-LEE"
+ },
+ "laimejai": {
+  "a": "Tù laimė́jai!",
+  "p": "tu lai-MEE-jai"
+ },
+ "darkarta": {
+  "a": "Dár kar̃tą!",
+  "p": "dar KAR-taa"
+ },
+ "piesi": {
+  "a": "Ką̃ tù piešì?",
+  "p": "kaa tu pjä-SCHI",
+  "amb": {
+   "pieši": [
+    "piẽši",
+    "piešì"
+   ]
+  }
+ },
+ "grazu": {
+  "a": "Labaĩ gražù!",
+  "p": "la-BAI gra-SHU",
+  "amb": {
+   "Labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "sauniolis": {
+  "a": "Šaunuõlis!",
+  "p": "schau-NUO-lis"
+ },
+ "suni": {
+  "a": "Ar tùri šùnį?",
+  "p": "ar TU-ri SCHU-nii",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "kate": {
+  "a": "Ar tùri kãtę?",
+  "p": "ar TU-ri KA-tää",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "turiu": {
+  "a": "Taĩp, turiù.",
+  "p": "taip tu-RJU"
+ },
+ "neturiu": {
+  "a": "Nè, neturiù.",
+  "p": "nä nä-tu-RJU"
+ },
+ "gyvunas": {
+  "a": "Kóks tàvo mėgstamiáusias gyvū̃nas?",
+  "p": "koks TA-wo meeg-sta-MJAU-sjas gii-WUU-nas"
+ },
+ "suo": {
+  "a": "šuõ",
+  "p": "schuo"
+ },
+ "katea": {
+  "a": "katė̃",
+  "p": "ka-TEE"
+ },
+ "arklys": {
+  "a": "arklỹs",
+  "p": "ar-KLIIS"
+ },
+ "zuikis": {
+  "a": "zuĩkis",
+  "p": "SUI-kis"
+ },
+ "meska": {
+  "a": "meškà",
+  "p": "mä-SCHKA"
+ },
+ "valgyti": {
+  "a": "Ką̃ mė́gsti válgyti?",
+  "p": "kaa MEEG-sti WAL-gii-ti"
+ },
+ "blynus": {
+  "a": "Àš mė́gstu blynùs.",
+  "p": "asch MEEG-stu blii-NUS"
+ },
+ "ledus": {
+  "a": "Àš mė́gstu ledùs.",
+  "p": "asch MEEG-stu lä-DUS"
+ },
+ "obuolio": {
+  "a": "Ar nóri óbuolio?",
+  "p": "ar NO-ri O-buo-ljo",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "arskanu": {
+  "a": "Ar skanù?",
+  "p": "ar ska-NU",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "suniovardas": {
+  "a": "Kuõ vardù tàvo šuõ?",
+  "p": "kuo war-DU TA-wo schuo"
+ },
+ "alkanas": {
+  "a": "Ar tù álkanas?",
+  "p": "ar tu AL-ka-nas",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "iskuresate": {
+  "a": "Iš kur̃ jū̃s ẽsate?",
+  "p": "iš kur juus Ä-sa-tä",
+  "unk": [
+   "Iš"
+  ]
+ },
+ "kelno": {
+  "a": "Àš iš Vokietìjos, iš Kèlno.",
+  "p": "asch iš wo-kjä-TI-jos iš KÄL-no",
+  "unk": [
+   "iš",
+   "iš"
+  ]
+ },
+ "vilniaus": {
+  "a": "O jū̃s iš Vìlniaus?",
+  "p": "o juus iš WIL-njaus",
+  "unk": [
+   "O",
+   "iš"
+  ]
+ },
+ "patinkavilnius": {
+  "a": "Ar júms patiñka Vìlnius?",
+  "p": "ar jums pa-TIN-ka WIL-njus",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "labaipatinka": {
+  "a": "Mán labaĩ patiñka Vìlnius.",
+  "p": "man la-BAI pa-TIN-ka WIL-njus",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "miestas": {
+  "a": "Vìlnius – labaĩ gražùs miẽstas.",
+  "p": "WIL-njus la-BAI gra-SHUS MJÄ-stas",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "kieklaiko": {
+  "a": "Kíek laĩko jū̃s čià bū́site?",
+  "p": "kjäk LAI-ko juus tscha BUU-si-tä"
+ },
+ "iki13": {
+  "a": "Vìlniuje bū́siu iki grúodžio trýliktos.",
+  "p": "WIL-nju-jä BUU-sju iki GRUO-dscho TRII-lik-tos",
+  "unk": [
+   "iki"
+  ]
+ },
+ "patartumete": {
+  "a": "Ką̃ patar̃tumėte pamatýti Vìlniuje?",
+  "p": "kaa pa-TAR-tu-mee-tä pa-ma-TII-ti WIL-nju-jä"
+ },
+ "gyvenate": {
+  "a": "Kíek laĩko gyvẽnate Vìlniuje?",
+  "p": "kjäk LAI-ko gii-WÄ-na-tä WIL-nju-jä"
+ },
+ "kuodirbate": {
+  "a": "Kuõ jū̃s dírbate?",
+  "p": "kuo juus DIR-ba-tä"
+ },
+ "imone": {
+  "a": "Turiù sàvo į́monę.",
+  "p": "tu-RJU SA-wo II-mo-nää"
+ },
+ "it": {
+  "a": "Dírbu su kompiùteriais.",
+  "p": "DIR-bu su kom-PJU-tä-rjais",
+  "unk": [
+   "su"
+  ]
+ },
+ "programine": {
+  "a": "Màno į́monė kùria progrãminę į́rangą.",
+  "p": "MA-no II-mo-nee KU-rja pro-GRA-mi-nää II-ran-gaa",
+  "amb": {
+   "kuria": [
+    "kùria",
+    "kurià"
+   ]
+  }
+ },
+ "darbas": {
+  "a": "Ar júms patiñka jū́sų dárbas?",
+  "p": "ar jums pa-TIN-ka JUU-suu DAR-bas",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "vaiku": {
+  "a": "Ar tùrite vaikų̃?",
+  "p": "ar TU-ri-tä wai-KUU",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "duvaikus": {
+  "a": "Taĩp, turiù dù vaikùs.",
+  "p": "taip tu-RJU du wai-KUS"
+ },
+ "neturiuvaiku": {
+  "a": "Nè, neturiù vaikų̃.",
+  "p": "nä nä-tu-RJU wai-KUU"
+ },
+ "vaikams": {
+  "a": "Kíek mẽtų jū́sų vaikáms?",
+  "p": "kjäk MÄ-tuu JUU-suu wai-KAMS"
+ },
+ "seima": {
+  "a": "Màno šeimà gyvẽna Vokietìjoje.",
+  "p": "MA-no schäi-MA gii-WÄ-na wo-kjä-TI-jo-jä"
+ },
+ "broli": {
+  "a": "Turiù brólį ir sẽserį.",
+  "p": "tu-RJU BRO-lii ir SÄ-sä-rii",
+  "unk": [
+   "ir"
+  ]
+ },
+ "veikete": {
+  "a": "Ką̃ veĩkėte saváitgalį?",
+  "p": "kaa WÄI-kee-tä sa-WAIT-ga-lii"
+ },
+ "veiksite": {
+  "a": "Ką̃ veĩksite saváitgalį?",
+  "p": "kaa WÄIK-si-tä sa-WAIT-ga-lii"
+ },
+ "vaiksciojau": {
+  "a": "Váikščiojau po senãmiestį.",
+  "p": "WAIK-schtscho-jau po sä-NA-mjä-stii",
+  "unk": [
+   "po"
+  ]
+ },
+ "trakai": {
+  "a": "Buvaũ Trãkuose.",
+  "p": "bu-WAU TRA-kuo-sä"
+ },
+ "ilsejausi": {
+  "a": "Ilsė́jausi namiẽ.",
+  "p": "il-SEE-jau-si na-MJÄ"
+ },
+ "patiekala": {
+  "a": "Kókį lietùvišką pãtiekalą rekomendúojate?",
+  "p": "KO-kii ljä-TU-wi-schkaa PA-tjä-ka-laa rä-ko-män-DUO-ja-tä"
+ },
+ "todel": {
+  "a": "Àš veganas, todė̃l neválgau mėsõs.",
+  "p": "asch veganas to-DEEL nä-WAL-gau mee-SOS",
+  "unk": [
+   "veganas"
+  ]
+ },
+ "restorana": {
+  "a": "Ar žìnote gẽrą veganišką restorãną?",
+  "p": "ar SHI-no-tä GÄ-raa veganišką rä-sto-RA-naa",
+  "unk": [
+   "Ar",
+   "veganišką"
+  ]
+ },
+ "praejo": {
+  "a": "Kaĩp praė̃jo jū́sų saváitgalis?",
+  "p": "kaip pra-EE-jo JUU-suu sa-WAIT-ga-lis"
+ },
+ "duonapatinka": {
+  "a": "Mán patiñka lietùviška dúona.",
+  "p": "man pa-TIN-ka ljä-TU-wi-schka DUO-na"
+ },
+ "konoretumete": {
+  "a": "Lãba dienà! Kõ norė́tumėte?",
+  "p": "LA-ba djä-NA ko no-REE-tu-mee-tä",
+  "amb": {
+   "Laba": [
+    "lãba",
+    "labà"
+   ]
+  }
+ },
+ "avizu": {
+  "a": "Norė́čiau didelė̃s kavõs su avižų̃ píenu.",
+  "p": "no-REE-tschau di-dä-LEES ka-WOS su a-wi-SHUU PJÄ-nu",
+  "amb": {
+   "didelės": [
+    "dìdelės",
+    "didelė̃s"
+   ]
+  },
+  "unk": [
+   "su"
+  ]
+ },
+ "isnesti": {
+  "a": "Čià ar išsinèšti?",
+  "p": "tscha ar isch-si-NÄ-schti",
+  "unk": [
+   "ar"
+  ]
+ },
+ "isnestiprasau": {
+  "a": "Išsinèšti, prašaũ.",
+  "p": "isch-si-NÄ-schti pra-SCHAU"
+ },
+ "darko": {
+  "a": "Ar dár kõ nors?",
+  "p": "ar dar ko nors",
+  "unk": [
+   "Ar",
+   "nors"
+  ]
+ },
+ "viskas": {
+  "a": "Nè, ãčiū, tai vìskas.",
+  "p": "nä A-tschuu tai WI-skas",
+  "unk": [
+   "tai"
+  ]
+ },
+ "grynaisiais": {
+  "a": "Kortelè ar grynaĩsiais?",
+  "p": "kor-tä-LÄ ar grii-NAI-sjais",
+  "unk": [
+   "ar"
+  ]
+ },
+ "korteleans": {
+  "a": "Kortelè.",
+  "p": "kor-tä-LÄ"
+ },
+ "prasom": {
+  "a": "Prãšom.",
+  "p": "PRA-schom"
+ },
+ "bandele": {
+  "a": "Ar šì bandẽlė veganiška?",
+  "p": "ar schi ban-DÄ-lee veganiška",
+  "unk": [
+   "Ar",
+   "veganiška"
+  ]
+ },
+ "telefonu": {
+  "a": "Ar galiù sumokė́ti telefonù?",
+  "p": "ar ga-LJU su-mo-KEE-ti tä-lä-fo-NU",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "kurduona": {
+  "a": "Atsiprašaũ, kur̃ yrà dúona?",
+  "p": "at-si-pra-SCHAU kur ii-RA DUO-na"
+ },
+ "tenkaireje": {
+  "a": "Teñ, kairėjè.",
+  "p": "tän kai-ree-JÄ"
+ },
+ "avizupieno": {
+  "a": "Ar tùrite avižų̃ píeno?",
+  "p": "ar TU-ri-tä a-wi-SHUU PJÄ-no",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "maiselio": {
+  "a": "Ar reĩkia maišẽlio?",
+  "p": "ar RÄI-kja mai-SCHÄ-ljo",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "nereikia": {
+  "a": "Nè, ãčiū, nereĩkia.",
+  "p": "nä A-tschuu nä-RÄI-kja"
+ },
+ "nuolaidu": {
+  "a": "Ar tùrite núolaidų kortẽlę?",
+  "p": "ar TU-ri-tä NUO-lai-duu kor-TÄ-lää",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "neneturiu": {
+  "a": "Dejà, neturiù.",
+  "p": "dä-JA nä-tu-RJU"
+ },
+ "dvylika50": {
+  "a": "Dvýlika eũrų peñkiasdešimt ceñtų.",
+  "p": "DWII-li-ka ÄU-ruu PÄN-kja-sdä-schimt TSÄN-tuu"
+ },
+ "sitas": {
+  "a": "Kíek tai kainúoja?",
+  "p": "kjäk tai kai-NUO-ja",
+  "unk": [
+   "tai"
+  ]
+ },
+ "ceki": {
+  "a": "Ar galiù gáuti čèkį?",
+  "p": "ar ga-LJU GAU-ti TSCHÄ-kii",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "gedimino": {
+  "a": "Lãba dienà! Į Gedimìno prospèktą, prašaũ.",
+  "p": "LA-ba djä-NA į gä-di-MI-no pro-SPÄK-taa pra-SCHAU",
+  "amb": {
+   "Laba": [
+    "lãba",
+    "labà"
+   ]
+  },
+  "unk": [
+   "Į"
+  ]
+ },
+ "numeris": {
+  "a": "Kóks nùmeris?",
+  "p": "koks NU-mä-ris"
+ },
+ "dvidesimtnr": {
+  "a": "Dvìdešimt.",
+  "p": "DWI-dä-schimt"
+ },
+ "vaziuoti": {
+  "a": "Kíek laĩko važiúosime?",
+  "p": "kjäk LAI-ko wa-SHUO-si-mä"
+ },
+ "minuciu": {
+  "a": "Apie dẽšimt minùčių.",
+  "p": "apie DÄ-schimt mi-NU-tschuu",
+  "unk": [
+   "Apie"
+  ]
+ },
+ "aciuviso": {
+  "a": "Ãčiū, vìso gẽro!",
+  "p": "A-tschuu WI-so GÄ-ro"
+ },
+ "vaziuokite": {
+  "a": "Važiúokite lėčiaũ, prašaũ.",
+  "p": "wa-SHUO-ki-tä lee-TSCHAU pra-SCHAU"
+ },
+ "iejimo": {
+  "a": "Àš prie įėjìmo.",
+  "p": "asch prie ii-ee-JI-mo",
+  "unk": [
+   "prie"
+  ]
+ },
+ "katedros": {
+  "a": "Atsiprašaũ, kaĩp nueĩti į Kãtedros áikštę?",
+  "p": "at-si-pra-SCHAU kaip nu-ÄI-ti į KA-tä-dros AIK-schtää",
+  "unk": [
+   "į"
+  ]
+ },
+ "eikite": {
+  "a": "Eĩkite tiẽsiai, paskuĩ į kaĩrę.",
+  "p": "ÄI-ki-tä TJÄ-sjai pa-SKUI į KAI-rää",
+  "unk": [
+   "į"
+  ]
+ },
+ "pasukite": {
+  "a": "Pasùkite į dẽšinę.",
+  "p": "pa-SU-ki-tä į DÄ-schi-nää",
+  "unk": [
+   "į"
+  ]
+ },
+ "netoli": {
+  "a": "Nè, visái netolì.",
+  "p": "nä wi-SAI nä-to-LI"
+ },
+ "pesciomis": {
+  "a": "Apie penkiàs minutès pėsčiomìs.",
+  "p": "apie pän-KJAS mi-nu-TÄS pee-stscho-MIS",
+  "unk": [
+   "Apie"
+  ]
+ },
+ "vaistine": {
+  "a": "Kur̃ yrà artimiáusia vaĩstinė?",
+  "p": "kur ii-RA ar-ti-MJAU-sja WAI-sti-nee"
+ },
+ "pagalba": {
+  "a": "Ãčiū už pagálbą!",
+  "p": "A-tschuu už pa-GAL-baa",
+  "unk": [
+   "už"
+  ]
+ },
+ "pasiklydau": {
+  "a": "Àš pasiklýdau.",
+  "p": "asch pa-si-KLII-dau"
+ },
+ "salta": {
+  "a": "Šiañdien labaĩ šálta, ar nè?",
+  "p": "SCHAN-djän la-BAI SCHAL-ta ar nä",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  },
+  "unk": [
+   "ar"
+  ]
+ },
+ "zierna": {
+  "a": "Taĩp, tikrà žiemà!",
+  "p": "taip ti-KRA shjä-MA"
+ },
+ "sninga": {
+  "a": "Sniñga.",
+  "p": "SNIN-ga"
+ },
+ "vietinis": {
+  "a": "Ar jū̃s viẽtinis?",
+  "p": "ar juus WJÄ-ti-nis",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "kaledu": {
+  "a": "Linksmų̃ Kalė̃dų!",
+  "p": "link-SMUU ka-LEE-duu"
+ },
+ "svenciu": {
+  "a": "Gražių̃ šveñčių!",
+  "p": "gra-SHUU SCHWÄN-tschuu"
+ },
+ "pasikalbeti": {
+  "a": "Bùvo malonù pasikalbė́ti.",
+  "p": "BU-wo ma-lo-NU pa-si-kal-BEE-ti"
+ },
+ "kitokarto": {
+  "a": "Iki kìto kar̃to!",
+  "p": "iki KI-to KAR-to",
+  "unk": [
+   "Iki"
+  ]
+ },
+ "anglu": {
+  "a": "Jū̃s labaĩ geraĩ kal̃bate ángliškai.",
+  "p": "juus la-BAI gä-RAI KAL-ba-tä AN-gli-schkai",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "parodyk": {
+  "a": "Paródyk mán!",
+  "p": "pa-RO-diik man"
+ },
+ "atsargiai": {
+  "a": "Atsargiaĩ!",
+  "p": "at-sar-GJAI"
+ },
+ "saltatau": {
+  "a": "Ar táu šálta?",
+  "p": "ar tau SCHAL-ta",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "eime": {
+  "a": "Eimè į laũką!",
+  "p": "äi-MÄ į LAU-kaa",
+  "unk": [
+   "į"
+  ]
+ },
+ "besmegeni": {
+  "a": "Nulipdýkime besmegẽnį!",
+  "p": "nu-lip-DII-ki-mä bä-smä-GÄ-nii"
+ },
+ "zaislas": {
+  "a": "Kóks tàvo mėgstamiáusias žaĩslas?",
+  "p": "koks TA-wo meeg-sta-MJAU-sjas SHAI-slas"
+ },
+ "veikei": {
+  "a": "Ką̃ šiañdien veikeĩ mokỹkloje?",
+  "p": "kaa SCHAN-djän wäi-KÄI mo-KII-klo-jä"
+ },
+ "mokotes": {
+  "a": "Kíek laĩko mókotės lietùvių kalbõs?",
+  "p": "kjäk LAI-ko MO-ko-tees ljä-TU-wjuu kal-BOS"
+ },
+ "menesi": {
+  "a": "Mókausi tik mė́nesį.",
+  "p": "MO-kau-si tik MEE-nä-sii",
+  "unk": [
+   "tik"
+  ]
+ },
+ "sunki": {
+  "a": "Lietùvių kalbà sunkì, bet labaĩ gražì.",
+  "p": "ljä-TU-wjuu kal-BA sun-KI bet la-BAI gra-SHI",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  },
+  "unk": [
+   "bet"
+  ]
+ },
+ "kodel": {
+  "a": "Kodė̃l mókotės lietùvių kalbõs?",
+  "p": "ko-DEEL MO-ko-tees ljä-TU-wjuu kal-BOS"
+ },
+ "nes": {
+  "a": "Nes mán labaĩ patiñka Lietuvà.",
+  "p": "nes man la-BAI pa-TIN-ka ljä-tu-WA",
+  "amb": {
+   "labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  },
+  "unk": [
+   "Nes"
+  ]
+ },
+ "daznai": {
+  "a": "Ar dažnaĩ bū̃nate Vokietìjoje?",
+  "p": "ar da-SHNAI BUU-na-tä wo-kjä-TI-jo-jä",
+  "amb": {
+   "dažnai": [
+    "dãžnai",
+    "dažnaĩ"
+   ]
+  },
+  "unk": [
+   "Ar"
+  ]
+ },
+ "kaippasakyti": {
+  "a": "Kaĩp pasakýti …?",
+  "p": "kaip pa-sa-KII-ti"
+ },
+ "kaiptai": {
+  "a": "Kaĩp tai pasakýti lietùviškai?",
+  "p": "kaip tai pa-sa-KII-ti ljä-TU-wi-schkai",
+  "unk": [
+   "tai"
+  ]
+ },
+ "darkartaprasau": {
+  "a": "Dár kar̃tą, prašaũ.",
+  "p": "dar KAR-taa pra-SCHAU"
+ },
+ "leciauprasau": {
+  "a": "Lėčiaũ, prašaũ.",
+  "p": "lee-TSCHAU pra-SCHAU"
+ },
+ "nesupratau": {
+  "a": "Atsiprašaũ, nesuprataũ.",
+  "p": "at-si-pra-SCHAU nä-su-pra-TAU"
+ },
+ "pakartoti": {
+  "a": "Ar gãlite pakartóti?",
+  "p": "ar GA-li-tä pa-kar-TO-ti",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "zodis": {
+  "a": "Ką̃ réiškia šìs žõdis?",
+  "p": "kaa RÄI-schkja schis SHO-dis"
+ },
+ "parasyti": {
+  "a": "Ar gãlite parašýti?",
+  "p": "ar GA-li-tä pa-ra-SCHII-ti",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "darmokausi": {
+  "a": "Àš dár mókausi lietùvių kalbõs.",
+  "p": "asch dar MO-kau-si ljä-TU-wjuu kal-BOS"
+ },
+ "minutele": {
+  "a": "Minutė̃lę…",
+  "p": "mi-nu-TEE-lää"
+ },
+ "teisingai": {
+  "a": "Ar teisíngai sakaũ?",
+  "p": "ar täi-SIN-gai sa-KAU",
+  "unk": [
+   "Ar"
+  ]
+ },
+ "supratau": {
+  "a": "Suprataũ!",
+  "p": "su-pra-TAU"
+ },
+ "kaipcia": {
+  "a": "Nà, kaĩp čià pasãkius…",
+  "p": "na kaip tscha pa-SA-kjus"
+ },
+ "idomu": {
+  "a": "Įdomù!",
+  "p": "ii-do-MU"
+ },
+ "tikrai": {
+  "a": "Tikraĩ?",
+  "p": "ti-KRAI",
+  "amb": {
+   "Tikrai": [
+    "tìkrai",
+    "tikraĩ"
+   ]
+  }
+ },
+ "asirgi": {
+  "a": "Àš ir̃gi.",
+  "p": "asch IR-gi"
+ },
+ "ojus": {
+  "a": "O jū̃s?",
+  "p": "o juus",
+  "unk": [
+   "O"
+  ]
+ },
+ "manirgi": {
+  "a": "Mán ir̃gi patiñka.",
+  "p": "man IR-gi pa-TIN-ka"
+ },
+ "kitakarta": {
+  "a": "Gál kìtą kar̃tą.",
+  "p": "gal KI-taa KAR-taa"
+ },
+ "nevisai": {
+  "a": "Ne visái.",
+  "p": "ne wi-SAI",
+  "unk": [
+   "Ne"
+  ]
+ },
+ "manau": {
+  "a": "Manaũ, kad taĩp.",
+  "p": "ma-NAU kad taip",
+  "unk": [
+   "kad"
+  ]
+ },
+ "gerasidea": {
+  "a": "Gerà idė́ja!",
+  "p": "gä-RA i-DEE-ja"
+ },
+ "labaigerai": {
+  "a": "Labaĩ geraĩ!",
+  "p": "la-BAI gä-RAI",
+  "amb": {
+   "Labai": [
+    "lãbai",
+    "labaĩ"
+   ]
+  }
+ },
+ "sekmes": {
+  "a": "Sėkmė̃s!",
+  "p": "see-KMEES",
+  "amb": {
+   "Sėkmės": [
+    "sė̃kmės",
+    "sėkmė̃s"
+   ]
+  }
+ },
+ "irtau": {
+  "a": "Ir táu!",
+  "p": "ir tau",
+  "unk": [
+   "Ir"
+  ]
+ },
+ "laikas": {
+  "a": "Mán jau laĩkas eĩti.",
+  "p": "man jau LAI-kas ÄI-ti",
+  "unk": [
+   "jau"
+  ]
+ },
+ "iki2": {
+  "a": "Iki greĩto!",
+  "p": "iki GRÄI-to",
+  "unk": [
+   "Iki"
+  ]
+ },
+ "aciupokalbi": {
+  "a": "Ãčiū už pókalbį!",
+  "p": "A-tschuu už PO-kal-bii",
+  "unk": [
+   "už"
+  ]
+ }
+}

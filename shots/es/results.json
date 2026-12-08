@@ -135,7 +135,7 @@
   "course": "es",
   "name": "switcher opens LT",
   "ok": true,
-  "info": "https://scrimi2.github.io/labas/lt/"
+  "info": "http://127.0.0.1:4560/labas/lt/"
  },
  {
   "course": "es",
