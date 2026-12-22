@@ -24,8 +24,8 @@ SLOW = "-30%"
 
 COURSES = {
     "lt": dict(
-        voice="lt-LT-OnaNeural", base=HERE / "content/lt/content.base.js", lang="lt", title="Labas! Litauisch",
-        desc="Offline Litauisch lernen – DE/EN → LT", theme="#0b7a52", name="Labas! – Litauisch", short="Labas!",
+        voice="lt-LT-OnaNeural", base=HERE / "content/lt/content.base.js", lang="lt", title="Labas! Lithuanian",
+        desc="Learn Lithuanian offline in English or German", theme="#0b7a52", name="Labas! Lithuanian", short="Labas!",
         cfg=dict(importHint=True),
     ),
     "es": dict(
@@ -105,7 +105,7 @@ def index_html(c, ver):
 
 def manifest(cid, c, scope, start):
     return json.dumps({"id": start, "name": c["name"], "short_name": c["short"], "start_url": start, "scope": scope,
-                       "display": "standalone", "background_color": "#f6f7f4", "theme_color": c["theme"], "lang": "de",
+                       "display": "standalone", "background_color": "#f6f7f4", "theme_color": c["theme"], "lang": "en" if cid == "lt" else "de", "description": c["desc"],
                        "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
                                  {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}]},
                       ensure_ascii=False, indent=1)
@@ -120,13 +120,28 @@ ROOT_INDEX = """<!doctype html>
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Labas! · ¡Hola!</title><meta name="robots" content="noindex"><meta name="theme-color" content="#0b7a52">
 <link rel="apple-touch-icon" href="lt/apple-touch-icon.png"><link rel="icon" href="lt/icon-192.png">
-<script>try{var c=localStorage.getItem('labas.course');if(c==='LT'||c==='ES')location.replace(c.toLowerCase()+'/');}catch(e){}</script>
+<script>
+const lang=new URLSearchParams(location.search).get('lang');
+const de=lang==='de'||(lang!=='en'&&navigator.language.toLowerCase().startsWith('de'));
+const query=lang==='de'||lang==='en'?'?lang='+lang:'';
+try{var c=localStorage.getItem('labas.course');if(c==='LT'||c==='ES')location.replace(c.toLowerCase()+'/'+query);}catch(e){}
+</script>
 <style>body{font-family:-apple-system,system-ui,sans-serif;background:#f6f7f4;color:#1d2321;margin:0;padding:40px 16px;text-align:center}
 a{display:block;max-width:360px;margin:14px auto;padding:18px;border-radius:16px;background:#0b7a52;color:#fff;font-weight:800;font-size:22px;text-decoration:none;box-shadow:0 3px 0 #075c3d}
 a.es{background:#c60b1e;box-shadow:0 3px 0 #8f0815}p{color:#66706c}
 @media (prefers-color-scheme:dark){body{background:#111614;color:#eef2ef}}</style></head>
-<body><h1>Labas! · ¡Hola!</h1><p>Sprache wählen / choose a course</p>
-<a href="lt/">🇱🇹 Labas! – Litauisch</a><a class="es" href="es/">🇪🇸 ¡Hola! – Spanisch</a></body></html>
+<body><h1>Labas! · ¡Hola!</h1><p>Sprache wählen</p>
+<a href="lt/">🇱🇹 Labas! – Litauisch</a><a class="es" href="es/">🇪🇸 ¡Hola! – Spanisch</a>
+<script>
+const links=document.querySelectorAll('a');
+if(!de){
+  document.documentElement.lang='en';
+  document.querySelector('p').textContent='Choose a course';
+  links[0].textContent='🇱🇹 Labas! – Lithuanian';
+  links[1].textContent='🇪🇸 ¡Hola! – Spanish';
+}
+links.forEach(link=>link.href+=query);
+</script></body></html>
 """
 
 
@@ -171,7 +186,7 @@ def main():
         for f in (out / "audio").iterdir():  # drop audio no sentence uses any more
             if f.name not in files:
                 f.unlink()
-        extra = ["spick.html"] + p30_ics if cid == "lt" else []
+        extra = ["spick.html", "spick-en.html"] + p30_ics if cid == "lt" else []
         data["assets"] = CORE + extra + ["audio/" + f for f in files]
         data["version"] = ver
         data["cfg"] = {**c["cfg"], "sw": "../sw.js", "scope": "../", "courses": SWITCH}
@@ -182,7 +197,7 @@ def main():
         (out / "manifest.json").write_text(manifest(cid, c, "../", "./"))
         for ic in ("icon-192.png", "icon-512.png", "apple-touch-icon.png"):
             shutil.copy(HERE / "icons" / cid / ic, out / ic)
-        site_core += [f"{cid}/{f}" for f in CORE + (["spick.html"] if cid == "lt" else [])]
+        site_core += [f"{cid}/{f}" for f in CORE + (["spick.html", "spick-en.html"] if cid == "lt" else [])]
         if cid == "lt":
             plan30.write_spick(out, p30_src, p30_items, ver)
         n_items = sum(len(u["items"]) for u in data["units"])
